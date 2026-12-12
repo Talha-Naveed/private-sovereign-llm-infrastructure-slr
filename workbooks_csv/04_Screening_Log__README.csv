@@ -1,0 +1,12 @@
+"04 Screening Log: inclusion, exclusion, and screening decisions"
+""
+"Dedup_Log: one row per removed duplicate, with the rule applied (PRISMA-S item 16)."
+TitleAbstract_Screening: one row per deduplicated record. decision = include / exclude / maybe. Exclusions cite the I-criterion failed.
+FullText_Screening: one row per retrieved report. Every exclusion carries exactly one primary E-code (E1-E8) plus a free-text reason.
+Record reviewer initials and date for every decision. Disagreements and resolutions go in the notes column.
+Populated 2026-12-06: 1810 raw records deduplicated to 1735 records; 75 duplicates removed. Decision columns are blank for independent screening by TNA and NU.
+Automation disclosure: Muse executed API/web searches and deduplication; Muse made no title/abstract eligibility decisions. Calibration pilot: 50 evenly spaced records marked in notes.
+"TitleAbstract_Screening columns M-R carry DOI, URL, venue, abstract/snippet, source runs, and retrieval route for reviewer screening."
+"Rerun 2026-12-07: OpenAlex (2,800) + CORE (539) = 3,339 raw records; 1,160 duplicates removed; 2,179 new records R1736-R3914 appended to TitleAbstract_Screening; pre-screened by Muse (Include 775, Maybe 598, Exclude 806; see prescreen_results_rerun.csv); 1,373 Include/Maybe forwarded to FullText_Screening; 165 full texts screened (Include 118, Exclude 47); 1,208 not retrieved (259 download/extract failures + 949 pending). Included total now 732 (provisional)."
+"Pre-submission rerun 2026-12-08: OpenAlex Q1 remainder pages 12-13 (400 records; HTTP 429 daily budget stopped pagination at page 14; Q2-Q4 remainder not attempted); Semantic Scholar still blocked (HTTP 429 on the single retry probe). 114 duplicates removed; 286 new records R4415-R4700 appended to TitleAbstract_Screening; pre-screened by Muse (Include 123, Maybe 33, Exclude 130; see prescreen_results_rerun2.csv); 156 Include/Maybe forwarded to FullText_Screening; 32 full texts screened (Include 22, Exclude 10); 124 not retrieved (10 download failures + 114 never recovered). Included total now 1016 (994 + 22)."
+"Revision 2026-12-07: phase-2 retrieval batch 1 screened — 51 of the 1,208 not-retrieved rerun reports assessed (43 include, 8 exclude); 5 wrong-document retrievals recorded as still not retrieved. Retrieval phase 2 was still running at refresh time; see retrieval_phase2_rerun.json and fulltext_results_phase2.csv."

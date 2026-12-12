@@ -1,0 +1,425 @@
+record_id,prescreen_decision,fulltext_decision,primary_exclusion_code,rationale,deployment_type,organisational_context,key_finding,pdf_file,extraction_status
+R1740,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1742,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1743,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1745,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1748,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1750,Include,Include,,Air-gapped local LLMs are evaluated for privacy-preserving ICU querying with a new decomposition pipeline.,air-gapped local on-premises,hospital ICU clinical querying,Architectural Decomposition eliminates Semantic Bypass and reaches 80.4 percent ontology deferral on an 8B model.,fulltexts/R1750.pdf,ok
+R1755,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1764,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1766,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1768,Include,Include,,Self-hosted workflow platform treats LLMs as first-class nodes with durable serverless execution and credential safety.,self-hosted serverless,enterprise business automation,Automated execution was 12 to 26 times faster with 96.4 percent success under transient API failures.,fulltexts/R1768.pdf,ok
+R1773,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1780,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1782,Include,Include,,Locally hosted Qwen architecture is experimentally evaluated for intent routing retry recovery and RAG responses.,locally hosted on-premises,multi-service commerce,All 300 routed requests succeeded with 100 RAG matches in the general-question subset.,fulltexts/R1782.pdf,ok
+R1785,Include,Include,,Fully offline multi-agent local LLMs are evaluated for malware triage in restricted ICS OT environments.,fully offline on-premises single server,national critical infrastructure power and energy ICS OT,MACF reached 96 percent detection and 96.9 F1 showing offline triage is practical on one server.,fulltexts/R1785.pdf,ok
+R1790,Include,Exclude,E7,Full text in excerpts is largely Russian without a reliable English translation so relevance cannot be judged.,,,,fulltexts/R1790.pdf,ok
+R1792,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1794,Include,Include,,Decision framework weighs technical financial strategic and ethical criteria for organisational LLM and project selection.,organisational LLM selection framework,corporate and retail organisations,Security and ethics outweighed technical performance and cost in both project and model selection.,fulltexts/R1794.pdf,ok
+R1800,Include,Include,,Edge-deployed policy-aware LLM RAG framework adds independent verification for mission-critical battlefield control.,edge-deployed,military battlefield IoT mission control,Policy-aware RAG with independent command verification addresses safety reliability and policy compliance at the edge.,fulltexts/R1800.pdf,ok
+R1811,Include,Include,,Review compares open-source and proprietary LLMs for clinical extraction including privacy cost and performance trade-offs.,open-source self-hosted versus proprietary cloud,healthcare clinical and biomedical information extraction,Review evaluates open-source versus proprietary trade-offs for clinical and biomedical information extraction workflows.,fulltexts/R1811.pdf,ok
+R1812,Maybe,Exclude,E8,Foundation-model review focuses on oral cancer detection and triage rather than private LLM deployment or governance.,,,,fulltexts/R1812.pdf,ok
+R1814,Include,Include,,Federated foundation-model architecture preserves data sovereignty and local control across grid stakeholders.,federated across utilities microgrids and EV aggregators,power distribution utilities,Architecture federates foundation models while keeping raw data local with explicit governance responsibilities.,fulltexts/R1814.pdf,ok
+R1825,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1830,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1831,Include,Include,,Enterprise LLMOps framework integrates policy alignment dynamic grounding and structure-aware adaptation for deployment.,enterprise LLMOps deployment,enterprise organisations,Decoupling factual grounding from parametric memory addresses hallucination and static knowledge boundaries.,fulltexts/R1831.pdf,ok
+R1845,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1856,Include,Include,,On-premises multi-agent LLM framework modernises legacy higher-education systems under GDPR FERPA and CCPA.,on-premises multi-agent,higher education institutions,Framework reached 87 percent modernization success with 65 percent less manual intervention while protecting sensitive data.,fulltexts/R1856.pdf,ok
+R1858,Include,Include,,Framework combines local LLM inference federated learning and edge computing for privacy-conscious autonomous decisions.,edge-deployed federated,autonomous decision systems at the edge,Agentic edge framework combines local inference federated adaptation and multi-agent coordination for autonomous decisions.,fulltexts/R1858.pdf,ok
+R1869,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1870,Include,Exclude,E4,White paper advocates combining RPA and AI agents without empirical evidence or a private deployment analysis.,,,,fulltexts/R1870.pdf,ok
+R1872,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1881,Include,Include,,Organisational framework addresses LLM selection governance TCO vendor lock-in and shadow AI control.,organisational build configure or buy deployment,enterprise organisations,Framework scores TCO vendor risk lock-in and lifecycle governance to guide defensible LLM selection decisions.,fulltexts/R1881.pdf,ok
+R1884,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1900,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1905,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1908,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1932,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1934,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1935,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1949,Include,Include,,Paper assesses economic viability energy and cost of deploying LLMs across industry settings.,industry deployment,industry healthcare finance and enterprise,Study assesses training and deployment energy and cost trade-offs for industry LLM use.,fulltexts/R1949.pdf,ok
+R1956,Maybe,Include,,Provincial government strategy centres digital sovereignty with a provincial AI node and generative AI regulation.,provincial government data centre sovereign infrastructure,provincial government public administration,Strategy builds sovereignty through regulation a provincial AI Technology Node and public-agent training.,fulltexts/R1956.pdf,ok
+R1963,Maybe,Exclude,E8,Study evaluates ASR and LLM usability for people with language impairments with edge privacy incidental to application.,,,,fulltexts/R1963.pdf,ok
+R1972,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1978,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1992,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R1993,Include,Include,,Cloud and edge LLM deployments are compared for vulnerability detection with privacy-preserving local inference.,edge versus cloud,software security vulnerability detection,Study compares privacy-preserving edge Llama 3 8B against cloud Gemini for vulnerability detection.,fulltexts/R1993.pdf,ok
+R1995,Maybe,Exclude,E7,Excerpts show only title affiliations and references without abstract or methods to judge relevance.,,,,fulltexts/R1995.pdf,ok
+R2001,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2015,Maybe,Include,,Benchmarking framework evaluates local LLM inference across models quantization engines cost energy and quality.,local inference on-premises,general local LLM deployment,Bench360 benchmarks model quantization and engine trade-offs across cost energy and output quality.,fulltexts/R2015.pdf,ok
+R2018,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2020,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2021,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2022,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2028,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2038,Maybe,Include,,Zero-knowledge-friendly quantization study addresses verifiable private LLM inference governance and auditing.,verifiable private inference via zero-knowledge proofs,regulated private LLM governance and auditing,Integer quantization sharply cuts zero-knowledge proving time and memory versus floating-point quantization.,fulltexts/R2038.pdf,ok
+R2048,Include,Exclude,E7,Excerpts show only front matter and references without abstract or methods to judge relevance.,,,,fulltexts/R2048.pdf,ok
+R2051,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2056,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2062,Maybe,Include,,Local SLM checkability framework keeps sensitive network data inside the operator boundary and escalates unsafe outputs.,local SLM on-premises network,network automation operations,Checkable tasks with deterministic intrinsic checks can deploy locally while others escalate to frontier models.,fulltexts/R2062.pdf,ok
+R2066,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2068,Include,Include,,Enterprise agent runtime decouples LLM providers and enforces safety constraints for production business systems.,enterprise on-premises or cloud-switchable agent runtime,enterprise business systems,AgentRuntimeManager supports provider switching and filters LLM-proposed fixes through layered safety constraints.,fulltexts/R2068.pdf,ok
+R2069,Include,Include,,Benchmark evaluates whether enterprise LLM agents leak sensitive context across simulated enterprise workflows.,enterprise LLM agents,enterprise workflows,Frontier agents frequently leak sensitive context revealing privacy failures in enterprise retrieval settings.,fulltexts/R2069.pdf,ok
+R2074,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2079,Include,Exclude,E7,Excerpts show only the start of the abstract and references without deployment or methods to judge relevance.,,,,fulltexts/R2079.pdf,ok
+R2082,Include,Include,,Cloud and on-premises LLMs are directly compared for urgent patient-portal message screening in hospitals.,cloud versus on-premises,hospital patient-portal triage,On-premises models matched cloud sensitivity of 0.97 or higher for urgent message detection.,fulltexts/R2082.pdf,ok
+R2085,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2092,Include,Exclude,E8,Study evaluates a cognitive scaffolding module for coding learning with a local LLM incidental to pedagogy.,,,,fulltexts/R2092.pdf,ok
+R2094,Include,Include,,Survey unifies collaborative inference and learning between edge SLMs and cloud LLMs for latency privacy and cost.,edge-cloud collaborative hybrid,edge-cloud LLM systems,Survey presents a unified taxonomy of edge-cloud collaborative inference and learning across algorithms and execution.,fulltexts/R2094.pdf,ok
+R2099,Include,Exclude,E7,Excerpts show only title affiliations and references without abstract or methods to judge relevance.,,,,fulltexts/R2099.pdf,ok
+R2103,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2112,Include,Include,,Private inference framework protects prompts sent to online LLMs through decomposition and pseudo-prompts.,online cloud LLM with prompt privacy protection,general online LLM services,ConfusionPrompt improves the privacy-utility trade-off over existing text perturbation methods for online inference.,fulltexts/R2112.pdf,ok
+R2131,Include,Include,,Trusted execution environment framework lets a small model filter sensitive input before a large cloud model responds.,trusted execution environment hybrid,privacy-sensitive user queries,CoTrust balances privacy efficiency and generation quality by combining SLMs in TEEs with external LLMs.,fulltexts/R2131.pdf,ok
+R2133,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2139,Include,Exclude,E8,Chapter combines crowds and LLMs for strategic forecasting without addressing private LLM deployment or governance.,,,,fulltexts/R2139.pdf,ok
+R2145,Include,Include,,Self-hosted platform addresses regulatory data quality and governance for regulated industries with LLM-assisted rules.,self-hosted on-premises,regulated banking insurance and life sciences,DataGuard integrates LLM rule authoring lineage and regulatory rule packs while keeping regulated data self-hosted.,fulltexts/R2145.pdf,ok
+R2162,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2163,Include,Include,,Local open-source LLMs are evaluated for article screening to avoid cloud privacy and copyright risks.,locally deployed open-source,academic literature review screening,Study evaluates 11 local LLMs for screening and develops a practical privacy-preserving workflow for reviews.,fulltexts/R2163.pdf,ok
+R2173,Include,Include,,Private-cloud industrial platform integrates knowledge graphs and LLMs for manufacturing planning and execution.,private cloud cloud-fog-edge,industrial manufacturing CAM and CNC,Platform cut programming and preparation time by 40.27 percent and single-piece machining time by 12.29 percent.,fulltexts/R2173.pdf,ok
+R2176,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2178,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2195,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2196,Include,Include,,Reproducible pipeline selects locally deployed open-weight LLMs for clinical free-text annotation in hospitals.,locally deployed on-premises,hospital surgical data science,Local LLMs reached F1 0.985 for vomiting and 0.979 for nausea with sub-two-second inference per report.,fulltexts/R2196.pdf,ok
+R2197,Include,Include,,Decision method identifies suitable production processes and guides on-premises versus cloud LLM deployment choices.,on-premises or cloud production deployment,manufacturing production processes,Two-part method identifies suitable processes and assesses deployment type model size and knowledge transfer.,fulltexts/R2197.pdf,ok
+R2199,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2207,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2212,Maybe,Exclude,E8,Conceptual essay addresses general AI digital sovereignty and inequality without LLM-specific deployment analysis.,,,,fulltexts/R2212.pdf,ok
+R2213,Include,Include,,Chapter examines how LLMs challenge scientific knowledge production and digital sovereignty through infrastructure.,sovereign scientific knowledge infrastructure,academic research and libraries,LLMs reshape knowledge production through infrastructural entanglements that challenge digital sovereignty in science.,fulltexts/R2213.pdf,ok
+R2215,Include,Include,,Distributed context management system supports LLM services across geo-distributed edge nodes for latency and privacy.,geo-distributed edge,mobile and autonomous LLM services,DisCEdge reduces latency and bandwidth overhead versus client-side context storage at the edge.,fulltexts/R2215.pdf,ok
+R2216,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2226,Include,Include,,Fine-tuned Gemma model targets offline edge deployment for elevator emergency response under constrained resources.,offline edge embedded,elevator emergency response systems,QLoRA fine-tuning adapts Gemma-2-9B for Turkish elevator emergency scenarios on offline embedded panels.,fulltexts/R2226.pdf,ok
+R2227,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2244,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2246,Include,Include,,Fully offline edge RAG framework supports aerospace maintenance querying without cloud connectivity.,fully offline edge,aerospace asset health management,Offline edge RAG enables natural-language querying of maintenance documentation in connectivity-constrained environments.,fulltexts/R2246.pdf,ok
+R2254,Maybe,Exclude,E4,Editorial summarises LLM ethics in health without primary evidence or a private deployment analysis.,,,,fulltexts/R2254.pdf,ok
+R2256,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2278,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2285,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2286,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2287,Include,Include,,Enterprise router study evaluates model selection from metadata including capacity discounts and deployment constraints.,enterprise model routing and selection,enterprise language-model deployment,Capability filtering produced the lowest routing regret favouring transparent selection over leaderboard lookup.,fulltexts/R2287.pdf,ok
+R2292,Include,Include,,Error-driven optimization improves on-premises small models for arithmetic reasoning in regulated tabular workflows.,on-premises small language models,regulated finance and healthcare tabular workflows,Error-driven prompt optimization improves on-premises SLM arithmetic reasoning while keeping sensitive data local.,fulltexts/R2292.pdf,ok
+R2294,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,extract_failed
+R2297,Include,Include,,Strategic framework builds Basque corpora open models and infrastructure for digital sovereignty and linguistic inclusion.,sovereign open language-model infrastructure,Basque language public institutions,Euskorpora creates corpora and open models as a transferable model for linguistic digital sovereignty.,fulltexts/R2297.pdf,ok
+R2304,Include,Include,,Local LLM agents are evaluated for producing correct reliable data-engineering artifacts in mobility workflows.,locally deployed open-weight agents,mobility data engineering,Study evaluates whether local LLM agents can produce correct and reliable engineering artifacts for mobility workflows.,fulltexts/R2304.pdf,ok
+R2309,Include,Include,,Six locally hosted LLMs are evaluated for structured extraction from Polish hypertension clinic notes under GDPR.,locally hosted on-premises,Polish hypertension clinic,Best local models reached micro-F1 68 to 71 percent but over-reporting must be controlled before clinical deployment.,fulltexts/R2309.pdf,ok
+R2314,Include,Include,,Small locally deployed LLM is tested against cloud models for enterprise ERP text-to-SQL reporting.,locally deployed small LLM versus cloud,enterprise ERP reporting,Study tests whether a small locally deployed LLM can compete with cloud LLMs for enterprise text-to-SQL reporting.,fulltexts/R2314.pdf,ok
+R2317,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2330,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2362,Include,Include,,Federated framework combines cloud LLM knowledge with on-device SLMs for low-latency privacy-preserving inference.,federated edge-cloud hybrid,real-time latency-sensitive systems,Floe keeps personal data and fine-tuning on-device while the cloud LLM contributes general knowledge.,fulltexts/R2362.pdf,ok
+R2364,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2369,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2374,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2388,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2411,Include,Include,,Cascaded routing method uses partial local generation to decide escalation to a stronger expert model.,cascaded local-to-cloud routing,general LLM deployment,Generation-gated routing uses partial local generation as information to cut cost versus post-generation routing.,fulltexts/R2411.pdf,ok
+R2415,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2426,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2427,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2430,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2450,Include,Include,,Governance-first reference architecture addresses MLOps foundation models and trustworthy AI in financial cloud deployment.,governed cloud across AWS Azure and Google Cloud,financial services banks insurers and capital markets,Paper links MLOps foundation-model access and trustworthy AI governance across three major cloud providers.,fulltexts/R2450.pdf,ok
+R2454,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2468,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2478,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2485,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2493,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2494,Include,Include,,Study assesses security vulnerabilities of edge-deployed quantized LLMs operating on personal devices.,edge-deployed on personal devices,edge LLM security,Study examines security implications of quantized edge LLMs under strict computation and resource constraints.,fulltexts/R2494.pdf,ok
+R2498,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2501,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2504,Maybe,Include,,Survey maps inference I/O bottlenecks and optimisations across the memory hierarchy for LLM serving.,cloud/edge inference serving systems,enterprise and industry LLM inference deployment,Stacking optimisations shifts the dominant bottleneck between weight and KV-cache I/O.,fulltexts/R2504.pdf,ok
+R2513,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2517,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2534,Maybe,Exclude,E7,"Excerpts show only references and front matter, too thin to judge relevance.",,,,fulltexts/R2534.pdf,ok
+R2541,Maybe,Include,,Local LLM with RAG and adaptive learning keeps student data private under local control.,local on-device LLM,schools and education,Local LLM with RAG and adaptive learning keeps student data private under local control.,fulltexts/R2541.pdf,ok
+R2546,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2550,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2551,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2554,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2561,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2572,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2576,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2579,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2582,Maybe,Exclude,E8,"Contribution is task-automation optimisation for edge IoT, with LLM deployment incidental.",,,,fulltexts/R2582.pdf,ok
+R2584,Maybe,Exclude,E8,"Contribution is clinical depression detection accuracy, not LLM deployment or governance.",,,,fulltexts/R2584.pdf,ok
+R2585,Maybe,Exclude,E8,"Contribution is model selection for mobile code generation, with self-hosting only one criterion.",,,,fulltexts/R2585.pdf,ok
+R2589,Maybe,Exclude,E8,"Contribution is cancer prognostic stratification from clinical notes, a domain application.",,,,fulltexts/R2589.pdf,ok
+R2593,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2594,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2611,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2617,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2620,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2625,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2628,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2629,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2631,Maybe,Exclude,E8,"Contribution is a maintenance multi-agent system, with LLM deployment incidental.",,,,fulltexts/R2631.pdf,ok
+R2635,Include,Include,,On-premises observability architecture for private 5G explicitly trades data sovereignty against accuracy.,on-premises private 5G observability,industrial environments,Layered validation mitigates operational risk but quantized edge models reach only 27.7% correctness.,fulltexts/R2635.pdf,ok
+R2646,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2647,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2648,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2650,Maybe,Include,,Argues firms must keep LLM coding prompts and outputs inside private or on-premises deployments.,private/on-premises LLM coding tools,commercial software engineering firms,Firms must tag and review AI-generated code and keep prompts private to manage security risks.,fulltexts/R2650.pdf,ok
+R2654,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2658,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2674,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2676,Include,Include,,Evaluates local LLM judges required because regulation bars hosted judges for personal data.,local single-workstation LLM judges,regulated organisations under data-protection law,"Locally runnable judges perform worst on verifiable rubrics, widening the human alignment gap.",fulltexts/R2676.pdf,ok
+R2680,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2685,Include,Include,,Reframes local LLMs as a plasticity layer for persistent adaptation beside fixed cloud models.,hybrid local-cloud,user-side adaptation in shared cloud services,Local LLMs provide persistent user-side adaptation that fixed shared cloud services cannot support universally.,fulltexts/R2685.pdf,ok
+R2689,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2691,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2701,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2706,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2713,Include,Include,,Large-scale empirical study of self-hosted LLM deployments and their security exposure.,self-hosted open-source and commercial frameworks,industry organisations deploying LLMs publicly,"Internet-wide scan found 320102 public-facing LLM deployments, many insecurely exposed.",fulltexts/R2713.pdf,ok
+R2717,Maybe,Include,,Reports a self-measurement harness for governing a constitutional runtime over a hosted model.,hosted LLM with operator constitutional runtime,single-operator advisory firm,Scaffold-layer instruments measure runtime quality regressions that model-level evaluation misses.,fulltexts/R2717.pdf,ok
+R2722,Maybe,Exclude,E8,"Contribution is a confidence-scoring framework for health monitoring, with edge deployment incidental.",,,,fulltexts/R2722.pdf,ok
+R2723,Maybe,Exclude,E3,Model pre-training and fine-tuning study for clinical prediction with no deployment or governance connection.,,,,fulltexts/R2723.pdf,ok
+R2725,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2740,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2741,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2748,Include,Include,,Defends quantized LLMs on edge devices against jailbreak attacks with a hardware-enhanced framework.,quantized LLMs on edge devices,edge deployment organisations,MOMAT combines retrieval and hardware acceleration to defend quantized edge models against jailbreaks.,fulltexts/R2748.pdf,ok
+R2749,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2753,Include,Include,,Proposes a four-layer trust and governance framework for enterprise LLM data enrichment.,enterprise LLM data enrichment pipelines,enterprise data platforms,Four-layer trust framework with a maturity model bridges uncertainty quantification and institutional trust.,fulltexts/R2753.pdf,ok
+R2757,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2765,Maybe,Exclude,E8,"Contribution is n8n and LLM network automation, with self-hosting only a secondary advantage.",,,,fulltexts/R2765.pdf,ok
+R2766,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2767,Include,Include,,Qualitative policy analysis of India's digital sovereignty and algorithmic governance under the AI duopoly.,national sovereign AI infrastructure,Indian government and digital economy,India can resist technological subjugation but is not yet algorithmically self-sufficient.,fulltexts/R2767.pdf,ok
+R2790,Include,Include,,Survey of model compression and system optimisation enabling LLM inference on device.,on-device/edge LLM inference,resource-constrained devices and edge deployments,Survey maps compression and system optimisation techniques enabling LLM inference on device.,fulltexts/R2790.pdf,ok
+R2793,Include,Include,,Benchmarks on-premise open-weight LLMs against cloud models for vulnerability detection under data-sovereignty constraints.,on-premise open-weight LLMs on consumer hardware,organisations handling regulated or proprietary source code,"Best local configuration reached F1 0.900, near cloud models, without specialised infrastructure.",fulltexts/R2793.pdf,ok
+R2794,Include,Include,,Compares local and cloud LLMs for extracting vulnerabilities from scanner reports under confidentiality constraints.,on-premise local LLMs versus cloud APIs,cybersecurity teams handling vulnerability scanner reports,"Best local model trails cloud by only 1.2 points in fidelity, making model choice decisive.",fulltexts/R2794.pdf,ok
+R2796,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2801,Include,Include,,"Compares on-premises and cloud-API LLM deployment for agentic systems on performance, hardware and cost.",on-premises versus cloud APIs,organisations deploying agentic LLM systems,"Comparative analysis weighs technical, operational and financial viability of local versus cloud deployment.",fulltexts/R2801.pdf,ok
+R2802,Include,Include,,Studies denial-of-service attacks on production cloud LLM services via unbounded inference.,cloud-based LLM services,production LLM service providers,Crafted inputs can trigger unbounded reasoning that exhausts backend compute and denies service.,fulltexts/R2802.pdf,ok
+R2804,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2805,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2807,Include,Exclude,E8,"Contribution is pancreatic cancer staging accuracy, with offline deployment only the setting.",,,,fulltexts/R2807.pdf,ok
+R2808,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2809,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2810,Include,Include,,Proposes confidential LLM serving on commodity trusted execution environments for cloud inference.,confidential cloud inference via commodity TEEs,cloud LLM inference services handling sensitive requests,OpenPCC enables open and confidential LLM serving on commodity trusted execution environments.,fulltexts/R2810.pdf,ok
+R2817,Include,Include,,Hybrid local-cloud architecture routes sensitive data locally and cuts cloud costs for education.,hybrid local-cloud with air-gapped local zone,higher education institutions and cybersecurity labs,Hybrid routing cut cloud API costs about 65% while keeping sensitive data in an air-gapped zone.,fulltexts/R2817.pdf,ok
+R2833,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2834,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2835,Maybe,Exclude,E8,"Conceptual TOE adoption model for rural SMEs, not an evaluation of controlled LLM deployment.",,,,fulltexts/R2835.pdf,ok
+R2836,Include,Include,,Measures per-node performance and memory limits of LLM inference on CPU-only edge nodes.,CPU-only edge nodes,distributed edge deployments,"A 7B model needs 20 GB per node as memory bandwidth, not compute, limits CPU-only inference.",fulltexts/R2836.pdf,ok
+R2838,Include,Include,,Side-by-side analysis of localised LLMs on Raspberry Pi edge hardware via Python and Rust clients.,localised LLMs on Raspberry Pi edge hardware,resource-constrained edge deployments,Rust clients cut cold-start delays sharply while steady-state throughput matches Python.,fulltexts/R2838.pdf,ok
+R2848,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2856,Include,Include,,Local multimodal LLM architecture keeps all smart-environment analytics processing on local hardware.,edge-resident local multimodal LLMs,smart indoor environments,Local multimodal LLMs achieved 100% accuracy on structured queries with all processing local.,fulltexts/R2856.pdf,ok
+R2859,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2861,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2878,Include,Include,,Fully offline voice assistant using local LLMs for smart building management without external services.,offline edge AIoT with local LLMs,smart building management,Fully offline voice assistant reached 96.67% task success without sending audio or logs externally.,fulltexts/R2878.pdf,ok
+R2882,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2883,Include,Include,,Compares locally deployed LLMs for privacy-preserving extraction from sensitive debt letters.,locally deployed LLMs,debt collection casework handling sensitive personal data,"Larger local LLMs reached 95.2% F1, making them the most viable private document-processing option.",fulltexts/R2883.pdf,ok
+R2886,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2890,Include,Include,,Systematic privacy risk profile of 20 LLM access configurations from local to cloud under GDPR and NIS2.,"local, hybrid and cloud LLM access architectures",organisations using LLM coding assistants under GDPR/NIS2,Pure local solutions scored mean privacy risk 0.8/10 versus 7.3/10 for commercial cloud baselines.,fulltexts/R2890.pdf,ok
+R2891,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2898,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2900,Include,Include,,Profiles token flows and latency costs across MCP deployment topologies from local to commercial.,local to commercial MCP deployment topologies,organisations deploying MCP-based LLM agents,ProMCP attributes token-flow and latency costs across MCP pipeline stages and deployment topologies.,fulltexts/R2900.pdf,ok
+R2902,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2905,Maybe,Exclude,E8,"Contribution is prompt variability in acute-care scenarios, with local deployment only the setting.",,,,fulltexts/R2905.pdf,ok
+R2909,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2927,Include,Include,,RAG framework grounds enterprise LLM code generation in organisational security policies and standards.,enterprise LLM-assisted software development,enterprise software teams with sensitive data and regulated workflows,Retrieval-augmented secure coding context grounds LLM generation in organisational security policies.,fulltexts/R2927.pdf,ok
+R2934,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2936,Include,Include,,Locally hosted hybrid-RAG tutor reclaims pedagogical control and privacy from commercial LLM APIs.,locally hosted LLMs within institutional infrastructure,higher education DSP teaching,Hybrid-RAG local LLM tutor preserves privacy and pedagogical control at controlled cost.,fulltexts/R2936.pdf,ok
+R2939,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2948,Include,Exclude,E8,"Short benchmark of LLMs for clinical concept extraction, a domain application without deployment focus.",,,,fulltexts/R2948.pdf,ok
+R2962,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2969,Include,Include,,Local-first RAG research assistant platform built on local LLM inference and microservices.,local-first LLM inference with microservices,researchers handling scholarly literature,Local-first RAG platform supports the research lifecycle privately via local inference and microservices.,fulltexts/R2969.pdf,ok
+R2979,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2984,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2985,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2991,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R2997,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3002,Maybe,Exclude,E8,"Contribution is converting maintenance manuals to S1000D, with the local LLM only a tool.",,,,fulltexts/R3002.pdf,ok
+R3005,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3006,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3009,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3010,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3024,Include,Exclude,E8,"Contribution is schema-guided prompting for text-to-SQL, with local deployment only the setting.",,,,fulltexts/R3024.pdf,ok
+R3038,Include,Include,,"Capability-risk framework compares frontier and open-weight ecosystems on deployment control, governance and cost.",frontier cloud and open-weight local ecosystems,education and business organisations procuring generative AI,"Organisations should replace leaderboards with use-case portfolios, risk tiers and local evaluations.",fulltexts/R3038.pdf,ok
+R3042,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3044,Include,Include,,Self-hosted AI coding assistant keeps code generation local for security and data control.,self-hosted local LLM coding assistant,developers and organisations in secure or offline environments,"Self-hosted assistant enables real-time code generation without external APIs, preserving data control.",fulltexts/R3044.pdf,ok
+R3045,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3058,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3063,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3066,Include,Exclude,E8,"Contribution is Q-matrix generation for educational testing, with local deployment only the setting.",,,,fulltexts/R3066.pdf,ok
+R3067,Include,Include,,Compares in-hospital open-weight and closed-weight cloud LLMs for simplifying radiology reports privately.,in-hospital open-weight LLMs versus cloud closed-weight,hospitals simplifying radiology reports for patients,In-hospital open-weight models simplify reports comparably to GPT-4o while keeping patient data private.,fulltexts/R3067.pdf,ok
+R3071,Maybe,Include,,Secures LLM intellectual property during deployment via weights decomposition and secure inference.,secure deployment of proprietary LLMs,organisations deploying valuable LLM intellectual property,Weights decomposition enables secure inference that protects model IP during deployment.,fulltexts/R3071.pdf,ok
+R3072,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3076,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3077,Maybe,Exclude,E8,"Contribution is a supermarket product-navigation kiosk, a retail domain application.",,,,fulltexts/R3077.pdf,ok
+R3079,Include,Include,,Evaluates energy efficiency and performance of local LLM inference on CPU versus GPU.,local LLM inference on GPU cluster versus CPU,software development workflows using local LLMs,"GPU cluster cut runtime over 99.8% and energy up to 89.4%, but hardware changed code outputs.",fulltexts/R3079.pdf,ok
+R3083,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3097,Include,Include,,Global landscape review of sovereign AI supercomputers as biomedical research infrastructure.,national sovereign AI supercomputers,biomedical research infrastructure globally,Review maps the global sovereign AI supercomputer landscape for biomedical research.,fulltexts/R3097.pdf,ok
+R3103,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3110,Maybe,Include,,Complexity-ladder framework evaluates on-premise local LLMs as autonomous tool-calling agents.,on-premise local LLM agents on consumer GPU,organisations running autonomous LLM agents locally,"Most local-agent failures trace to instruction and decision layers, not raw model capacity.",fulltexts/R3110.pdf,ok
+R3113,Include,Include,,Tests whether deterministic scanners detect insecure code from a local LLM in CI/CD pipelines.,local LLM integrated into cloud-native CI/CD pipelines,enterprise DevSecOps teams,"Deterministic scanners consistently failed to detect insecure AI-generated code, revealing systemic blind spots.",fulltexts/R3113.pdf,ok
+R3116,Include,Include,,Factorial evaluation of layered security controls at enterprise LLM execution boundaries.,enterprise LLM execution boundary with layered controls,enterprise LLM applications,"Policy enforcement contributed most to blocking threats, with full controls blocking all benchmarked attacks.",fulltexts/R3116.pdf,ok
+R3134,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3137,Include,Include,,"Compares cloud, on-premises and hybrid LLM adoption challenges in enterprises directly.","cloud, on-premises and hybrid LLM deployment",Arab enterprises,Hybrid deployment offers flexibility and control but needs advanced coordination and governance readiness.,fulltexts/R3137.pdf,ok
+R3151,Include,Include,,Tiered hybrid architecture aligns LLM deployment with defence data classification and sovereignty needs.,tiered hybrid: government cloud enclave plus air-gapped on-premises,national defence organisations,Tiered architecture aligns deployment model with military data classification for secure LLM adoption.,fulltexts/R3151.pdf,ok
+R3165,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3175,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3179,Maybe,Exclude,E8,"Studies OS-level detectability of LLM safety refusals, not deployment, governance or sovereignty.",,,,fulltexts/R3179.pdf,ok
+R3192,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3206,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3213,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3224,Maybe,Include,,Proposes CMIF confidential inference framework combining client TEE and GPU servers with differential privacy.,client-side TEE with GPU servers,confidential LLM inference,CMIF reduces TEE inference latency and communication while protecting data privacy.,fulltexts/R3224.pdf,ok
+R3233,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3237,Include,Exclude,E8,Benchmarks local LLM requirements extraction; local deployment is incidental to the extraction task.,,,,fulltexts/R3237.pdf,ok
+R3239,Maybe,Include,,"Protects on-device LLMs with Arm TrustZone, addressing memory efficiency and secure NPU sharing.",on-device TEE (Arm TrustZone),mobile and edge LLM deployment,TrustZone design protects proprietary on-device models while balancing memory and inference speed.,fulltexts/R3239.pdf,ok
+R3248,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3255,Maybe,Exclude,E8,Accelerates streaming video LLM inference via KV cache retrieval; no deployment or governance focus.,,,,fulltexts/R3255.pdf,ok
+R3264,Include,Exclude,E8,Evaluates open-weight LLMs for clinical SOAP notes; deployment sovereignty is incidental to clinical documentation.,,,,fulltexts/R3264.pdf,ok
+R3267,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3285,Maybe,Exclude,E8,Reviews generative AI mediation of local knowledge in tourism; not about LLM deployment or governance.,,,,fulltexts/R3285.pdf,ok
+R3286,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3301,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3303,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3311,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3312,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3317,Maybe,Include,,Presents a privacy-preserving conversational AI framework operating entirely on local infrastructure with RAG.,local on-premises RAG deployment,organisational conversational AI,Local RAG chatbot preserves privacy and adds personalised recommendations without cloud dependence.,fulltexts/R3317.pdf,ok
+R3318,Maybe,Include,,"Framework for selecting AI instructional technology includes data residency, FERPA and governance criteria.",institutionally governed procurement with data residency,US higher education institutions,"FERPA compliance, accessibility and data residency are non-negotiable institutional procurement criteria.",fulltexts/R3318.pdf,ok
+R3321,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3322,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3325,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3326,Include,Exclude,E8,Applies RAG and low-resource LLMs to bioinformatics data systems; deployment is incidental to retrieval.,,,,fulltexts/R3326.pdf,ok
+R3328,Maybe,Include,,Locally hosted Llama-based framework detects and mitigates prompt injection attacks in real time.,locally hosted LLM with multi-layer defence,organisational LLM security,Multi-layer framework reached 97.83% accuracy detecting prompt injection attacks.,fulltexts/R3328.pdf,ok
+R3329,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3336,Maybe,Exclude,E8,"Studies storage tiering for generative AI workloads; not LLM deployment, governance or sovereignty.",,,,fulltexts/R3336.pdf,ok
+R3344,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3358,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3360,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3371,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3373,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3374,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3376,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3378,Maybe,Include,,"Surveys blockchain-LLM integration for governance, data sovereignty and model accountability.",decentralised blockchain-governed deployment,"cybersecurity, healthcare and financial services",Blockchain can support LLM data sovereignty and accountability despite throughput and privacy barriers.,fulltexts/R3378.pdf,ok
+R3380,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3381,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3383,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3385,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3386,Include,Include,,Documents on-premises university LLM service built on open-source models for privacy and control.,on-premises university LLM service,higher education (University of Munster),Open-source models enable a privacy-preserving on-premises LLM service for university faculty.,fulltexts/R3386.pdf,ok
+R3388,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3390,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3405,Maybe,Include,,"Compares 25 LLMs for horizon scanning, explicitly assessing on-premises deployment, support and pricing.",on-premises or self-hosted deployment options,health technology assessment horizon scanning,"Nineteen of 25 LLMs support on-premises deployment, with trade-offs in support and pricing.",fulltexts/R3405.pdf,ok
+R3407,Include,Exclude,E8,"Surveys confidential computing for machine learning generally, without LLM-specific examination.",,,,fulltexts/R3407.pdf,ok
+R3409,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3412,Include,Include,,Protects proprietary LLMs against model stealing in edge deployment with CoreGuard defence.,edge deployment with model protection,proprietary LLM edge deployment,CoreGuard blocks model extraction attacks while preserving model capabilities at the edge.,fulltexts/R3412.pdf,ok
+R3413,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3418,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3419,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3422,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3441,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3444,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3445,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3453,Include,Include,,Designs solar-powered on-premises AI units running fine-tuned LLMs offline in remote clinics.,on-premises solar-powered edge units,remote and rural healthcare clinics,Fine-tuned TinyLLaMA on Raspberry Pi enables offline transcription and clinical notes.,fulltexts/R3453.pdf,ok
+R3455,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3457,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3466,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3468,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3469,Include,Include,,"Pilot study of locally deployed LLM chatbot for self-regulated learning, comparing local and cloud modes.",local on-device deployment,higher education self-regulated learning,Local LLMs increased learner trust but were slower and less accurate than cloud models.,fulltexts/R3469.pdf,ok
+R3471,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3473,Include,Include,,"Institutional report setting enterprise AI strategy, including secure scaling, compliance and national security.",enterprise AI portal with commercial AI services,US national laboratory (Los Alamos),Strategy scales enterprise AI securely while aligning with compliance and national security priorities.,fulltexts/R3473.pdf,ok
+R3475,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3486,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3498,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3501,Include,Exclude,E8,Studies generative AI effects on digital governance in Chinese cities; deployment is not the focus.,,,,fulltexts/R3501.pdf,ok
+R3514,Include,Exclude,E8,Analyses generative AI productivity and inequality in the Global South; no deployment focus.,,,,fulltexts/R3514.pdf,ok
+R3520,Include,Include,,Hardware architecture enabling efficient long-context LLM inference at the edge despite KV cache limits.,edge inference hardware (hybrid-bonding),edge LLM deployment,Hybrid-bonding architecture with sparse attention enables efficient long-context edge inference.,fulltexts/R3520.pdf,ok
+R3523,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3525,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3528,Include,Include,,Hybrid small-large model systems for cost-efficient enterprise automation with cloud and edge serving.,hybrid cloud and edge enterprise deployment,enterprise automation and decision intelligence,Hybrid small-large model routing lowers total cost of ownership in enterprise generative AI.,fulltexts/R3528.pdf,ok
+R3530,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3535,Include,Include,,"Framework for infrastructure provisioning across cloud, edge and on-premises for responsible GenAI deployment.","distributed cloud, edge and on-premises provisioning",enterprise generative AI deployment,"Five-domain provisioning framework balances latency, jurisdiction, energy and governance demands.",fulltexts/R3535.pdf,ok
+R3545,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3549,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3552,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3557,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3558,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3563,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3568,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3570,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,extract_failed
+R3573,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3584,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3586,Include,Exclude,E8,"Showcases community applications of open-source LLMs; self-hosting is framing, not the contribution.",,,,fulltexts/R3586.pdf,ok
+R3590,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3591,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3593,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3597,Maybe,Exclude,E8,CRAN package manual for running local LLMs; tooling documentation without deployment analysis.,,,,fulltexts/R3597.pdf,ok
+R3600,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3601,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3603,Include,Include,,"Methodological framework for AI observability of enterprise LLM applications across quality, cost and security.",enterprise LLM deployment observability,enterprise LLM applications,"Four-dimension observability framework covers quality, cost, security, privacy and ethics.",fulltexts/R3603.pdf,ok
+R3605,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3610,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3615,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3616,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3617,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3618,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3620,Maybe,Exclude,E7,"Excerpts show only title page and journal back matter, too thin to judge relevance.",,,,fulltexts/R3620.pdf,ok
+R3625,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3626,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3631,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3633,Include,Include,,Confidential LLM serving system removing encryption overhead via speculative pipelined encryption.,confidential computing GPU services,outsourced LLM serving,Speculative pipelined encryption removes most confidential-computing performance overhead.,fulltexts/R3633.pdf,ok
+R3634,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3636,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3641,Include,Include,,Defines private LLM security levels and optimal silicon solutions for privacy-preserving deployment.,private LLM with silicon-level security,private LLM products and deployments,Private LLMs are categorised by security level with silicon solutions compared on cost and latency.,fulltexts/R3641.pdf,ok
+R3654,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3669,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3670,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3672,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3674,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3675,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3685,Include,Include,,Analyses security of local LLMs for academic research through TAUCHI-GPT evolution and user studies.,local LLM deployment,academic research,"Local deployment risks include prompt injection and RAG failures, mitigated by multi-layered strategy.",fulltexts/R3685.pdf,ok
+R3688,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3690,Maybe,Exclude,E8,Compares single and multi-agent LLMs for inspection reporting; local deployment is incidental to the application.,,,,fulltexts/R3690.pdf,ok
+R3695,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3698,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3717,Maybe,Include,,"TEE-shielded model partition protecting sensitive weights, demonstrated scalable to large language models.",on-device TEE-shielded deployment,on-device model protection,Partition-before-training protects private LLM functions with tenfold lower computational cost.,fulltexts/R3717.pdf,ok
+R3729,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3735,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3746,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3750,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3755,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3760,Maybe,Include,,"Secure distributed federated LLM training using model slicing, one-time pad and trusted execution environments.",federated distributed training with TEE,multi-organisation LLM co-training on siloed data,Model slicing with one-time pad and TEE enables secure federated LLM training.,fulltexts/R3760.pdf,ok
+R3761,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3764,Include,Include,,Trustworthy AI and data governance architecture for enterprise LLM deployments across the lifecycle.,enterprise LLM deployment governance,enterprise platforms,"Governance architecture embeds integrity, ethics and compliance across the LLM lifecycle.",fulltexts/R3764.pdf,ok
+R3766,Include,Include,,Extends RAG workflows for local LLMs on limited-resource processors with local data storage.,local low-resource LLM deployment,local RAG applications,Token-budget-aware RAG workflow runs privately on limited local hardware.,fulltexts/R3766.pdf,ok
+R3767,Include,Include,,Softmax-only LLM architecture optimised for efficient private inference on encrypted inputs.,encrypted private inference,privacy-preserving LLM serving,Softmax-only architecture cuts private-inference communication up to 4.23 times.,fulltexts/R3767.pdf,ok
+R3769,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3772,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3775,Include,Include,,Stakeholder-theory analysis of ethical implications of private LLMs for organisations and society.,private LLMs tailored to organisations,organisational stakeholders,"Stakeholder framework balances privacy, transparency and accountability in private LLM deployment.",fulltexts/R3775.pdf,ok
+R3780,Include,Include,,Builds an on-premises knowledge repository with LLMs for instant organisational information access.,on-premises knowledge repository,organisational information access,On-premises LLM repository gives instant answers while keeping organisational data in-house.,fulltexts/R3780.pdf,ok
+R3781,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3784,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3788,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3791,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3794,Include,Include,,"Designs on-premises RAG with AI agent framework selection using Dify, DSL and Ollama.",on-premises RAG deployment,organisational framework selection,AI agent selects the optimal RAG framework for on-premises deployment.,fulltexts/R3794.pdf,ok
+R3799,Include,Include,,Edge-based LLM inference framework for smart cities with privacy-preserving local processing.,edge-fog-cloud LLM inference,smart city services,Edge framework cuts latency 3.1 times while keeping citizen data local.,fulltexts/R3799.pdf,ok
+R3802,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3806,Maybe,Exclude,E8,General overview of RAG capabilities for generative AI; deployment and governance are incidental.,,,,fulltexts/R3806.pdf,ok
+R3808,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3810,Maybe,Exclude,E8,Evaluates LLMs for analysing qualitative survey responses; no deployment or governance focus.,,,,fulltexts/R3810.pdf,ok
+R3812,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3815,Include,Include,,Benchmarks low-parameter local LLMs for RAG question answering over enterprise knowledge bases.,local desktop LLM deployment,small and medium enterprises,Desktop LLMs show promise for secure offline knowledge question answering despite limited accuracy.,fulltexts/R3815.pdf,ok
+R3819,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3828,Include,Include,,Architectural patterns integrating generative AI into enterprise microservices with cloud and on-premises routing.,hybrid cloud and on-premises microservices,enterprise microservices ecosystems,Integration patterns cut LLM invocation cost 45% with governance and data residency controls.,fulltexts/R3828.pdf,ok
+R3829,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3831,Include,Include,,Pipeline parallelism enabling long-context private LLM inference on heterogeneous cost-effective devices.,local private deployment on commodity devices,micro-enterprises and individual developers,Sequence-scheduled pipeline parallelism enables long-context private LLM inference on weak devices.,fulltexts/R3831.pdf,ok
+R3833,Maybe,Include,,Hybrid cloud environment for telerehabilitation including MedLocalGPT local language model component.,hybrid cloud with local LLM,telerehabilitation healthcare research,Hybrid cloud platform with local GPT supports patient care and rehabilitation research.,fulltexts/R3833.pdf,ok
+R3834,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3836,Maybe,Exclude,E8,Instruction-tunes local LLMs for data preprocessing; local deployment is incidental to the preprocessing task.,,,,fulltexts/R3836.pdf,ok
+R3843,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3845,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3847,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3850,Include,Include,,Integrates open-source LLMs on-premises into Oracle APEX for secure local AI functionality.,on-premises open-source LLMs in Oracle APEX,enterprise low-code applications,On-premises open-source LLMs provide secure local AI without external dependencies.,fulltexts/R3850.pdf,ok
+R3851,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3859,Include,Include,,"Chapter on on-site LLM deployment using consumer GPUs, weighing control, cost and security.",on-site deployment on consumer GPUs,organisational on-premises LLM use,"Consumer GPUs make on-site 7-billion-parameter models feasible, limiting data leakage.",fulltexts/R3859.pdf,ok
+R3862,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3864,Maybe,Include,,Proposes PrivChatGPT privacy-preserving framework for LLMs based on ChatGPT case study.,privacy-preserving LLM framework,generative AI tool use,PrivChatGPT framework preserves user privacy during data curation and inference.,fulltexts/R3864.pdf,ok
+R3865,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3869,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3870,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3879,Include,Include,,On-premises federated learning for LLMs ensuring data sovereignty and Byzantine robustness.,on-premises federated learning,multi-party LLM development,Federated learning with differential privacy preserves data sovereignty against poisoning attacks.,fulltexts/R3879.pdf,ok
+R3880,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3884,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3886,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3891,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3894,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3896,Maybe,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3897,Include,Exclude,E7,Full text could not be retrieved or extracted; eligibility not verified,,,,,download_failed
+R3902,Maybe,Exclude,E3,Fine-tuning study for LLM content moderation; training-focused with no deployment or governance connection.,,,,fulltexts/R3902.pdf,ok

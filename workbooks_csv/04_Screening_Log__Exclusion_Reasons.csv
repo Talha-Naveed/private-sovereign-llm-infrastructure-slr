@@ -1,0 +1,9 @@
+code,criterion,definition
+E1,Consumer chatbot research,Purely consumer-oriented chatbot research without organisational deployment relevance
+E2,Unrelated traditional NLP,Traditional NLP unrelated to modern foundation models or LLM infrastructure
+E3,Training-only research,"Model training research with no meaningful connection to deployment, governance, or organisational infrastructure"
+E4,Opinion without evidence,General AI opinion articles without traceable evidence
+E5,Vendor promotion,Promotional vendor content without independent verification
+E6,Duplicate/superseded,Duplicate or superseded records without additional relevant findings
+E7,Insufficient information,Insufficient accessible information to evaluate relevance
+E8,Out of scope,Research outside the scope of RQ1-RQ4

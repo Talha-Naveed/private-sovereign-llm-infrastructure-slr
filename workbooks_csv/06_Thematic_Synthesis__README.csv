@@ -1,0 +1,14 @@
+"06 Thematic Synthesis: findings, thematic codes, and architecture comparison"
+""
+Coding_Framework: deductive codes from protocol v1.0 plus inductive codes as they emerge (flag origin).
+"Coded_Evidence: one row per extracted finding, linked to study_id and research question. Quote or closely paraphrase with page/section ref."
+"Theme_Summary: per-theme synthesis with study counts, consistency, and certainty rating."
+Architecture_Comparison: evidence-based replacement for the protocol's qualitative starting assumptions; every cell cites study IDs.
+RQ_Evidence_Map: answer scaffold per research question with certainty (PRISMA 2020 item 22).
+""
+"Revision 2026-12-07: refreshed to the 732-study corpus (614 + 118 rerun includes from fulltext_results_rerun.csv); appraisal/coding for the 118 new studies dated 2026-12-07. Phase-2 retrieval of the 1,208 not-retrieved rerun reports was in progress at refresh time; see retrieval_phase2_rerun.json."
+""
+"Revision 2026-12-07: refreshed to the 939-study corpus (614 + 118 rerun includes + 207 phase-2 includes from fulltext_results_phase2.csv); appraisal/coding for the 325 new studies dated 2026-12-07. Retrieval phase 2 complete: 1,208 attempted, 269 recovered, 258 assessed (207 include, 51 exclude); 1,079 reports remain not retrieved. See retrieval_phase2_rerun.json and 08_PRISMA_Flow.md."
+""
+"Revision 2026-12-08: refreshed to the 1,016-study corpus (994 + 22 pre-submission rerun includes from fulltext_results_rerun2.csv); appraisal/coding for the 22 new studies dated 2026-12-08. Pre-submission rerun: OpenAlex Q1 remainder pages 12-13 (400 records, 286 new after dedup); 156 sought, 32 assessed (22 include, 10 exclude), 124 not retrieved. Semantic Scholar still blocked (HTTP 429). See 08_PRISMA_Flow.md and 02_Search_Strategy.md section 12d."
+""

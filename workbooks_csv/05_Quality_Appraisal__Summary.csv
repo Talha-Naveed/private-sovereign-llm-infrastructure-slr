@@ -1,0 +1,1017 @@
+study_id,publication_type,instrument_used,overall_judgement,evidence_strength,weight_in_synthesis,appraiser,date,implication_notes
+R0003,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Detailed private-cloud design with functional prototype but empirical evaluation only outlined using proxy data
+R0004,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Clear delegation test with stratified correctness and unanswerable items, but only six engineers, 40 questions and single-expert coding limit inference."
+R0010,journal,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Ten repeated runs, blinded re-annotation, two benchmarks and multiple baselines support the claims, with Java-only and no scanned 5G function scope stated."
+R0011,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,Detailed local tutor design is evaluated only through a compact perception interview with a limited sample and no learning-gain measures.
+R0012,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Real city deployment and load test, but single site, simulated requests, incomplete governance metrics."
+R0013,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Held-out annotated contracts and five baselines, but vendor evaluated own model on only 24 contracts."
+R0016,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,"Weak venue and vague datasets, baselines and reproducibility undermine claimed ERP framework superiority."
+R0017,preprint,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-06,"Systematizes 62 systems with explicit comparability audit, but arXiv SoK lacks registered protocol and formal bias assessment."
+R0020,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Five ablations with baselines, but synthetic reports, single domain, and LLM-judge metrics limit validity."
+R0022,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Dual automated and human evaluation against layer and cloud baselines is sound, but evidence rests on simulated wallet scenarios and a single human expert."
+R0023,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Prespecified multi-corpus benchmark, strong baselines, bootstrap intervals, open code; semi-synthetic data limits external validity."
+R0025,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Controlled multi-model quantization study across platforms with cloud baseline and latency energy accuracy metrics.
+R0026,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Peer-reviewed edge agent evaluated against RAG and CAG baselines, but single wind-energy dataset limits generalisability."
+R0031,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Multiple VLMs, public and live telecom data, LSTM ARIMA baselines; dataset transparency and reproducibility limited."
+R0032,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Controlled adapter comparison with calibrated judging but small pilot and limited blind user validation
+R0033,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Manual baseline and precision/recall for two local models; narrow Python loop dataset, no strong analyzer baseline."
+R0038,journal,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Eight local models are tested across three independent datasets with shot and temperature ablations, confidence intervals and strong non-LLM baselines."
+R0039,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Coherent lifecycle-by-layer framework with anchored scoring and worked deployments, but evidence selection is targeted and inter-rater reliability is untested."
+R0041,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Simulation with relevant baselines shows gains, but no real-world deployment validation reported."
+R0042,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Formal invariants and baseline evaluation are rigorous, but attacks are simulated and deployment evidence limited."
+R0043,report,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-06,"Vendor technical report relies on a synthetic 100-prompt benchmark and unverifiable confidential deployments, with simulated costs and no independent evaluation."
+R0046,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Real Raspberry Pi evaluation shows large gains, but single 270M model and MMLU limit generalizability and reproducibility detail."
+R0048,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Structured comparison and reproduction, but single small model and one attack template limit generalisability."
+R0050,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Coherent edge architecture evaluated on benchmark and two real experiments; limited baselines and reproducibility detail.
+R0051,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Executable testbed and theory across two models, but simulated feedback limits deployment validity."
+R0053,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,Formal invariants plus single production KYC case; practitioner self-report without independent replication.
+R0054,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Arm CCA multi-cVM prototype with near-native overhead measured; workshop scope and limited workloads.
+R0057,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,Rigorous formal theory across six settings but strong axioms lack empirical testing
+R0062,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Novel TEE auditor tested on 21 codebases; limited ground truth, remote mode reintroduces provider trust."
+R0065,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Open platform with specified architecture and confidence intervals on 509 images, but evaluation is module-level and not a participatory farmer outcome trial."
+R0069,preprint,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-06,"Broad roofline-structured comparison, but no systematic search, selection, or bias appraisal methods reported."
+R0073,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Coherent literature-grounded sovereignty framework, but no empirical implementation or outcome evaluation is reported."
+R0074,report,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Coherent definitional argument grounded in country examples, but it is a policy essay without a systematic evidence method or traceable source base."
+R0075,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Peer-reviewed benchmark with ablations, intervals and error analysis, but no clinical or real-world validation performed."
+R0083,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,"Detailed transparent 70B campaign account, but single case without comparative evaluation."
+R0088,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Multiple schemas, baselines and ablations support claims; public system and local-enterprise comparison strengthen validity."
+R0090,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Systematic multi-metric comparison against industry and state-of-art baselines including privacy utility trainability.
+R0092,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Layer-wise mixed-precision design addresses memory-latency-accuracy trade-offs; hardware evaluation breadth unclear from report.
+R0093,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Lifecycle metrics across Llama Qwen on three tasks with code; single legacy GPU and cost assumptions limit generality.
+R0098,preprint,Reports_CaseStudies,high,strong,primary,Muse,2026-12-06,Independent Stanford synthesis with transparent sourcing and traceable multi-chapter evidence base
+R0100,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Formal privacy analysis, classification/generation utility and multiple attack evaluations with efficiency comparisons."
+R0101,journal,MMAT_Empirical,high,strong,primary,Muse,2026-12-06,"Large IRB-approved chart sample, three-dentist kappa validation on 400 cases and mixed-effects analysis support findings, despite single-centre records."
+R0106,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Shipped mechanism with security analysis and conformance vectors, but limited independent adversarial evaluation."
+R0107,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Clear threat model, comparative designs, prototype tests and artifact support reproducible attestation claims."
+R0108,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Systematic leakage audit and defense evaluation are strong, but constructed QA datasets limit external validity."
+R0109,preprint,MMAT_Empirical,high,strong,primary,Muse,2026-12-06,"Preregistered production audit, human gold, confidence intervals, code released, underpowered comparison acknowledged."
+R0110,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Large corpus and adjusted tests are strong, but LLM-judge validity and retrospective prediction limit inference."
+R0112,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Nine benchmark comparisons show speed gains, but single-author report limits reproducibility and industrial validation."
+R0114,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Strong ObliQA benchmark with BM25 and dense baselines, ablations, transfer test, and explicit grounding-evaluation limits."
+R0121,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"400 disjoint held-out tickets, near-duplicate control, independent judges, five-system controlled comparison."
+R0122,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Structured public-benchmark comparison but relies on vendor-reported saturated metrics without independent verification
+R0123,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Seven models, varied dependency tasks and pipeline ablations; synthetic proprietary-tool reproduction limits external validity."
+R0124,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"132 configurations, six models, three runs, plus physical robotic trials strengthen validity."
+R0125,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Paired controlled host comparisons, mechanism validation and multiple frameworks provide strong reproducible performance evidence."
+R0126,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Controlled same-hardware comparison across two models and load models with reproducibility notes, despite single-GPU scope."
+R0127,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Validated 128-request benchmark with privileged control, but small scale and synthetic workflows."
+R0129,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Stratified tasks, confidence intervals and limitations are reported; synthetic data and sixty questions constrain generalizability."
+R0130,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Detailed cloud-local parameter sweep, yet purpose-built small benchmarks and single author limit generalisability."
+R0131,preprint,Reports_CaseStudies,high,strong,primary,Muse,2026-12-06,Large eight-month provincial deployment across 105 facilities with usage and cost data; open-source and reproducible.
+R0134,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"New PUPA-SD dataset and multiple local models; authors state preliminary results, limited external validation."
+R0135,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Extensive multi-benchmark experiments with strong baselines showing consistent memory and communication gains
+R0137,preprint,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-06,"Over 100 works plus controlled studies distinguishing evidence strength; no reported protocol, dual selection or bias appraisal."
+R0139,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"42 H100 plus 56 A100 runs, formal model and open tool; synthetic loads limit validity."
+R0140,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Credible national HPC deployment blueprint with initial investigations, but quantitative lifecycle evaluation remains limited."
+R0143,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Enterprise on-premise system evaluated on proprietary corpus; LLM-as-judge validity and reproducibility remain limited.
+R0147,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Formal analysis, multiple settings and architectures, attack and defence both evaluated rigorously."
+R0149,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Clear trust boundary and direct microbenchmarks, but headline gains rely partly on estimator-style projected comparisons."
+R0150,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Rigorous attack analysis and bilateral defence evaluated across models datasets and real hardware with code.
+R0152,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Nine benchmarks, theory, and Raspberry Pi validation, but preprint claims and value-learning bottleneck temper confidence."
+R0153,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Formal ZK-friendly definition, nine models, broad precision design space, measured proving costs."
+R0154,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Systematic runtime defense framework with experiments but evaluation scope and baselines remain limited
+R0155,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,Coherent governance argument grounded in crop models; no farm-level empirical evaluation or systematic search method.
+R0156,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Controlled standalone-versus-federated feasibility test reports throughput and memory, but only a three-node 50-query non-clinical testbed is evaluated."
+R0157,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Measured latencies and released code, but pipeline still depends on external STT and TTS APIs."
+R0158,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Reproducible leakage tests support isolation claims, though attack realism and residual credential risks limit validity."
+R0162,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"46-model gold-standard comparison with reliability and discrepancy analysis, but synthetic transcripts limit deployment validity."
+R0164,preprint,MMAT_Empirical,high,strong,primary,Muse,2026-12-06,"Preregistered large synthetic test, public lists, rule baselines, explicit error rates reported."
+R0169,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Multiple networking tasks plus negative control support rule; breadth and frontier-escalation costs remain narrowly tested.
+R0170,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Two commodity machines tested, but synthetic prompts and stand-in model limit clinical validity."
+R0171,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,New MIMIC-derived discordance dataset and hybrid design; evidence confined to one derived clinical dataset.
+R0175,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"RareBench n=1122 with confidence intervals; single local pipeline, corpus-dependent gains, no external validation."
+R0176,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Coherent PIM architecture addressing bandwidth limits but evidence rests on simulation without silicon validation
+R0177,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Joint quality, cost, energy and completion modelling; likely simulated workloads limit deployment generalisability."
+R0181,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Open-source local system with corpus evaluation, but corpus scale and external validity unclear."
+R0182,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Held-out evaluation and calibrated routing are sound, but sample is small and single-context."
+R0183,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Novel contextual-integrity benchmark across frontier models, but simulated enterprise workflows limit ecological validity."
+R0187,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Released synthetic benchmark with independent ground truth, oracle ceiling and bootstrap intervals is rigorous internally, but 150 claims come from one synthetic policy."
+R0189,preprint,MMAT_Empirical,high,strong,primary,Muse,2026-12-06,"Two preregistered campaigns, 52988 attempts, fixed thresholds, replicated follow-up checks."
+R0190,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Implemented defence evaluated on distributed workloads; attack coverage and independent replication remain limited.
+R0191,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Dual-regime operational legal RAG with retriever fine-tuning, though narrow language and domain evaluation."
+R0195,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Multidimensional comparison across four accelerator platforms, but described as initial framework steps with limited tasks."
+R0196,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,Open platform with provenance and safety controls described; no empirical outcome evaluation reported.
+R0197,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Measured hardware-cost evaluation with latency budgets and escalation analysis across routing conditions
+R0202,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Open local architecture is evaluated with practitioner usability and expert interviews, but groups differ, prompt-guideline validation is exploratory and no longitudinal test is reported."
+R0203,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Three public log datasets and systematic privacy-budget and model-scale comparisons are sound, but evaluation is offline and static with no real-time streaming validation."
+R0207,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Clear TEE-GPU design against partitioned baselines; evaluation scope and hardware generalisability remain limited.
+R0209,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Multi-metric evaluation and PPO comparison, but evidence appears simulation-based without field deployment."
+R0211,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Ten local configurations are compared with a TF-IDF baseline on ranking, validity and timing metrics, but the pilot uses only 50 main profiles from one catalogue."
+R0212,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Structured multi-dimensional governance framework, but empirical validation and operational feasibility evidence are absent."
+R0214,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Classifier-gated routing reports latency and cost gains, but classifier validity and dataset detail are limited."
+R0224,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Implemented assurance engine evaluated on 80 executions, but one benchmark and two models only."
+R0225,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Paired experiments and cross-gateway checks support mechanism; evidence centres on specific gateway configurations.
+R0226,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Cost-optimal portfolio modelling gives clear baselines, but assumptions and simulated workloads limit external validity."
+R0230,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Risk-controlled routing with conformal calibration and strong baselines; wireless evaluation setting remains narrow.
+R0232,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Formalised adversarial problems and TEE credential design; practical evaluation scope remains limited.
+R0234,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Multi-backend benchmark honestly shows backend-dependent savings but single local model limits generalisability
+R0235,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Formal latency conditions and large-model system result; robotics task diversity and reproducibility evidence limited.
+R0238,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,"Coherent regulatory framing, but position paper provides no empirical or deployed-system evaluation."
+R0239,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Real local platform addresses workflow burden, but independent comparative and clinical validation are limited."
+R0240,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Very large longitudinal corpus described transparently, but partner-restricted release and selection bias limit verifiability."
+R0245,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Data-local framework with accuracy gains, but narrow healthcare setting and limited comparative detail."
+R0246,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-06,"Sixty-eight studies and PRISMA flow are reported, but screening, appraisal and synthesis reproducibility are thinly documented."
+R0249,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,"Confidential decentralised architecture is plausible, but abstract evidence lacks rigorous benchmarking or deployment evaluation."
+R0250,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Public robot-planning benchmark and aggregation comparisons, but evidence mainly demonstrates architectural feasibility."
+R0255,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Two-component framework with measured decoding speedup; single Vietnamese tutoring context limits generality.
+R0258,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,Real two-plant deployment with quantified failure analysis but small sample and industry authorship
+R0263,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Air-gapped design with hallucination and latency evaluation; single setting and dataset detail limit transferability.
+R0264,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Simulated ground-truth study plus volunteer study, but no real outbreak deployment validation."
+R0265,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Field deployment reconstructs 104 sessions with clustered analyses and an implementation audit, but single-system post hoc logs cannot establish causal failure sources."
+R0267,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Collaborative LLM filter is evaluated for crypto inventory, with dataset specificity and error costs limiting generalisation."
+R0268,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Validated UTAUT-risk model is tested by SEM in 392 staff with thematic analysis, but the single-centre cross-sectional self-report design limits generalizability."
+R0269,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Attack evaluated across datasets, hardware and frameworks, but relies on shared-code Flush+Reload assumptions."
+R0273,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,On-premise demonstration described without quantitative clinical evaluation in reported evidence.
+R0275,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Pathologist-adjudicated gold standard on 893 reports across 196 fields is strong internally, but this preprint has no external cross-institutional validation."
+R0278,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Formal optimization and baselines are clear; numerical setting uses one device-edge model pairing.
+R0288,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Reinforcement orchestration reports latency gains, yet likely simulated edge heterogeneity limits real-world validity."
+R0290,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,ALFWorld evaluation across eight model sizes with ablations isolating both distillation axes against teacher.
+R0292,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Three infrastructure tiers with attacker defender agents; simulated ranges limit real-world validity.
+R0293,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Sound NPU co-design for static graphs but evaluation breadth and device diversity limited
+R0295,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Online edge controller addressing non-stationarity; testbed realism and long-term maintenance evidence limited.
+R0298,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Formal taxonomy, executable micro-worlds and repair pipeline, but no enterprise field validation."
+R0302,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Systematic single-GPU operating envelopes are useful, though telecom site validity is largely modelled."
+R0303,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Large tweet corpus and seven-model comparison, but edge deployability is inferred rather than device-measured."
+R0304,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Co-designed edge inference system addressing UMA contention, evaluation scope limited to specific architectures."
+R0305,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Real FPGA implementation across many models; hardware specificity and agent-optimization reproducibility limit transferability.
+R0306,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Kernel system achieves vendor speedups, but narrow vision-language edge setting limits broader reproducibility."
+R0308,journal,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Ablations isolating prompting and shielding are replicated in simulation and physical hardware-in-the-loop tests, with failure regimes and scale limits reported."
+R0311,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Three benchmarks, local and cloud references, confidence intervals, measured energy, and unseen-pattern generalisation tests."
+R0313,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,LoRA budget-forcing evaluated for edge reasoning; limited device diversity and benchmark breadth.
+R0317,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Working userspace mechanism with honest baseline showing chunked prefill already closes gap
+R0322,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Edge-cloud accuracy comparison via preprocessing; single smart-building context limits generalisability.
+R0323,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"End-to-end TEE evaluation with attestation and overhead measures, but workload breadth limited."
+R0324,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Comparative QLoRA evaluation is structured, but small manual corpus and low absolute accuracy limit validity."
+R0325,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Contextual inquiry and workshop inform design, but formative evaluation is small without large accuracy trial."
+R0326,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Reproducible 18-model hardware benchmark, but single GPU and fixed prompt set."
+R0327,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Integrated design and realistic benchmark show low overhead; trusted-component assumptions remain outside full analysis.
+R0329,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Standardised privilege-escalation tasks compare local and cloud models, though narrow security task limits generalisability."
+R0334,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"On-premise RL pipeline compared with API baselines, but results labelled preliminary and judge-model circularity possible."
+R0336,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,201 expert judgements with confidence intervals and precision recall; single pipeline and hardware contexts.
+R0337,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Large repeated production benchmark with 2784 runs across models pipelines and scenarios
+R0339,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Complete artifact benchmark with workspace and input-structure ablations, runtime, cost and failure analysis."
+R0342,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Harmonized offline and synthetic-traffic studies, but narrow taxonomy and no production validation."
+R0343,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Four machines, matched comparisons and multiple optimisation families provide systematic reproducible applicability evidence."
+R0348,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Novel local abstraction split preserves utility conceptually, but empirical detail in abstract is limited."
+R0350,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,"Unified framework is not validated as an integrated system, reusing a prior authentication pilot and a separate LLM comparison without code, data or clear baselines."
+R0354,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Multiple metrics and expert validation on 237 images, but single clinical dataset context."
+R0356,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Label-efficient design and certification are plausible; dataset breadth and baseline detail are limited in report.
+R0359,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Federated compression design addresses resource asymmetry, but cross-institutional empirical validation remains limited."
+R0360,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Implemented federated trust layer using standard cryptography; empirical security and usability evaluation remains limited.
+R0365,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Fine-grained RL framework for SLM Text-to-SQL; benchmark gains need broader reproducibility evidence.
+R0366,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Well-motivated decoupled speculative design but wireless and evolution evaluation remains narrow
+R0367,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Federated edge-cloud design with heterogeneity handling; privacy and real-device evaluation depth limited.
+R0368,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Unseen-procedure transfer tested including withheld lineage, but simulated calls limit ecological validity."
+R0372,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Plausible hybrid 6G architecture and rationale, but empirical network evaluation is limited."
+R0377,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Free-text 5G evaluation is novel, but LLM-as-judge validity and three-model scope limit conclusions."
+R0379,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Deployed quantized RAG system with code released and latency measured, but prompt development and evaluation reuse the same 200-message set with LLM judging in a single ticket category."
+R0382,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,"Coherent security architecture argument, but no empirical evaluation reported to support claims."
+R0389,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,Coherent uncertainty model with sensitivity analysis; conclusions depend on benchmark assumptions rather than organisational outcomes.
+R0393,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Multi-LoRA serving system targets SLOs in sensitive sectors, with constrained-server evaluation scope."
+R0396,preprint,Reports_CaseStudies,high,strong,primary,Muse,2026-12-06,"Production-scale evidence across 200 applications with traffic-stratified benchmarks, deterministic verifiers, and calibrated judges."
+R0397,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,270 composition runs across three hosted models; public-data slice of five groups only.
+R0401,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,Compliance catalogue asserted by vendor authors without empirical validation or outcome evaluation
+R0403,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,Eight models and formal procurement property with manipulation conditions; enterprise workflow realism remains limited.
+R0407,case_study,Reports_CaseStudies,high,strong,primary,Muse,2026-12-06,"Single-site production case over 74 days with identical-input 14-day seat bake-off and deterministic audit of delivered reports, with single-site generalisability as the main limit."
+R0409,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Local fine-tuned models compared with proprietary systems, but single clinical setting limits generalizability."
+R0411,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Comprehensive open-source system with task evaluation, though benchmark realism and success criteria need scrutiny."
+R0413,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Layered framework tested on 1081-sample benchmark, but machine translation and single framework limit validity."
+R0415,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Original-language qualitative document analysis triangulates legal and partnership records and states implementation limits, but relies on a single analyst and policy design rather than enforcement evidence."
+R0416,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Production gateway at enterprise scale with measured overhead and detailed governance operation.
+R0418,journal,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Real 125-submission benchmark uses two instructor references, confidence intervals and a frontier comparator, while candidly noting the method-versus-size confound and one-course scope."
+R0419,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Evidence-gated design tested under failures and policies; quantitative breadth and independent deployment evidence are limited.
+R0420,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Attack evaluation shows defence bypass, but threat model and federated settings limit generalisability."
+R0422,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,Preprint proof-of-concept tests a GraphRAG local LLM on small curated simulated prompts without patients or patient data and with key baselines omitted for hardware reasons.
+R0423,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Systematic four-model GraphRAG comparison on real EHR schema, constrained to one consumer GPU configuration."
+R0424,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,36-tool MCP framework with OpenDSS and local options; user and outcome evaluation limited.
+R0431,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,Determinism framework with strong claims but single-author work lacking convincing independent evaluation
+R0433,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Multi-model collaboration benchmarked against frontier model; sevenfold cost is estimated, task coverage limited."
+R0436,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Principled isolation design with overhead claims, but evaluation breadth and adversarial coverage limited."
+R0437,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Strong controlled improvement, but only seventy-two curated triage cases limit external validity."
+R0440,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Detailed Hopper and Blackwell characterization with SGLang implementation supports throughput and latency claims.
+R0441,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Production stream of 30233 documents plus benchmark, calibrated cascade and human correction rates."
+R0448,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Large official benchmark, ablations, corrected paired tests, clustered bootstrap and released predictions support robust conclusions."
+R0452,journal,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"On-premises quantized extraction is benchmarked on 103 real letters against attending consensus and human comparators with agreement statistics, limited mainly to one centre, language and model family."
+R0457,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Operational enterprise RAG with grounded evaluation, though single telecom context limits external validity."
+R0458,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Detailed memory architecture for on-premises inference, but evidence appears design-level without deployed hardware validation."
+R0463,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Eight models fine-tuned against base comparisons; shell realism metrics remain partly subjective.
+R0466,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,Rich longitudinal telemetry and costing but single-developer nonrandomised design confounds model comparison
+R0471,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Addresses static attestation versus interactive workflows; prototype evaluation and security analysis scope limited.
+R0480,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Serving system evaluated on cost and residency, but single-GPU private setting limits generalizability."
+R0484,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Credible privacy-by-design institutional integration, with limited quantitative evaluation detail reported."
+R0486,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,"Detailed post-training and HealthBench gains reported, but synthetic dialogue and limited external validation weaken claims."
+R0490,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Attack and defence compared against five baselines, but only 24 tests and perfect scores."
+R0491,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Frozen large task suite and broad model panel are strong; parameterised tasks may not mirror production workflows.
+R0494,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,"ERP knowledge module description offers limited transparent evaluation, baselines, or reproducibility evidence."
+R0500,journal,MMAT_Empirical,high,strong,primary,Muse,2026-12-06,"Peer-reviewed study of 6,624 referrals with hold-out testing, confidence intervals, and expert adjudication."
+R0501,preprint,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-06,Practitioner survey summarises edge techniques; no systematic search protocol or bias appraisal reported.
+R0506,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,Design-science prototype evaluated only on synthetic documents limiting enterprise validity and generalisability
+R0508,preprint,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-06,"Broad transportation survey without reported protocol, comprehensive search, dual selection or bias assessment."
+R0509,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Coherent collaboration taxonomy and trade-offs, but no systematic methods or empirical validation."
+R0511,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,"Full-term real deployment is informative, but single-course evidence limits comparative and generalisable conclusions."
+R0512,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Latent exchange reduces leakage versus text, but latent states may still reveal content and clinical validation is limited."
+R0522,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Multiple models and prompting strategies tested, but synthetic notes and consumer hardware limit validity."
+R0527,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,"Open implementation and regression tests establish contracts only; performance, repair accuracy and production recovery are unevaluated."
+R0528,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Multiple agent harnesses empirically tested for trace tampering, but small harness sample limits scope."
+R0529,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Private-cloud to edge framework described, but reported findings lack quantified comparative evaluation."
+R0533,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Open evaluation framework aligned to EU AI Act and NIST profiles; framework effectiveness evaluation limited.
+R0536,preprint,Reports_CaseStudies,high,strong,primary,Muse,2026-12-06,Transparent from-scratch training criteria with public process and comparative open-weight evaluation
+R0539,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Systematic comparison of eight privacy techniques using leak outcomes across local, TEE and redaction options."
+R0541,preprint,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-06,"Discussion synthesizes layers, but no systematic search, selection, or quality appraisal reported."
+R0543,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Clear multi-model refusal design, though prompt set and legal-task scope are narrow."
+R0546,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Cross-model long-context analysis is informative, but single-user local scope limits broader serving generalizability."
+R0547,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Primary-document audit with evidence-graded rubric, but formative comparison uses only two records."
+R0548,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,Two real interview corpora and human comparison support findings; two models and basic outcome metrics limit scope.
+R0549,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Source-code audit identifies runtime vulnerabilities and tool tradeoffs, though sampled agents limit coverage."
+R0550,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Air-gapped distilled framework reports detection, mapping, hallucination and ablation results on Atomic Red Team, but public synthetic scenarios and restricted data access limit closed-network validity."
+R0555,journal,MMAT_Empirical,high,strong,primary,Muse,2026-12-06,"Two-stage design optimises on n=97 and evaluates on an independent n=99 hold-out against expert consensus and a rule-based comparator, with retrospective monocentric limits acknowledged."
+R0557,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Logit-aware AirComp optimisation evaluated on Qwen3 accuracy, within simulated wireless edge conditions."
+R0558,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Deployed national platform with two-level routing evaluation; single deployment limits external validity.
+R0562,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Tractable joint optimisation with consistent simulation gains but no real base-station deployment
+R0568,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Expert gold labels, 280 reports and calibration; mutable model tag harms reproducibility, single-centre scope."
+R0570,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Motivation study and baseline comparison support design, but evaluation scope remains limited."
+R0578,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Novel multilingual benchmark and mitigation address real court use, with limited external validity."
+R0581,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Edge system reports RAM and latency on laptop CPU, but clinical accuracy validation detail is limited."
+R0582,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Seven benchmarks plus real-device quantization tests, but synthetic teacher data may inflate performance."
+R0584,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Production deployment and detailed SLO benchmarks are persuasive; single-company setting and missing baselines constrain generalization.
+R0585,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Offline medical agent shows large latency advantage, but clinical benchmark validity remains uncertain."
+R0595,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,"On-premise RAG prototype described without reported systematic accuracy, latency, or user evaluation."
+R0598,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Typed declassification protocol with reference monitor and utility cost; depends on authored candidate families.
+R0602,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,"Vendor-authored proof-of-concept evaluates 200 tasks against parameterised assumed baselines rather than a measured live enterprise deployment, so audit gains are not independently verified."
+R0606,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Large PPMI evaluation includes subject-level cross-validation, ablations and explainability checks, but remains single-dataset with a 9.4-point out-of-distribution drop and inflated scan-level headline accuracy."
+R0607,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Hardware-aware joint pruning evaluated on latency size accuracy but search stability concerns remain
+R0608,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,145 live-API tasks and execution-grounded synthesis; new Korean benchmark lacks external validation.
+R0609,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Industrial scenarios with strong SFT-RL gains, but proprietary data limits reproducibility."
+R0611,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Prototype scores 6190 claims across 511 reports with confidence intervals and external judge cross-checks, but primary LLM judging and exclusion of critical omissions leave a material validity gap."
+R0612,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Production-scale multilingual data and strong hosted baselines support credible latency, cost and accuracy comparisons."
+R0614,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"TCGA multimodal evaluation beats baselines, but single cohort limits generalizability and calibration claims."
+R0615,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,"Real production platform with measured figures, but operator self-report without independent evaluation."
+R0624,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Benchmark, workload and verification results are reported; many coupled components and patent status limit reproducibility."
+R0625,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Verified policy compiler evaluated across services with large violation reductions and deterministic design.
+R0630,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Rigorous repeated benchmark with classical baselines and ablations showing prompt-shape dependence and LLM limits.
+R0632,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,"Assessment platform architecture described; evaluations mainly establish feasibility, validity evidence thin."
+R0637,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Functional vendor-neutral server with broad providers but vendor-authored description lacks independent benchmarking
+R0638,preprint,MMAT_Empirical,high,strong,primary,Muse,2026-12-06,"365-day internet-scale measurement, 4.8 million IP-days, enrichment and survival analysis; probing coverage caveats remain."
+R0639,preprint,MMAT_Empirical,high,strong,primary,Muse,2026-12-06,"84-day, four-deployment honeypot recorded 290,887 interactions, giving strong real-world measurement."
+R0643,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Multi-course deployment, bake-offs and audits are rigorous, but learning outcomes and transferability remain limited."
+R0644,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Private retrieval protocols are implemented and costed, but empirical attack evaluation remains limited."
+R0648,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Structured 202-record review and claim-graded matrix, but not full systematic review methods."
+R0649,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Open prototype and end-to-end characterization are useful; one model workload limits broader serving claims.
+R0650,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Expert-validated harness fitting improves fixed model, but single government analysis context limits transferability."
+R0653,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Modular robotics framework evaluated on one mobile-robot scenario; broader workload generalisation untested.
+R0654,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Square-root ORAM tokenizer compared against PathORAM slowdown; evaluation focused on serving latency.
+R0655,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,Large-scale in-house deployment with cost evidence but single-organisation judge validity remains uncertain
+R0659,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Local skill distillation evaluated for PII protection; cloud refinement and task diversity limit assurance.
+R0662,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Held-out SWE-bench evaluation with confidence intervals, but narrow coding-agent task scope."
+R0663,journal,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Real de-identified records, strong string-matching, sequence-labelling and LLM baselines, ablations, latency and Recall@K, plus released code and a public sample support the constrained on-premises claims."
+R0666,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Seven models are timed over 15 repeats on 250 queries with stability analysis, but a single Korean query set, author-defined thresholds and bundled instruction changes limit generalisation."
+R0667,journal,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Correctness-gated benchmarks across three hardware classes validate the cost model within 2-10 percent at measured points and report regimes favouring recomputation with documented experimental conditions.
+R0669,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,"Extensive sovereign model training and benchmark detail, but evidence is self-reported without independent verification."
+R0673,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Kubernetes self-hosted routing system is evaluated on standard benchmark workloads against static deployment for utilisation and GPU-hours, but evidence is confined to its testbed and classifier training setup."
+R0674,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Local pipeline with execution validation exported 3000 examples, but enterprise-graph specificity limits transferability."
+R0677,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"7852 samples, ten domains, deterministic scoring and orthogonal diagnostic axes."
+R0678,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Regret theory aligns with measured adapter experiments; stochastic and cacheability assumptions bound practical validity.
+R0679,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,"Battlefield edge RAG framework is coherent, but real mission deployment validation appears limited."
+R0696,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Coherent institution-level privacy assurance framework illustrated by composite case, without empirical validation."
+R0697,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,Privacy Guard paradigm proposed with strong zero-leakage claims; rigorous empirical validation not demonstrated.
+R0698,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Real telehealth data from 943 patients compare regex, local Mistral and GPT-4.1 under pseudonymisation, but the 100-note synthetic comparator set was generated by Mistral and regex generalisability is limited."
+R0699,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Novel verifiable-inference protocols with marginal-cost argument but large-model practicality unproven
+R0703,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"79 GPU, model, quantization and context configurations; break-even claims depend on local cost assumptions."
+R0705,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Tutorial coherently compares local, enclave, MPC and FHE inference with cited techniques and open questions, but offers no systematic search or comparative performance benchmarks."
+R0706,journal,MMAT_Empirical,high,strong,primary,Muse,2026-12-06,"1,360 reports, three oncologists, 4,500 reference decisions, and multiple model comparisons."
+R0711,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Strong low-bit training comparisons and speedup evidence, with limited real edge-hardware validity."
+R0712,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Span-projection experiments preserve executable utility, but trusted local predictor assumption needs stronger validation."
+R0717,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Paired runs and approval tests, but 92 columns from one institution only."
+R0718,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,"Ambitious formalism is internally elaborate, but sweeping institutional claims rest on constructed assumptions and selective evidence."
+R0719,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Open urban knowledge tool demonstrates local querying, with limited comparative evaluation and scalability evidence."
+R0721,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Model-fusion experiments include ablations and comparisons, but datasets and reproducibility details are limited."
+R0722,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Temporally controlled CVE-CWE benchmark includes strong baselines, ablations, sensitivity analysis and released code, but closed-set gains do not yet establish label-disjoint performance."
+R0723,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Formal QBEC proof plus adversarial fine-tuning experiments; attack settings are constructed and artificial.
+R0726,journal,MMAT_Empirical,high,strong,primary,Muse,2026-12-06,Large clinician-validated retrospective dataset with balanced modalities and error-free controls
+R0729,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,End-to-end pipeline across four protocols with retrieval and unsafe-write outcomes; manual corpus scope limited.
+R0730,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"On-premise text-to-SQL system compares five enhancements by execution accuracy with human review, but only 48 questions on one production line and synthetic fine-tuning data bound the claims."
+R0731,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Retrieval-first design with large LLM-use reductions, but dataset and deployment breadth limited."
+R0743,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Coherent deterministic grounding architecture, but empirical evaluation in enterprise telemetry is limited."
+R0745,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Large verified request set across 33 conditions, but vendor API involvement requires independent claim verification."
+R0748,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,Broad responsible AI overview for SMEs without empirical evidence or systematic method.
+R0750,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Hardware-in-loop evaluation under realistic wireless conditions is strong; representative implementations limit paradigm-wide conclusions.
+R0751,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Compliance serving stack uses workload-aware tuning and cost baseline, though finance-specific validity is narrow."
+R0752,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Systematic component-wise evaluation of six quantization configurations across two Jetson platforms testing explicit hypotheses.
+R0754,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,On-premises RAG architecture argued for regulatory use; controlled comparative evaluation is limited.
+R0755,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-06,System-as-built case reports no controlled user study or formal answer-quality evaluation and relies on anecdotal latency figures with no local fallback if the upstream managed agent fails.
+R0757,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Multi-source blinded evaluation with confidence intervals and reproducibility materials is strong, but retrospective and simulated Chinese-only data and cloud HPC inference limit generalizability and the on-premises privacy claim."
+R0759,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Transparent single-workstation benchmarks showing feasibility but narrow hardware and bounded workflow scope
+R0761,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Formal de-identification conditions and local verifier; empirical task breadth and adversarial testing limited.
+R0764,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Hybrid FHE evaluated against PEGASUS at 128-bit security, but model-scale practicality unclear."
+R0765,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Training-free routing is compared with learned routers, though privacy and deployment generalisation remain limited."
+R0770,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,"Guardrail architecture is described, but abstract reports no concrete metrics, baselines, or validated satisfaction measures."
+R0771,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"34 models across six conditions with clinician labels, but only 200 radiology questions."
+R0782,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,End-to-end encrypted implementation improves prior timings; eight-GPU cost and partial-encryption setting limit practicality.
+R0783,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Schema-bound instrument control validates safety bounds, but facility and instrument scope are narrow."
+R0785,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Evaluated on AgentDojo and AgentDyn with large attack-success reduction while preserving task completion.
+R0786,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Shared-task local pipeline with deterministic design and macro-F1; single task and dataset.
+R0787,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Convincing full-chain attack demonstration but defensive evaluation and prevalence evidence absent
+R0788,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,Hardware countermeasure architecture described without silicon or rigorous empirical security evaluation in dossier.
+R0789,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,"Prospective one-week pilot with 22 clinicians and governance approval, but outcomes remain preliminary."
+R0790,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Structured synthesis identifies edge security tensions, but search and appraisal methods are not systematic."
+R0791,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-06,"Six-database search with explicit criteria and PRISMA-style flow supports the taxonomy, but no protocol registration, duplicate selection, or risk-of-bias appraisal is reported."
+R0792,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Offline framework reports low false positives within 24GB, but reproducibility and baseline detail are limited."
+R0793,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Ten-model experiment across evidence scenarios, but artificial negotiation task limits external validity."
+R0794,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-06,"PRISMA reporting, duplicate coding with adjudication, and seven-domain critical appraisal are rigorous, but the unregistered protocol and English-only Scopus and Web of Science search without citation searching limit coverage."
+R0795,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Clear security metrics and significant mitigation effects; one agent system and controlled attacks limit external validity.
+R0800,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Edge-fog-cloud maintenance agents address latency explainability, yet industrial longitudinal validation is limited."
+R0801,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,Self-hosted pipeline tested only on dummy lectures with deterministic checks and no expert quality validation.
+R0807,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Sensitivity bound proved and CUDA stack audited; empirical privacy validation remains limited.
+R0809,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Catalog-scale evaluation against production baseline showing fusion closes self-hosted performance gap
+R0810,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Local system compared with competitive baselines on grounding and ambiguity; research-problem validity remains subjective.
+R0811,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"1,381 notes and 10,229 spans with diversity sampling, but synthetic notes limit validity."
+R0813,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Transparent extraction is tested on real reports, but single-task dataset limits broader clinical validity."
+R0815,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Nine engines assessed for speed, memory and fidelity across models with reference comparisons and clear gates."
+R0816,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"5300-task evaluation with ablations, but benchmark is author-created and single domain."
+R0818,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,Real planning case and strong comparators support feasibility; single deployment cannot sustain broad superiority claims.
+R0822,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Selective KV transfer addresses disaggregated inference bottleneck, with rented-cloud evaluation limiting generalisability."
+R0824,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Trilingual 2,000-instance test with API baselines and separate deployment metrics; single building-automation domain."
+R0825,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,Governance-aware system uses unvalidated composite GARS metric; evaluation scale and baselines limited.
+R0830,preprint,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-06,Comprehensive phase-aligned threat systematisation but search protocol and dual selection not demonstrated
+R0831,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,"Curated corpus, instruction tuning, new Tajik evaluation and school pilot; self-created benchmarks limit independence."
+R0833,case_study,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,"Structured strategic framework applied to one national case, but single-case evidence limits transferability."
+R0834,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Well-integrated sovereignty architecture argument, without empirical implementation or evaluation evidence."
+R0836,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Novel sparse-attention side channel demonstrated, but shared-GPU profiling assumptions limit deployment generality."
+R0840,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Role-aware Pareto evaluation across domains, but benchmark configurations may favour heterogeneous designs."
+R0841,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Representative benchmarks and throughput comparisons are solid; authors note embedded-device validation is absent.
+R0842,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,TEE differential-privacy split inference rigorously balances privacy and speed against fully protected baseline.
+R0844,preprint,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-06,Vendor-authored IBM architecture description without independent benchmarking or external validation.
+R0845,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,Open-source self-healing SQL pipeline described; benchmark dataset and comparative evaluation not established.
+R0853,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Working three-tier middleware addressing real fragmentation but comparative evaluation depth limited
+R0854,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Structured prompting with human evaluation in security tasks; sample, rater reliability and generalisability unclear."
+R0858,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,"Federated confidential design described, but no quantitative evaluation against baselines reported."
+R0860,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Transparent narrative review with spectrum framing, but no systematic search or appraisal protocol."
+R0862,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Working swarm prototype evaluated, but controlled workload and single cloud model limit realism."
+R0864,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Real 49.9TB telemetry with baselines and ablation, but single operational setting."
+R0866,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Twenty-nine models, execution tests and three languages are broad; benchmark completions may differ from IDE workflows."
+R0868,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Deterministic local agents reduce invented tool content, but healthcare task scope limits generalisability."
+R0869,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,Live testbed comparison of three architectures with measurable sovereignty metrics; single home-automation setting.
+R0870,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,140 and 860 documents across four programmes comparing three strategies; single document type and country.
+R0876,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,Real advisory grounding plus controlled service study but only seventeen cases three products
+R0880,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,Thai-finance benchmarks for merged on-premise models; initiative-reported results lack independent validation.
+R0890,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,Argumentative thesis with speculative industry claims and limited traceable empirical evidence.
+R0896,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Boundary-specific measurement framework is systematic, though consumer system sample limits generalisation."
+R0898,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Covert fetching attack is clearly demonstrated, but evaluation scope across agents and defenses is limited."
+R0899,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,Formal scaling derivation and taxonomy without empirical validation of predicted optimum.
+R0902,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,Systematic parser variants across models and languages; security labels and prompt-task representativeness bound conclusions.
+R0904,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,"Real closed-network hospital deployment provides ecological validity, though single-site evaluation limits transferability."
+R0908,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,Security-drift argument presented without empirical testing or systematic evidence synthesis.
+R0912,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Two Blackwell platforms isolate serialized bridge cause; throughput and recovery measured against baselines.
+R0922,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Realistic FOIA task on consumer hardware but single small model limits broader conclusions
+R0923,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,Strong trust-paradox argument and inflation demonstration; provider and audit settings limit empirical breadth.
+R0924,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Resource-aware scheduler evaluated on contention and OOM, but shared-host settings remain narrow."
+R0927,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"The 737-case seven-model benchmark uses repeated runs, confidence intervals, and specified local hardware, but the LLM-generated knowledge base and LLM adjudicator create circularity and curated text cases lack prospective clinical validation."
+R0932,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Verifiable DP design and overhead evaluation are rigorous, subject to TEE and threat assumptions."
+R0933,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"RDMA characterization and four-node fine-tuning are detailed, but Apple-specific hardware limits transferability."
+R0935,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Holdout reporting, rule-based and second-model baselines, and detailed reproducibility records are strong, but single-researcher mapping and deterministic synthetic gold labels on 44 holdout cases leave real-document validity untested."
+R0940,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Over 1000 sentences, four directions, multiple baselines, but single corpus family."
+R0941,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Four datasets, seeds, intervals, baselines and artifacts are strong; generated explanations remain unvalidated."
+R0942,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"On-premise RCA benchmark compares retrieval under fixed GPU context, but workstation setting is narrow."
+R0947,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Held-out layout blocks, independent verifier, frontier-model comparisons, and subsystem composition tests."
+R0948,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,DBpedia benchmark to 999K vectors against FAISS baselines; single embedding benchmark limits generality.
+R0950,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,Live course pilot with formative expert evaluation but single-course learning evidence limited
+R0955,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Attack analysis and primitive evaluation on protection-cost tradeoffs; heuristic obfuscation scope remains narrow.
+R0958,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,"Only 43-item benchmark and inter-rater checks, with no student field trial."
+R0963,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,"Real bank deployment supports usability claims, but single-institution evidence limits generalisability."
+R0965,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Local-cloud verification reports strong closure and cost cuts, but single-domain results need independent replication."
+R0974,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Two proved attacks with practical LLaMA recovery and scaling to 405B configurations.
+R0976,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Dual evaluation and broad comparisons support gains; synthetic data and LLM judging create circularity risks.
+R0982,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Protocol leakage analysis and detection address concrete MCP risks, though server coverage limits completeness."
+R0983,preprint,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-06,"Broad confidential-computing survey, but no explicit systematic search protocol or study-selection method reported."
+R0985,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"2000 test sentences, templates treated as variables, three precisions; single biomedical classification task."
+R0989,journal,MMAT_Empirical,low,limited,contextual,Muse,2026-12-06,Proof-of-concept uses synthetic HR data only so organisational validity remains unestablished
+R1005,journal,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Leakage-controlled evaluation on 1,705 procedures with equivalence testing, ablations, error analysis, and a reproducibility statement strongly supports the selective hybrid, although cross-organisation and reviewer user-study validation remain future work."
+R1011,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,Expert comparison and error-pattern analysis across three models; only 49 reports from one clinical domain.
+R1012,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Open-source governance framework with judge-panel comparison, but production compliance validation limited."
+R1013,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Open tool and five varied cases expose attribution seams, though several evaluations are simulated."
+R1018,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Unified TEE-PIM architecture is coherent, but LLM inference evaluation detail in abstract is limited."
+R1020,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Eleven models, seven families, detectors and defences evaluated with recovery rates."
+R1021,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Public traces, ablations and adversarial checks are useful; open-loop replay and synthetic vendors limit realism."
+R1025,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,Small demonstration shows modest RAG precision gain without rigorous comparative or operational evaluation.
+R1026,case_study,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,Peer-reviewed single-hospital implementation report with stakeholder detail; clinical outcome evaluation limited.
+R1027,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"The pre-specified 500-query design with dual review, leakage checks, bootstrap intervals, and paired tests is sound, but automatic RAGAS proxies, two domains, and model-confounded cloud versus on-premises cells limit deployment conclusions."
+R1029,journal,MMAT_Empirical,low,limited,contextual,Muse,2026-12-06,Cost-benefit framework relies on modelling assumptions without empirical deployment data for validation.
+R1032,journal,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Peer-reviewed semi-open deployment study directly evaluating privacy customisation confidentiality tradeoffs
+R1033,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Six merging methods across five medical benchmarks; only two compatible Mistral-derived models tested.
+R1036,preprint,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-06,"Useful SLM-LLM taxonomy, but systematic search and bias appraisal methods not evidenced."
+R1037,journal,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-06,"Comprehensive narrative survey lacks systematic search, selection and critical appraisal methods."
+R1040,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,"Real 8000-document MVLR grounds feasibility, but single avionics domain limits transferability and rigor claims."
+R1041,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Placement and migration framework for heterogeneous edge, evidence mainly controlled evaluation."
+R1043,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Accuracy and energy are jointly measured; dataset detail and commercial energy comparability are insufficiently established.
+R1045,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Comprehensive multi-model analysis links activation approximations to safety loss and evaluates defence.
+R1046,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,"Three-seed comparisons are reported, but unclear train and test separation and sample size, MSA-only ArabicMMLU data, text-overlap metrics, and opaque LLM-judged hallucination scoring undermine medical validity."
+R1048,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Adaptive scheduling improves goodput and latency variability over static baselines across simulated workloads.
+R1050,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Decoupled LoRA adapters evaluated for tool selection and arguments; benchmark breadth and frontier comparison limited.
+R1051,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,Conceptual identity framework with prototype but security procedures constrained by sole LLM control
+R1052,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,Threat-modelled assurance framework informed by three pilots; validation breadth and outcome evidence limited.
+R1056,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,"Production deployment with human QA reported, but vendor-scale claims lack independent evaluation."
+R1058,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"University pilot demonstrates gateway feasibility and engagement, with limited outcome and comparative evaluation."
+R1059,journal,Conceptual,low,limited,contextual,Muse,2026-12-06,"Sovereignty argument is broad and policy-relevant, but no transparent method or systematic evidence base is shown."
+R1064,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Detailed EHR extraction campaign, but single language, hospital context and zero-shot focus."
+R1065,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Direct mobile, edge and cloud measurements are informative; one simplified application and device setting limit scope."
+R1066,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Formal substitution audit compares detection and TEE guarantees, but provider behaviour remains modelled."
+R1069,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"New customs benchmark derived from official rulings, frontier comparisons, accuracy and self-hosting cost analysis."
+R1070,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Co-designed attestation for billion-scale on-device models; threat model centres vendor IP protection.
+R1077,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Privacy-motivated local modelling framework but manufacturing evaluation scale and robustness unclear
+R1079,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,Position paper with formal privacy budgeting and simulation; no deployed-system empirical validation.
+R1080,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Framework demonstrated across tasks, GPUs and engines, but demonstration breadth remains limited."
+R1082,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Direct local-versus-hosted comparison is useful, but tasks, models and CPU setup are narrow."
+R1089,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Token-sharding achieves large speedups versus SMPC, but explicitly trades cryptographic guarantees for performance."
+R1090,preprint,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-06,Only 500 synthetic examples and near-perfect test scores suggest overfitting and leakage risk.
+R1091,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Large factorial design, supervised baseline, effect tests and released configurations support reproducible conclusions."
+R1092,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Black-box replication attack is systematically demonstrated, though defence mission settings limit external validity."
+R1097,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,MPC protocol with measured speedups over prior systems; deployment realism and reproducibility remain limited.
+R1104,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Llama2 7B 13B 70B across Intel TDX SGX and GPU TEEs; systematic cost performance comparison.
+R1107,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Context-aware eviction evaluated for latency gains but workload and hardware diversity limited
+R1108,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,New privacy-preference dataset and local rewriting evaluation; preference realism and attack robustness limited.
+R1109,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Collaborative design cuts UI exposure with measured trade-off, but benchmark generalizability limited."
+R1111,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Formal latency-security optimisation is structured, but wireless validity is mainly simulation-based."
+R1112,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Partially disaggregated prefill addresses heterogeneous imbalance, but datacenter-specific evaluation limits generality."
+R1120,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Mixed-methods study of 180 developers, but self-reported outcomes and limited control detail."
+R1122,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"A real robot and digital-twin implementation with module-level failure analysis and public scripts supports feasibility, but only 20 single-scenario runs, no user study, and cloud speech recognition limit the local deployment claims."
+R1124,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Open prototype in realistic edge setting beats baselines; small testbed and security evaluation limit confidence.
+R1125,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"TEE distilled model matches traditional performance, but semiconductor task scope limits broader claims."
+R1126,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,TEE-assisted edge fine-tuning design addresses data and model IP risks; independent security evaluation limited.
+R1132,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Five LVLMs and two OCR systems on 54 languages; proprietary dataset limits reproducibility.
+R1133,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Real edge deployment with robustness gains but self-constructed preference data threatens validity
+R1134,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Systematic CPU, GPU and NPU comparison by size and precision; limited hardware and workload diversity."
+R1135,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Edge multi-tenant serving design addresses adapter swapping, but evaluation settings remain narrow."
+R1136,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Systematic edge reasoning characterisation, tempered by vendor authorship and narrow hardware scope."
+R1139,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Hessian-aware quantization targets MoE outliers directly, but edge hardware and accuracy scope remain narrow."
+R1141,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"31019 prompts, 163720 runs, four models, eight datasets and multiple routing strategies."
+R1149,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Principled entropy analysis and available code are strengths; encrypted end-to-end deployment remains largely untested.
+R1150,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Edge negotiation benchmark shows persona benefits, yet simulated negotiation limits ecological validity."
+R1153,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Full 3,589-problem Kattis corpus across eight local models; single competitive-programming domain."
+R1154,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,DeepSeek benchmarked across CPU GPU and TDX; limited model range and deployment settings.
+R1155,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Local RAG testing protects intellectual property but single closed-source system limits generalisability
+R1156,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,Perspective identifying four federated military risks; proposed framework lacks empirical or systematic evidence.
+R1158,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Seven fine-tuned clinical models evaluated, but only 61 notes and 1,449 entities."
+R1161,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,"Detailed platform and benchmark reporting, but institutional self-report limits independent verification."
+R1162,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"FastTTS makes edge test-time scaling practical, but reasoning gains versus overhead need broader validation."
+R1164,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Principled federated attention design, but evaluation detail and scale remain limited."
+R1168,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,"The QLoRA pipeline and consumer-hardware timing are clearly specified, but author-built 16- and 42-question benchmarks derived from the training model lack independent held-out scoring, uncertainty estimates, and physical design validation."
+R1169,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Parallel fine-tuning approaches and multiple metrics are informative; proxy datasets and missing ground truth limit validity.
+R1172,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Federated HPC toolkit uses real infrastructure and governance controls, with limited outcome evaluation."
+R1174,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Elastic quantization compared with state-of-the-art methods; gains depend on reported storage-performance configurations.
+R1180,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"On-premise VKG chatbot beats LLM-to-NoSQL baseline; single data-centre domain, weak comparator."
+R1188,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,Coherent governance framework illustrated by Maori case but empirical breadth remains narrow
+R1189,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,Coherent geopolitical sovereignty argument; no systematic method or empirical test of governance claims.
+R1191,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,"Open framework illustrated on defence corpora, but case evidence is demonstrative not comparative."
+R1193,case_study,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,"Four-country theory-grounded comparison is coherent, though case evidence selection transparency is limited."
+R1196,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Algorithm-hardware co-design addresses KV limits, but hybrid-bonding evaluation likely relies on modeled hardware."
+R1198,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,Scattered task subsets and case studies with weak comparative baselines support claims poorly.
+R1199,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Hierarchical design matches repository problem; evidence from one enterprise system restricts generalization.
+R1200,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Regional sovereign model reports aligned gains, but developer-led cultural evaluation may bias validity."
+R1217,preprint,MMAT_Empirical,high,strong,primary,Muse,2026-12-06,Demonstrated cache side-channel leakage of token values and positions across local inference implementations.
+R1218,case_study,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,Hospital-wide deployment with 1028 users and usage data; observational pilot without controlled comparison.
+R1221,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Hybrid triage design preserves auditability with compression but operational validation remains limited
+R1226,journal,Conceptual,low,limited,contextual,Muse,2026-12-06,Enterprise architecture proposal with broad trust claims; no empirical evaluation reported in dossier.
+R1228,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Structured protocol comparison is coherent, but trust recommendations lack empirical validation."
+R1230,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Clear formalisation of opaque billing risks, without empirical audit evidence."
+R1235,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Neural triggers target repository fragmentation on-premise, but comparative evaluation detail is limited."
+R1237,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Baselines show accuracy gains, but single industrial QA dataset limits generalisability."
+R1238,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Multiple architectures, benchmarks and context lengths map tradeoffs; some memory and sampled-task estimates are modelled."
+R1240,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Adaptive edge-private-cloud collaboration improves small models, though deployment heterogeneity evaluation is limited."
+R1243,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Learned embedding obfuscation reduces PII recovery with utility measured; adversarial robustness scope limited.
+R1244,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,PII detection evaluated on synthetic immigration prompts; synthetic data limits real-world validity.
+R1246,preprint,MMAT_Empirical,high,strong,primary,Muse,2026-12-06,Gold-standard dataset with human baseline comparing proprietary and self-hostable models directly
+R1250,preprint,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-06,"Four-paradigm review without protocol, search comprehensiveness, dual selection or bias assessment reported."
+R1256,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,"Argument cites risk statistics, but methods and traceable evidence for claims are weak."
+R1268,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Hybrid design and clinical evaluation are promising, but synthetic validation limits real-world validity."
+R1275,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"MPC-friendly eviction beats prior baselines on latency, but long-sequence MPC scope limits generality."
+R1276,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Formal threat model and simulated attacks with defences, but no real enterprise deployment."
+R1278,case_study,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,"Real Frumecar deployment provides detailed latency, thermal, protocol, and reliability measurements, but 15 queries, a 30-minute reliability test, no answer-accuracy or usability evaluation, and an assumed manual baseline limit conclusions."
+R1281,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Kernel profiling and roofline analysis are rigorous; transformer-scale latencies remain seconds to minutes.
+R1282,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Fine-tuned small models generate configurations on-premise, but network scope and baselines are narrow."
+R1287,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,Journalist-centred pipeline evaluated on two corpora and three models; reliability varies and sample scope small.
+R1288,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Anonymised real incidents with NIST taxonomy and five prompts; single dataset, proprietary comparator opaque."
+R1290,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Useful CWE reformulation with local tuning gains but dataset and cost generalisability limited
+R1294,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Implemented open interface with plugin architecture and usage analysis; causal evaluation of usability limited.
+R1296,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,"Hybrid TEE-blockchain architecture proposed, but performance claims lack robust empirical validation."
+R1298,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Open-source kernels evaluated on standard benchmarks and real GAP9 hardware with power measurements are credible, but the naive speedup baseline, single platform, and absence of language-quality evaluation for tinyLLAMA limit LLM conclusions."
+R1300,preprint,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-06,"Useful compression overview without systematic search, selection or appraisal methods."
+R1301,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Compound-AI blueprint is coherent and enterprise-grounded, but lacks empirical validation of orchestration claims."
+R1302,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,Preliminary demonstration on real cases without reported quantitative accuracy or audit metrics.
+R1306,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Sensitivity analysis and zero-shot baselines support method; deployment overhead and task breadth remain limited.
+R1308,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Enterprise RAG architecture reports latency cost gains, though vendor-style claims need independent replication."
+R1310,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Controlled confidential versus non-confidential GPU comparison varying traffic and scheduling on one H100 system.
+R1313,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Consortium Polish model family with 140B-token corpus and governance framework; comparative evaluation detail limited.
+R1314,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,Vision paper with narrow prototype and extrapolated savings lacking broad empirical validation
+R1315,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,Real application ported from ChatGPT to on-premise with accuracy preserved; single-application generalisability limited.
+R1319,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"The layered privacy-by-design framework is coherent and addresses reidentification, non-IID federation, and RAG attacks, but it has no reported search method, implementation, privacy parameters, or empirical clinical validation."
+R1320,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Thesis integrates policy and cryptographic blueprints coherently, but deployment evidence remains limited."
+R1324,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Systematic five-runtime comparison, but one machine and model family limit production generalisation."
+R1325,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-06,"The census of top-100 hospital disclosures with a structured coding framework and JBI appraisal is informative, but no protocol or duplicate screening and extraction are reported and white-literature searching was limited to Web of Science and PubMed."
+R1328,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Two-task FHIR QA with private fine-tuned models is relevant, but dataset scale and hallucination evaluation are limited."
+R1331,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,Single laptop evaluation and narrow entity retrieval task behind perfect recall claim.
+R1340,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,Internal pilot with human and judge ratings supports utility; proprietary single-company data prevents independent replication.
+R1344,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,Responsible deployment framework is coherent but lacks empirical validation for high-stakes decision claims.
+R1345,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Blinded ranking and statistical tests, but only 100 synthetic consultations limit clinical generalisability."
+R1349,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Eight open models fine-tuned on 5981 examples with quantitative tests; custom dataset limits generality.
+R1354,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Controlled RAG honeypot comparison but shell-task scope limits engagement generalisability
+R1355,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,Mastercard prototype and tool-retrieval study under regulation; single enterprise and toolset limit transferability.
+R1356,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Systematic CPU benchmarking on two tiers, but hardware and workload diversity limited."
+R1357,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Novel neuron-encryption control is evaluated, subject to deployer threat-model assumptions."
+R1358,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Secure ensembling adds robustness at low stated cost, but robustness and privacy evaluation scope is narrow."
+R1359,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Curated dataset, iterative validation and comparisons, but single language and vulnerability setting."
+R1360,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Prototype reports security, performance and energy; one model and SGX-specific partitioning limit transferability."
+R1361,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,"RBAC framework addresses industrial agent risks conceptually, with limited demonstrated evaluation or reproducibility."
+R1362,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,Zero-trust confidential-computing blueprint analysed conceptually without implemented system evaluation.
+R1363,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Hybrid TEE GPU scheme reports 4.0-6.1x speedup; prototype evaluation in cloud MLaaS setting.
+R1370,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Controlled prototype comparison beating rules but synthetic message corpus limits real-world validity
+R1373,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Local RAG/CAG educator system with relevance and safety metrics; dataset and classroom validation limited.
+R1378,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Architectural and governance frameworks are coherent, but no empirical implementation evidence."
+R1379,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"The formal joint compute-network model and FSOR construct are coherent with explicit assumptions and limitations, but scenario evaluation is qualitative without solver parameters, numeric results, implementation, or independent validation."
+R1387,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Practical six-step adoption framework, but empirical validation across enterprises is absent."
+R1392,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"End-to-end ternary FPGA accelerator is implemented, but ternary-model constraints limit accuracy generality."
+R1393,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"21 models across two architectures, but limited metrics and SOC dataset detail."
+R1395,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,Layered governance architecture is coherent and case-illustrated; effectiveness is proposed rather than empirically validated.
+R1402,preprint,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Balanced analysis of GPU radiology deployment tradeoffs, but no primary empirical evaluation is presented."
+R1403,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,Strategic advocacy for proprietary models using selective cases without systematic method or counterfactual analysis.
+R1406,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Production federated TEE analytics with differential privacy and open-source key management deployed.
+R1408,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Real multi-node cluster measurements but single MoE model and narrow cost comparison
+R1409,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,TEE and differential-privacy partition design against overhead baselines; deployment breadth remains limited.
+R1411,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Extensive simulated benchmarks and compact model, but real traffic deployment validity unclear."
+R1416,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"TEE-GPU system addresses knowledge control with evaluation, under complex trust assumptions."
+R1418,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Five-stage adaptation shows domain gains, but synthetic data and benchmark validity need stronger scrutiny."
+R1419,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Implemented TrustZone system addressing memory and NPU sharing, but single hardware platform."
+R1422,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,Internet-scale measurement and endpoint taxonomy are extensive; scan coverage and service-count definitions may bias prevalence.
+R1424,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,"Bounded industrial RAPID case shows on-premise feasibility, though single proprietary language limits transferability."
+R1426,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Software-hardware co-design with reported speedups and edge frame rates; workload breadth limited.
+R1429,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Algorithm hardware dataflow co-design for edge KV eviction; accelerator evidence likely simulation-based.
+R1430,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Industrial RAG assistant with compile validation but vendor context and evaluation scale unclear
+R1432,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Zero-knowledge fine-tuning protocol binds provenance and policy; proof overhead and deployment evaluation limited.
+R1433,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Open split-learning framework and benchmark provided, but privacy and scale evaluations limited."
+R1434,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Realistic SMB hardware benchmark, but single model and server limit generalisability."
+R1436,preprint,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-06,"Survey covers compression and privacy broadly, but no systematic search protocol, selection, or bias assessment is shown."
+R1442,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,Structured zero-trust synthesis and framework proposal without empirical evaluation.
+R1443,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Broad CPU and model-size experiments with released code; quality depends on externally produced BitNet models.
+R1446,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"TEE model-slicing federated training preserves accuracy, but multi-party deployment validation remains limited."
+R1447,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,KV-leakage protection design preserves reported accuracy and efficiency; threat-model evaluation scope narrow.
+R1449,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Distillation attacks and layer protection experimentally analysed; on-premises threat assumptions specific.
+R1453,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Complete training pipeline evaluated but synthetic augmented data limits enterprise representativeness
+R1454,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Adaptive decoding privatization compared with costly DP training; provider settings and utility breadth limited.
+R1460,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Industry-oriented system evaluated across scenarios, but data and reproducibility details limited."
+R1461,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Large manually collected industrial dataset supports comparison, with reproducibility and scope limits."
+R1467,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Device-centric NPU TEE removes host trust, but evaluation centers on Llama workloads and specific hardware."
+R1468,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Detailed TCO and performance comparison, but vendor model assumptions are scale-sensitive."
+R1476,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Implemented federated RAG assessed on medical benchmark; vendor SDK dependence and security assurance remain incompletely proven.
+R1481,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Few-shot biomedical comparison includes commercial baselines, though task coverage limits clinical generalisability."
+R1485,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Open-source cost-effectiveness toolkit with multi-objective framing; empirical validation across pipelines limited.
+R1486,preprint,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-06,Scoping review compares cloud providers narratively; systematic search and bias appraisal not demonstrated.
+R1488,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Systematic multi-model token-length benchmark isolating PCIe transfer as main TEE bottleneck
+R1489,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Confidential-VM prompting system preserving invariance and efficiency; presented as first step, evaluation scope limited."
+R1490,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Formal privacy model and comparative evaluation, but privacy-utility assumptions need broader validation."
+R1491,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Direct specialised comparison supports edge feasibility, though dataset generalisation is narrow."
+R1493,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Edge protection protocol targets model stealing, but negligible-overhead claims need fuller independent evaluation."
+R1511,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Joint batching quantization optimisation formulated, but evidence appears simulation-based."
+R1513,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Attack and defence effects are quantified extensively; simulated clients and judge-based safety metrics limit realism.
+R1520,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Homomorphic query design reduces communication cost, but practical private inference overhead remains substantial."
+R1522,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,TEE deployment evaluated with under ten percent overhead; vendor-neutral replication not reported.
+R1527,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Platform inference reaches high white-box accuracy; white-box setting limits black-box service validity.
+R1546,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Multi-model experiments, public code, and cost analysis support the migration pipeline, but service LLMs both generate and judge the data, no human validation or uncertainty estimates are reported, and the eventual-match guarantee is overstated."
+R1553,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Preliminary quantization analysis identifies outlier mechanism but scope and mitigation evaluation limited
+R1556,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,"Edge medical chatbot reports 77% accuracy; clinical dataset validity, safety evaluation and oversight unclear."
+R1557,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Systematic on-device study across devices, frameworks, energy, memory, and accuracy measures."
+R1558,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,Vendor sharding claims lack transparent evaluation and independent security verification.
+R1564,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Obfuscation plus 5% TEE is validated on four datasets, but GPT-2 scale limits LLM generalizability."
+R1569,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Private inference evaluated under realistic WAN, but single 6B model and slow token rate."
+R1571,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,H100 evaluation across model sizes and serving systems quantifies overhead while preserving confidential-computing security model.
+R1573,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Privacy-preserving federated tuning addresses few-shot risks, with limited domain and extraction evaluation."
+R1576,preprint,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-06,"Comprehensive privacy-mechanism survey, but no reproducible search protocol or formal quality appraisal reported."
+R1579,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Five-layer Kubernetes reference architecture with MIG throughput measured; single architecture evaluation.
+R1585,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Zero-shot retrieval adaptation improves recall but enterprise dataset breadth and synthesis effects limited
+R1588,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Private RAG framework for enterprise IT corpora; corpus diversity and independent evaluation limited.
+R1589,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Lightweight detectors compared efficiently, but constructed datasets limit real RAG validity."
+R1592,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Structured fine-tuning comparison, but enterprise adoption claims exceed narrow forecasting evidence."
+R1594,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Retrieval grounding in offline manuals fits field sites, but cross-site transfer and safety validation are limited."
+R1595,journal,Conceptual,low,limited,contextual,Muse,2026-12-06,"The four-part taxonomy is clearly defined, but causal claims rest on selective secondary accounts of one Albert deployment and the proposed audit and design equation are neither operationalised nor tested."
+R1601,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Partition strategy evaluated across CNN and LLM settings, but attacker assumptions are specific."
+R1602,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Detailed architecture and cycle-accurate simulation show gains; no silicon or production deployment validates overhead claims.
+R1603,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,Extensive twenty-six family evaluation across two hardware configurations measures accuracy energy tradeoffs rigorously.
+R1605,preprint,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-06,"Detailed IBM infrastructure report with measured VM performance, but vendor self-report without independent validation."
+R1607,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,Middleware vision discusses privacy cost customisation; no implemented system or empirical evaluation.
+R1608,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,On-premises multi-agent RAG addresses privacy but schematic evaluation breadth remains unclear
+R1609,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,Broad decentralized framework combining several techniques; no empirical validation reported in dossier.
+R1611,preprint,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-06,"Credible IBM-UIUC white paper, but visionary claims lack methodology or empirical traceability."
+R1612,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Clear protection properties and experiments, subject to white-box edge threat assumptions."
+R1614,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Truncation framework generalizes across nonlinearities, but approximation accuracy and latency tradeoffs need broader testing."
+R1618,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,Split-learning proposal for 6G agents without reported empirical evaluation.
+R1627,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Formal privacy model and utility comparisons are clear; protection depends on attacker knowledge and decomposition assumptions.
+R1628,preprint,Technical_Benchmark,low,limited,contextual,Muse,2026-12-06,Private database system claims production readiness without rigorous comparative evaluation or transparent benchmarks.
+R1635,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Differentially private prompt tuning evaluated for privacy-utility transfer; formal privacy scope remains task-specific.
+R1649,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Instruction-tuned local 7-13B models across four preprocessing tasks; GPT comparison and dataset breadth limited.
+R1655,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,Rigorous group-disjoint TruthfulQA evaluation but narrow benchmark limits enterprise hallucination validity
+R1657,preprint,Technical_Benchmark,high,strong,primary,Muse,2026-12-06,"Privacy-friendly operators compared with Iron, reporting 5x acceleration, 80% less communication, near-identical accuracy."
+R1658,preprint,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-06,"Over 150,000 pathology reports and multiple architectures, but single institution and task."
+R1661,preprint,Conceptual,low,limited,contextual,Muse,2026-12-06,Conceptual privacy framework is illustrative and lacks empirical validation.
+R1666,preprint,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-06,"Split denoising shows extensive experiments, but embedding utility preservation depends on noise-utility tradeoffs."
+R1717,journal,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-06,"The survey organises major privacy mechanisms and trade-offs, but it reports no search, selection, or appraisal method and relies on 18 mostly foundational references with generic unsupported application claims."
+R1718,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-06,"Formal leakage and utility definitions with appendix proofs make the randomisation trade-off explicit, but strong density, bi-Lipschitz, and adversary-regret assumptions and a single-dataset proxy experiment limit generality."
+R1750,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,New clinical benchmark with controlled cloud-vs-local comparison and quantified deferral rates but single benchmark and no reported replication or code release
+R1755,journal,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-07,Narrative review by a student author; broad survey of edge-deployment approaches with no independent evaluation.
+R1762,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Position paper with a small-scale implementation and evaluation (15 local LLMs standalone, 5 concurrent combinations)."
+R1764,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"Conference prototype from a university hospital and the National Cancer Center, with a formative evaluation (PSA example)."
+R1768,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Self-hosted workflow platform with controlled evaluation showing 12-26x speed and 96.4 percent success but small-scale evaluation without independent validation
+R1782,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Controlled experimental evaluation with defined request counts and routing outcomes but preprint without peer review and single prototype
+R1785,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Quantified benchmark on 1000 EMBER specimens with baseline comparisons but single dataset and no reported replication or code release
+R1794,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,AHP decision framework with five expert participants and a case application but small expert sample and single case without validation
+R1796,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Independent undergraduate researcher; self-reported benchmark on 36,000 prompts, no independent evaluation."
+R1800,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Edge RAG framework with simulated IoBT evaluation across four open-source LLMs but simulation-only evidence without field deployment
+R1811,journal,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-07,Narrative-style review comparing open-source and proprietary models across five axes but no systematic search selection or bias appraisal methods reported
+R1814,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Coherent layered federated architecture with governance responsibilities but no empirical results and validation only outlined as future pilots
+R1826,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,Single-author student study; self-reported benchmarks across consumer and data-center GPUs.
+R1831,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Integrated LLMOps blueprint with analytical comparison across four configurations but explicitly conceptual with empirical validation left to future work
+R1843,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,Single-author self-published paper; design description with no measured evaluation reported.
+R1856,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,On-premises multi-agent modernization framework reporting 87 percent success but evaluation method sample and validation are not described in the accessible text
+R1858,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Coherent agentic edge framework integrating local inference federated adaptation and multi-agent coordination but no empirical evaluation reported
+R1859,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,Independent researcher; formal specification with no empirical validation (future work).
+R1881,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Conceptually grounded selection framework covering TCO vendor risk lock-in and lifecycle governance but no empirical validation of the framework reported
+R1882,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,"Single-author review/essay; no empirical data, argument built on the GnARF proposal and decolonial theory."
+R1883,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,"Review/essay extending Vol-I; no empirical data, argument built on institutional-voids and decolonial theory."
+R1904,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Student authors; self-reported two-week production trial, no independent verification."
+R1918,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,Single-author experience report; explicitly no controlled experiments or benchmark numbers.
+R1949,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Industry benchmarking framework with five deployment metrics evaluated on LLaMA and Qwen variants across three tasks but preprint without peer review and no replication evidence
+R1956,report,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-07,Provincial government AI strategy describing regulation a provincial AI Technology Node and training but descriptive policy account without evaluation evidence
+R1972,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,DAC 2026 paper from UC San Diego and University of Central Florida; evaluated on on-device LLMs.
+R1993,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Controlled comparison of edge Llama 3 8B against cloud Gemini on 2000 annotated samples with three prompting strategies but single study without replication
+R2015,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Benchmarking framework evaluated across four tasks three GPUs and four engines with task and system metrics but preprint without peer review and no replication evidence
+R2027,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,"Single-author white paper; no empirical data, framework and methodology proposal."
+R2038,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Systematic evaluation of nine models across weight activation and lookup precision for ZK inference but preprint without peer review and no independent replication
+R2062,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Local-first pipeline with intrinsic checks evaluated on conflict detection intent translation and TeleQnA but single study without replication or field deployment
+R2068,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Enterprise agent runtime architecture with provider abstraction and layered safety constraints demonstrated through a single self-healing chain without controlled evaluation
+R2069,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Contextual-integrity benchmark simulating enterprise workflows across five information-flow directions with quantified leakage rates but simulated synthetic data without real deployment
+R2077,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,Technical note from a vendor (Super Protocol); design description with no evaluation.
+R2082,journal,MMAT_Empirical,high,strong,primary,Muse,2026-12-07,Multi-cohort comparative evaluation of six LLMs against a physician reference standard with quantified sensitivity and predictive values across 1303 messages
+R2086,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Single-author preprint; small-n experiments (n=10 per group) with keyword-classification judging, self-reported."
+R2094,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,Survey systematising edge-cloud collaborative inference and learning with a unified taxonomy but no registered protocol or formal bias assessment reported
+R2111,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,Technical investigation paper; claims empirical evaluation but no quantitative results are visible in the excerpt.
+R2112,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Prompt-privacy framework with a formal privacy model and empirical evaluation showing gains over perturbation baselines but single study without independent replication
+R2114,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Single-author preprint (high-school affiliation); self-reported results, no independent evaluation."
+R2129,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Pilot study from the University of Alabama in Huntsville; small sample, explicitly sanity-check only."
+R2131,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,TEE-based collaborative inference framework evaluated on QA and summarization benchmarks with a TDX implementation but single study without independent replication
+R2145,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Self-hosted regulatory data-quality platform architecture with an end-to-end validation walkthrough and publicly accessible source but no controlled evaluation reported
+R2152,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Technical report from a vendor (Chitrangana); self-reported enterprise telemetry, client identities undisclosed."
+R2162,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Workshop paper from the Glushkov Institute of Cybernetics; systematic benchmarks across 7 models and 3 CPU environments.
+R2163,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,Evaluation of 11 locally deployed LLMs for literature-review screening on 300 records with accuracy kappa and runtime but preprint without peer review and single use case
+R2173,case_study,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-07,Private-cloud industrial platform demonstrated in two engineering applications with quantified time reductions but case-specific records without broader cross-enterprise validation
+R2178,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,Independent researcher; framework paper with no empirical data.
+R2186,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,Independent researcher; defensive publication (CC0) with no empirical validation.
+R2196,journal,MMAT_Empirical,high,strong,primary,Muse,2026-12-07,Retrospective single-centre study with manual annotation of 1100 reports nine screened models independent validation sets and bootstrap confidence intervals
+R2197,case_study,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-07,Two-part decision method developed from literature and industry examples and demonstrated through a detailed production case study but single case with further refinement still needed
+R2199,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,"Research Note in Clinical Nutrition Research from Daegu Haany University; conceptual framework, no implementation."
+R2213,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Normative analysis of digital sovereignty in scientific knowledge production with a focus on libraries and public infrastructure but argumentative without empirical evidence
+R2215,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Distributed edge context-management system with an open-source prototype evaluated in a realistic edge environment but single prototype without independent replication
+R2218,journal,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-07,Machine-generated synthesis of 3 papers; explicitly not original research.
+R2223,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,Independent researcher; preliminary measurements on DeepSeek across 5-200 tenants.
+R2226,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,QLoRA fine-tuning evaluation on 1155 Turkish QA pairs with quantified quality and hallucination gains but single domain dataset and no replication
+R2228,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,ICLR 2026 paper from MBZUAI and MIT; provable mechanism with evaluation.
+R2234,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,"Single-author architecture proposal; no empirical validation, novelty claimed as narrow and specific."
+R2239,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"Peer-reviewed-style arXiv framework with executable micro-worlds and a diagnosis-repair pipeline; enterprise validation is via constructed micro-worlds, not production deployment."
+R2246,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Fully offline edge RAG framework deployed on Jetson Orin Nano and evaluated on real aerospace maintenance documents but single-device demonstration without comparative evaluation
+R2270,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Complete architecture with implementation (Rust service) and TEE extension; self-published on Zenodo with no independent evaluation.
+R2280,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,"Controlled empirical comparison with matched harness, ablation and multiple models; single task domain (privilege escalation) and author-run evaluation."
+R2285,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Journal paper from the University of Ostrava; systematic comparison of 4 fine-tuned open-source models against a commercial baseline.
+R2287,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,Metadata-based router evaluation across 22 models with nested leave-one-out tests and 100 scenarios but secondary metadata analysis without deployment data and weak provider-held-out generalisation
+R2289,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,Single-source review (one Branscum paper) with a dual-persona framing; illustrative rather than systematic evidence.
+R2290,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,"Review of a single practitioner paper plus comparison of ten frameworks; self-published, no systematic method, overlaps heavily with R2289 by the same author."
+R2292,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Systematic evaluation of on-premises SLMs with an error-driven prompt-optimization method improving arithmetic accuracy but single task domain without replication
+R2295,report,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-07,"ETP4HPC institutional white paper with technical directions and policy recommendations; expert consensus document, not an empirical study."
+R2297,case_study,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-07,Strategic framework describing the Euskorpora initiative corpora open models and interoperable infrastructure but descriptive account without outcome evaluation
+R2304,journal,MMAT_Empirical,high,strong,primary,Muse,2026-12-07,Benchmark of fifteen mobility data-engineering tasks with deterministic checkers and 3600 scored attempts across sixteen local model configurations with a replication package
+R2309,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,Evaluation of six locally hosted LLMs for clinical extraction from 504 Polish notes with 3391 annotated entities but preprint without peer review and single-clinic data
+R2310,journal,MMAT_Empirical,low,limited,contextual,Muse,2026-12-07,Toy synthetic simulation (10 malicious skill instances) with a detection rule that is tautological by construction; no real deployment.
+R2314,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Comparative evaluation of a small local LLM against cloud models in a self-correcting text-to-SQL agent on an on-premise ERP schema but single-schema study without replication
+R2344,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,"Descriptive survey with N=311 and clear reporting of response rates and limits; single organisation, self-reported perceptions, no causal design."
+R2345,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,ASPLOS paper with a serving system and comprehensive evaluation; edge scope is a single consumer GPU and models up to 7B.
+R2362,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Hybrid federated framework combining cloud LLMs with edge SLMs evaluated with extensive experiments but single study without independent replication
+R2373,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,"Technical brief/policy note with a reasoned argument but no evaluation, data or systematic evidence."
+R2382,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,"Qualitative threat modelling in a low-tier journal; single author, no empirical validation of the comparison matrix."
+R2386,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,"Highly theoretical synthesis (netnicity, liquid sovereignty) with a stated netnographic methodology but speculative claims and thin evidence."
+R2392,journal,Technical_Benchmark,high,strong,primary,Muse,2026-12-07,"EMNLP Industry paper with production-scale deployment (200+ applications, 116M requests/month), measured outcomes and a described post-training method."
+R2393,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,"Position paper with a threat model and formal criteria; author flags claims as preliminary and unverified, no implementation."
+R2399,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Very small prototype (2 Arduino nodes, 20 readings) presented as a full architecture; no meaningful evaluation scale."
+R2411,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Generation-gated cascaded routing method with fine-tuned local models compared against pre- and post-generation routers but single study without independent replication
+R2412,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,"Doctoral research design paper: framework proposed, empirical work not yet done; relies on secondary statistics for its headline figures."
+R2419,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,"Systematic review with a described search and selection process (342 records, 42 included); MDPI venue, limited reporting of statistical rigour in primary studies."
+R2424,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,"Narrative book chapter with case-based claims; no method, no deployment-specific measurement."
+R2450,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Governance-first reference architecture for financial cloud AI drawing on a survey of 142 institutions and a three-cloud comparison but survey methods and sampling are not fully reported
+R2451,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,"Position paper proposing a reference architecture and promotion pipeline; no implementation or evaluation, limitations declared."
+R2464,case_study,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-07,Production experience report with detailed operating lessons from real Azure deployments; no controlled experiments or benchmark numbers by the author's own statement.
+R2472,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,Single-author Zenodo paper with self-reported benchmarks and no independent verification or peer review.
+R2477,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,arXiv framework paper with a defined method and evaluation; enterprise framing is by business-school authors with no reported production deployment.
+R2478,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,Single-author analysis paper from the Anticloud corpus; no empirical validation.
+R2484,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,arXiv paper with a concrete controller design and failure analysis for local triage agents; evaluation scope not fully visible in the excerpt.
+R2493,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"Journal paper (University of Victoria, Albanian Ministry of Health); systematic benchmark on a 500-case subset."
+R2494,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Experimental study of query-based knowledge extraction from quantized edge LLMs with a structured query framework but single model family without replication
+R2495,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,Platform architecture paper with a defined evaluation methodology but no executed evaluation; self-published preprint by the platform author.
+R2501,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Student case study; small-scale demonstration, no systematic evaluation."
+R2504,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,Survey decomposing inference I/O into three flows with roofline analysis and composability findings but no systematic search protocol or bias assessment reported
+R2517,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; self-reported six-month pilot, no independent verification."
+R2519,report,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"White paper from a consultancy (Fijishi) documenting a real governance gap with cited facts, but framed around the firm's own doctrine and with a promotional conclusion."
+R2522,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"Careful measurement study with pinned engine versions and a fixed harness; single author, self-published, small hardware set (two GPUs)."
+R2541,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Local LLM with RAG and adaptive learning implemented as a Moodle plugin with a pilot study showing success and engagement gains but small pilot without controlled comparison
+R2555,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,"ICML position paper that formalises two risks and proposes a concrete auditing framework; argument-driven, no empirical validation."
+R2557,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Single-author preprint with an executive benchmark suite; claims not independently verified, evaluation details limited."
+R2562,report,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"White paper from a consultancy (Fijishi) with cited investments and regulations, but framed around the firm's own doctrines and with a promotional conclusion."
+R2563,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Initiative report documenting early experiments and a framework; self-published by the initiative team, no peer review or completed evaluation."
+R2572,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Journal paper (USENIX Security 2025); empirical study of 30 Android apps with a structured assessment framework.
+R2579,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,Systematic review with explicit search and screening methodology.
+R2594,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Journal paper; systematic benchmark of 8 models on a standard clinical dataset.
+R2597,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,"Explicitly AI-drafted heuristic synthesis of three arXiv studies, not peer-reviewed; useful pattern identification but no original evidence."
+R2617,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Journal paper; federated evaluation across 3 hospitals with differential-privacy guarantees.
+R2620,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Journal paper; systematic benchmark across 6 models and 4 reasoning benchmarks.
+R2635,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,On-premises observability architecture with a layered validation framework evaluated on five quantized LLMs and 130 queries but low correctness and single testbed without replication
+R2650,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Position paper arguing for provenance tagging private deployment and safety regulation for LLM coding tools grounded in cited statistics but without new empirical evidence
+R2660,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,University arXiv paper presenting a static-audit framework with a STRIDE taxonomy; audit scope and results partially visible in the excerpt.
+R2676,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,Evaluation of five single-workstation LLM judges against three expert raters with a reference-matched test replicated across two cohorts but single benchmark and small rater sample
+R2685,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Architectural reframing arguing local LLMs should provide persistent user-side adaptation but conceptual without empirical evaluation
+R2689,case_study,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-07,"Case study with a documented government deployment; single case, limited generalisability."
+R2691,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; cost model with illustrative calculations, no empirical deployment data."
+R2698,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,"Systematic adversarial evaluation (6 models, 225 prompts, 12 techniques); single author, self-published, author-run evaluation."
+R2713,journal,MMAT_Empirical,high,strong,primary,Muse,2026-12-07,Internet-wide empirical measurement of 320102 public-facing LLM services across 15 frameworks with quantified exposure and vulnerability characteristics
+R2714,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,Meta-architecture proposal abstracted from one implemented tutoring system; no evaluation of the architecture itself.
+R2717,case_study,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-07,Single-operator case study of a constitutional runtime with an operator-authored self-measurement harness and eight falsifiable predictions but single case without independent validation
+R2726,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Production framework with reported >2x throughput gains and open-source release; author-run production evaluation.
+R2734,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,Self-described 'peer-review-grade' benchmark by a single independent author on Zenodo; no independent verification of the extensive claims.
+R2737,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,Vendor-authored technical report with self-reported benchmarks; open-source code allows verification but none is reported.
+R2741,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Journal paper; benchmark of 5 models on a legal document corpus.
+R2744,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,arXiv paper from a multi-university team with a defined method for private agent communication; evaluation scope partially visible in the excerpt.
+R2745,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Vendor-authored report with confidential client evidence; reproducible synthetic benchmark (n=100) and open-source code, but headline claims are not independently verified."
+R2748,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Hardware-enhanced jailbreak-defense framework for quantized edge LLMs with red-team evaluations but extreme speedup claims rest on simulated hardware comparisons
+R2753,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Four-layer trust framework with an organisational maturity model for enterprise LLM enrichment governance but conceptual without empirical validation
+R2757,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,Small user study (8 participants); edge-vs-cloud latency comparison on 96 queries.
+R2767,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,Qualitative policy analysis of India digital-sovereignty trajectory from 2018 strategy to 2025 governance guidelines but single-country analysis without comparative design
+R2790,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,Survey systematising on-device model compression and system optimisation with a taxonomy and an ALEM evaluation protocol but no systematic search protocol or bias assessment reported
+R2793,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Benchmark of five quantised open-weight models on 120 annotated snippets with three prompting strategies and cloud comparisons but small corpus and single study
+R2794,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Evaluation of nine local models against a cloud reference on three ground-truth baselines but short workshop paper with limited method detail
+R2801,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,Comparative techno-economic analysis with hardware requirements and two quantitative case studies deriving cost per million tokens and break-even equations but preprint with model-based cost estimates rather than measured deployments
+R2802,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Input-space optimisation framework for DoS attacks on black-box LLM services with demonstrated unbounded-reasoning exploits but attack study without defensive evaluation
+R2810,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Confidential cloud-inference-serving framework on commodity TEEs with analysis of secure-CIS requirements but framework paper without reported performance evaluation in the accessible text
+R2817,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Hybrid local-cloud architecture with a smart routing gateway validated by an empirical simulation on a 10GB dataset and 50 virtual workstations but simulation-only evidence without production deployment
+R2824,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,Vendor-authored technical report with a self-reported 2.8x decode claim; open-source but no independent verification.
+R2826,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Korea University arXiv paper with a defined method for privacy-preserving cloud-local inference; evaluation scope partially visible in the excerpt.
+R2829,journal,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-07,Narrative review in a low-tier journal with no systematic method or quality appraisal of included literature.
+R2833,case_study,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-07,Case study with a documented bank deployment; single case.
+R2836,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Measurement study of three models at three precision levels with five replicates per configuration and a calibrated sizing model but preprint and single edge node
+R2838,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Side-by-side performance analysis of four quantised LLMs on Raspberry Pi with Python and Rust clients and statistical testing but single device and fixed prompt suite
+R2856,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Local multimodal analytics architecture evaluated in a two-week indoor deployment with four local models but small deployment without comparative evaluation
+R2859,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Technical paper with a simulated-environment evaluation; no live classified deployment data.
+R2866,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Small single-author benchmark (one model, one GPU) on Zenodo; narrow scope, no independent verification."
+R2878,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Fully offline AIoT voice assistant designed and evaluated in a laboratory smart-building testbed with quantified recognition and task success but lab-only evidence without field deployment
+R2881,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; benchmark of 4 models on a code-review task, limited evaluation detail."
+R2882,case_study,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-07,Case study with a six-month production deployment; single organisation.
+R2883,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Comparative evaluation of CRF spaCy and local LLMs from 1.1B to 14B on 1000 synthetic Dutch debt letters but synthetic dataset without real-world validation
+R2887,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,Preprint; single-plant evaluation with limited detail.
+R2890,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,Systematic privacy-risk profiling of 20 LLM access configurations with STRIDE modelling traffic analysis and quantitative risk scoring but scoring method is author-adapted without external validation
+R2892,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,Systematic review synthesising 42 studies with explicit inclusion criteria.
+R2900,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,End-to-end MCP profiling framework evaluated across 20 servers and 169 tools in local-to-commercial topologies but single study without independent replication
+R2918,journal,MMAT_Empirical,low,limited,contextual,Muse,2026-12-07,"Preprint; bias audit on a single HR dataset, limited generalisability."
+R2919,case_study,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-07,Case study with a 12-month municipal deployment; single government.
+R2926,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Journal paper; systematic benchmark of 12 models across 5 tasks.
+R2927,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Retrieval-augmented secure-coding framework grounding generation in organisational security policies but conceptual evaluation with no reported empirical results
+R2929,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study of a single university deployment; descriptive, no controlled evaluation."
+R2934,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Journal paper; measured overhead across 3 models with attestation.
+R2936,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,Quantitative and qualitative evaluation of a locally hosted Hybrid-RAG tutor for DSP education but single-course study without controlled comparison
+R2940,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Journal paper; benchmark on a clinical coding dataset with a cloud baseline.
+R2969,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Local-first RAG research-assistant platform with microservice architecture and isolated workspaces but architecture description without evaluation evidence
+R2970,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-company field evaluation, limited detail."
+R2971,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; six-month newsroom trial, qualitative findings."
+R2972,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Journal paper; benchmark across 3 enterprise corpora with a cloud baseline.
+R2976,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,"Policy analysis paper; no empirical data, argument built on case comparison."
+R2977,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; benchmark on a pharmaceutical literature corpus, limited detail."
+R2981,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-service deployment description, limited evaluation."
+R2984,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Journal paper; systematic benchmark of 3 inference engines across 4 models.
+R2988,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; nine-month deployment, single retailer, self-reported figures."
+R2991,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; benchmark on a tax-advisory test set, limited detail."
+R3005,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,Systematic review synthesising 28 studies with explicit methodology.
+R3011,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,Preprint; field trials with limited methodological detail.
+R3012,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single utility, descriptive."
+R3032,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Journal paper; systematic comparison of 3 fine-tuning approaches across domain tasks.
+R3035,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-operator deployment, limited evaluation."
+R3038,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Evidence-disciplined comparative framework across five frontier and open-weight ecosystems but review-based without new empirical data
+R3042,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; seven-month deployment, single firm, descriptive."
+R3044,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Self-hosted AI coding assistant with sandboxed execution and local models but system description without reported evaluation in the accessible text
+R3058,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; benchmark on a news summarization corpus, limited detail."
+R3060,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,Systematic review synthesising 35 studies with explicit methodology.
+R3067,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,Comparison of closed-weight and two in-hospital open-weight LLMs on 60 radiology reports with readability metrics and 21 layperson raters but small report and rater samples
+R3071,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Hybrid inference algorithm protecting edge-deployed model IP via weights decomposition with security guarantees and experiments but single study without independent replication
+R3074,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; prototype evaluation, limited detail."
+R3079,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,Empirical study of five local LLMs on a GPU cluster across two code benchmarks with prompting variants and energy measurements but preprint without peer review and single cluster
+R3081,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-company evaluation, limited detail."
+R3083,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Journal paper; systematic benchmark across 6 models and 3 frameworks.
+R3085,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single aviation organisation, descriptive."
+R3090,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; eleven-month deployment, single agency, descriptive."
+R3091,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; benchmark on a property-document corpus, limited detail."
+R3097,journal,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-07,Global landscape review of sovereign AI supercomputers for biomedical research but narrative review without a systematic search selection or bias appraisal method
+R3098,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; prototype evaluation, limited detail."
+R3100,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-shipping-company evaluation, limited detail."
+R3103,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-company evaluation, limited detail."
+R3109,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single utility, descriptive."
+R3110,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Complexity-ladder evaluation protocol for local LLM agents tested on eight models with a 12-hour stability battery but single-GPU study without replication
+R3113,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,Controlled experiment quantifying deterministic scanner detection failures against insecure AI-generated code in a local-LLM CI/CD pipeline but single pipeline and limited scenarios
+R3114,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; field evaluation, limited detail."
+R3116,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,Factorial evaluation of layered LLM execution controls with 6400 request-condition records and an 800-case benchmark but single benchmark and author-run evaluation without independent validation
+R3137,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,Mixed-methods study combining enterprise surveys with expert interviews and policy analysis across cloud on-premises and hybrid deployments but sampling and response rates not fully reported
+R3150,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-fishery evaluation, limited detail."
+R3151,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Strategic blueprint proposing a tiered hybrid architecture aligned to military data classification but conceptual without empirical validation
+R3153,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single hotel group, descriptive."
+R3156,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; benchmark on a sports-analytics dataset, limited detail."
+R3160,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; field evaluation, limited detail."
+R3162,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; benchmark on a design-documentation corpus, limited detail."
+R3164,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single aerospace company, descriptive."
+R3176,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single defence organisation, descriptive."
+R3185,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-operator evaluation, limited detail."
+R3191,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; eight-month deployment, single postal service, descriptive."
+R3192,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; field evaluation, limited detail."
+R3194,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-institution evaluation, limited detail."
+R3202,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-library evaluation, limited detail."
+R3206,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single museum, descriptive."
+R3209,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,Preprint; implementation description with limited evaluation.
+R3213,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-facility evaluation, limited detail."
+R3224,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Confidential inference framework combining client-side TEE with differential privacy evaluated on Llama-series models but single study without independent replication
+R3239,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,On-device LLM protection system using Arm TrustZone with pipelined restoration and a co-driver design implemented on emerging hardware but single implementation without independent replication
+R3269,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-practice evaluation, limited detail."
+R3286,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single social-services agency, descriptive."
+R3291,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-department evaluation, limited detail."
+R3299,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; benchmark on an underwriting dataset, limited detail."
+R3311,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; field evaluation, limited detail."
+R3315,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single customs authority, descriptive."
+R3317,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Modular local RAG chatbot with a hybrid recommender evaluated for grounded responses but evaluation scope and metrics are only briefly reported
+R3318,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,Multi-phase systematic literature review and meta-analysis with UTAUT acceptance analysis and procurement-record examination but search and selection details are only briefly reported
+R3321,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single immigration authority, descriptive."
+R3328,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Adaptive multi-layer prompt-injection defense framework evaluated on 2905 prompts across five scenarios but single dataset without independent replication
+R3330,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single tax authority, descriptive."
+R3338,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; field evaluation, limited detail."
+R3346,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single pension authority, descriptive."
+R3348,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; field evaluation, limited detail."
+R3360,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single statistical office, descriptive."
+R3371,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single electoral authority, descriptive."
+R3374,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single land-registry authority, descriptive."
+R3378,journal,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-07,Survey of blockchain and LLM integration across governance data sovereignty and accountability but narrative survey without a systematic search or selection method
+R3381,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-service evaluation, limited detail."
+R3386,case_study,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-07,On-premise university LLM service deployment with architecture and operational experience but single-institution case without evaluation metrics
+R3388,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single aviation authority, descriptive."
+R3390,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; field evaluation, limited detail."
+R3405,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,Feature assessment of 25 LLMs across 32 features in 10 categories using a human-in-the-loop prover-verifier chain but feature-based comparison without deployment outcomes
+R3412,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Computation- and communication-efficient protection method for edge-deployed proprietary LLMs with extensive experiments but single study without independent replication
+R3422,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-operator evaluation, limited detail."
+R3436,journal,MMAT_Empirical,low,limited,contextual,Muse,2026-12-07,"Single-author cross-country panel regression (56 countries, 2011-2023) in a new low-tier journal (ISRJEBM, volume 1); composite indicators and self-reported modelling, no independent replication."
+R3446,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single utility, descriptive."
+R3449,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single authority, descriptive."
+R3453,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,Mixed-methods design and evaluation of solar-powered edge AI units with fine-tuned TinyLLaMA models but performance simulated on mockup data without real-world deployment
+R3457,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single manufacturer, descriptive."
+R3468,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single manufacturer, descriptive."
+R3469,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,Pilot mixed-methods field study co-designed with 61 students and tested with seven participants in local and cloud modes but very small field sample
+R3473,report,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-07,National laboratory enterprise AI strategy for self-hosted LLMs with compliance and security rationale but institutional strategy document without evaluation evidence
+R3475,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-company field evaluation, limited detail."
+R3486,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3490,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3520,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Hybrid-bonding accelerator with hybrid sparse attention for long-context edge inference but single study without independent replication
+R3528,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Conceptual account of hybrid small-large model systems for enterprise automation with routing and TCO claims but no empirical evaluation reported
+R3529,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single distributor, descriptive."
+R3535,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Provisioning framework across five interdependent domains for responsible generative AI deployment but conceptual without empirical validation
+R3557,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3558,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3580,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3594,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3601,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3602,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Journal paper; hybrid framework evaluated on 100 radiology reports with a clear privacy-preserving design.
+R3603,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Multi-level observability framework systematising metrics across four dimensions for enterprise LLM applications but conceptual without empirical validation
+R3607,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Journal paper; systematic comparison against prior KV-cache eviction baselines.
+R3610,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3616,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3625,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-company evaluation, limited detail."
+R3626,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3631,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3633,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,User-transparent runtime overlapping encryption and GPU computation for confidential LLM serving evaluated against vanilla systems but single study without independent replication
+R3634,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3641,report,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-07,Vendor-authored overview of private LLM security layers with silicon-solution comparisons but self-reported vendor comparisons without independent verification
+R3643,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3644,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3646,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3654,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3672,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3675,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3683,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3685,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,Human-system integration analysis of a local LLM assistant based on two user studies and two system versions but small studies without controlled comparison
+R3700,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-manufacturer evaluation, limited detail."
+R3708,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-company evaluation, limited detail."
+R3717,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,TEE-shielded partition method protecting sensitive model weights with evaluation on CNNs and LLMs but single study without independent replication
+R3719,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-company evaluation, limited detail."
+R3749,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Journal paper; benchmark of a local Qwen3-30B server against commercial cloud models.
+R3760,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Secure federated LLM training framework using model slicing and TEE with split fine-tuning evaluated in experiments but single study without independent replication
+R3761,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-company evaluation, limited detail."
+R3764,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Trustworthy AI and data-governance architecture spanning the enterprise LLM lifecycle but design-science proposal with reference scenarios rather than empirical validation
+R3766,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Token-budget-aware RAG workflow for local low-resource processors but short paper with limited evaluation detail
+R3767,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Softmax-only architecture for efficient private inference with entropy regularisation benchmarked against state of the art but single study without independent replication
+R3772,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-company evaluation, limited detail."
+R3775,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Stakeholder-theory framework for the ethical development and deployment of private LLMs but conceptual without empirical evidence
+R3780,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,On-premises LLM knowledge-repository project described as a live system but project description without reported evaluation
+R3781,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-company evaluation, limited detail."
+R3784,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-company field evaluation, limited detail."
+R3788,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-company evaluation, limited detail."
+R3791,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,"Conceptual paper; argument built on adversarial prompt-injection analysis, no empirical data."
+R3794,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,On-premises RAG design with an AI agent for framework selection using Dify and Ollama but feasibility study without reported evaluation
+R3797,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-company evaluation, limited detail."
+R3799,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Edge-fog-cloud inference framework with speculative decoding adaptive partitioning and RAG grounding evaluated experimentally but single study without independent replication
+R3812,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-company evaluation, limited detail."
+R3815,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Feasibility benchmark of eight locally run LLMs for RAG question answering over Polish enterprise knowledge bases but small language-specific dataset without replication
+R3819,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-agency evaluation, limited detail."
+R3828,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Architectural vision of generative-AI integration patterns across microservice layers with cost and governance claims but no empirical evaluation reported
+R3831,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Pipeline-parallel inference framework for long-context LLMs on heterogeneous commodity devices evaluated on two models but single study without independent replication
+R3833,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Hybrid cloud telerehabilitation environment with local GPT components implemented and operational but implementation report without controlled evaluation
+R3850,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Integration of Oracle APEX with five open-source LLMs for on-premises AI with empirical comparisons but comparison methods and metrics are only briefly reported
+R3851,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-photographer evaluation, limited detail."
+R3859,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Book chapter arguing consumer GPUs make on-site LLM deployment feasible with trade-off analysis but conceptual without empirical evaluation
+R3864,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Conceptual privacy-preserving LLM model with differential privacy and private training but conceptual with illustrative application rather than empirical validation
+R3869,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-company evaluation, limited detail."
+R3870,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-company evaluation, limited detail."
+R3879,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Chapter reviewing privacy-preserving and Byzantine-robust federated learning for LLMs but conceptual synthesis without new empirical results
+R3880,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single childcare organisation, descriptive."
+R3887,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single elderly-care organisation, descriptive."
+R3894,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-07,"Case study; single disability-services organisation, descriptive."
+R3897,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-provider evaluation, limited detail."
+R3907,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-07,"Preprint; single-organisation evaluation, limited detail."
+R3926,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,Comprehensive edge-LLM survey with lifecycle framing; no systematic search protocol or bias appraisal reported.
+R3936,journal,Technical_Benchmark,high,strong,primary,Muse,2026-12-07,"Real-system attack demonstrations (Bing Chat, code completion) with taxonomy; mitigations not evaluated."
+R3946,journal,MMAT_Empirical,high,strong,primary,Muse,2026-12-07,"500-history evaluation against blinded experts with sensitivity/specificity; single-centre, retrospective."
+R3950,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Reference-free RAG evaluation framework with metrics; validation on limited RAG setups.
+R3954,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"Production deployment at LinkedIn with controlled rollout; single-organisation, single-domain evidence."
+R3964,journal,Technical_Benchmark,high,strong,primary,Muse,2026-12-07,Systematic TEE benchmarking across CPU/GPU with 12 insights; single model family (Llama2).
+R4002,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,"Broad inference-energy benchmarking across tasks/models; lab conditions, not production workloads."
+R4006,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,Comprehensive SLM survey with trustworthiness framing; no protocol or bias appraisal reported.
+R4016,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,"12 variations of two LLMs compared on code-review automation; single task domain, GPT-3.5/Magicoder only."
+R4020,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Replication/extension of quantization study to 34B models and 2-bit precision; code-generation tasks only.
+R4039,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,"Systematic review of 20 agent studies with performance synthesis; medRxiv preprint, not peer-reviewed."
+R4054,journal,Technical_Benchmark,high,strong,primary,Muse,2026-12-07,KV-cache compression system with measured delay/quality trade-offs; single-domain evaluation.
+R4055,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"First collaborative edge deployment with testbed evaluation; small-scale testbed, Llama2 only."
+R4064,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,Systematic energy analysis across frameworks/hardware; lab workloads approximate real use.
+R4065,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,Serving-systems survey with explicit scope and venue selection; no protocol or bias appraisal.
+R4082,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"HE softmax with proven complexity and Llama 7B demonstration; single-thread CPU timings, narrow evaluation."
+R4084,journal,MMAT_Empirical,high,strong,primary,Muse,2026-12-07,"Controlled comparison of 4 models on 120 reports with statistical testing; single-centre, retrospective."
+R4097,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"Two-stage sanitization with attack-based evaluation; single benchmark, Mistral 7B only."
+R4108,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,"Formal no-free-lunch theorem for privacy-utility trade-off with split-deployment analysis; theoretical, no empirical validation."
+R4151,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,Model compression survey with benchmarking guidance; no protocol or bias appraisal reported.
+R4181,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"Novel BiSR attack with empirical demonstration across setups; attack-side evidence, defences not evaluated."
+R4183,journal,Conceptual,low,limited,contextual,Muse,2026-12-07,Vision paper with framework proposal and prototype outline; no implementation or evaluation reported.
+R4185,case_study,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-07,"Industrial deployment report at Meta with acceptance/coverage metrics; single-company, vendor-reported outcomes."
+R4243,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,"LLMOps review with platform/framework comparison; narrative review, no protocol or bias appraisal."
+R4247,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,"Nine open models evaluated on 28 clinical tasks; single benchmark/language, zero-shot only."
+R4265,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,"Forward-looking 6G edge architecture synthesis with techniques survey; conceptual, no implementation."
+R4268,journal,Technical_Benchmark,high,strong,primary,Muse,2026-12-07,"LoRA method with strong empirical validation across models/tasks; deployment-cost motivation explicit, large-scale evidence."
+R4271,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,MEI survey with architecture and technique synthesis; no protocol or bias appraisal reported.
+R4277,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"SPV-MIA attack with evaluation across settings; attack-side evidence, defences not tested."
+R4281,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,"Reddit-profile inference study with measured accuracy and cost; observational, single data source."
+R4284,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Privacy-assessment toolkit across the LLM lifecycle with experiments; evaluation scope limited to selected models.
+R4322,journal,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-07,"Very broad LLM survey; deployment covered only as one of four dimensions, no protocol or bias appraisal."
+R4323,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,"Cascade experiments showing large cost savings; API-only setting, limited task coverage."
+R4327,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"MBRL split-point framework with simulations; simulation-only evaluation, no real deployment."
+R4339,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,Safety-benchmark survey across three perspectives; no protocol or bias appraisal reported.
+R4340,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"DP-SPD framework with privacy/utility evaluation; classification/generation tasks only, no production deployment."
+R4342,journal,MMAT_Empirical,low,limited,contextual,Muse,2026-12-07,"Small exploratory study (20 fictional plans, 14 days); weak generalizability, single-rater qualitative review."
+R4343,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Formal TG-CI framework with 144-case benchmark; formalization validated on synthetic cases only.
+R4344,journal,Conceptual,moderate,moderate,supporting,Muse,2026-12-07,Argumentative synthesis on contextual privacy with deployment recommendations; no empirical evaluation.
+R4346,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,DP-MIND framework for million-token DP inference with benchmarks; synthetic/long-context benchmarks only.
+R4352,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,First FlashAttention for XDNA NPUs with measured energy/latency gains; single SoC family evaluated.
+R4363,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"LoRA-MINT auditing method with precision 0.77-0.92; four models, three benchmarks, no production audit."
+R4371,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"Self-hosted LLM with access-controlled retrieval; prototype, production deployment pending."
+R4373,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,"Ablation study across four attacks with deployment recommendations; lab evaluation, limited model coverage."
+R4374,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,Benchmark of 25 open models on Raspberry Pi with human validation; single use case (social robots).
+R4380,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"Production SLM deployment with load testing; single application/domain, vendor-reported production outcomes."
+R4382,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"DP-RFT algorithm with fidelity/utility evaluation; benchmark corpora, no production deployment."
+R4387,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"Lifecycle threat-modelling framework evaluated on two AI systems; small evaluation, consistency reported."
+R4393,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,"Review of 23 RAG applications and 17 privacy strategies; synthesis only, no new empirical evidence."
+R4398,case_study,Reports_CaseStudies,moderate,moderate,supporting,Muse,2026-12-07,"Single SME case study with deployment in under a month; single site, limited generalizability."
+R4401,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"First unlearning benchmark for biomedical MLLMs; synthetic private data, benchmark-only evidence."
+R4402,journal,AMSTAR2_Reviews,low,limited,contextual,Muse,2026-12-07,"Broad data-security survey; thin critical appraisal, no protocol reported."
+R4408,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-07,Integrative review synthesizing heterogeneous evidence incl. grey sources; no formal quality appraisal.
+R4412,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-07,"QPR-LLM framework with controlled + independent validation; synthetic QA pairs in stage 1, limited real-world validation."
+R4414,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-07,"Controlled canary audit on 4,000 notes with three attack families; single corpus, small models (DistilGPT2/GPT-2/BioGPT)."
+R4422,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-08,"Implemented decoupled grading/feedback framework with multi-model experiments on commodity hardware, but evaluation is author-assessed feedback quality at one institution with inconsistency on complex tasks."
+R4425,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-08,"Non-peer-reviewed preprint presenting a design blueprint only, with no implementation, testing, or empirical validation of the proposed access gate."
+R4457,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-08,"Implemented offline GNN plus local-LLM IDE plugin with experimental accuracy and latency evaluation, but preprint with only three supported languages and no user study."
+R4473,journal,Technical_Benchmark,high,strong,primary,Muse,2026-12-08,"ACL 2026 paper with a new multilingual PEEP dataset, PROFIT training, leakage metrics, and comparisons against much larger few-shot models across multiple tasks."
+R4495,journal,MMAT_Empirical,moderate,moderate,supporting,Muse,2026-12-08,"Randomised trial with prespecified primary outcome and adjusted analyses, but preprint with post-randomisation exclusions, no intention-to-treat analysis, and single-site recruitment."
+R4501,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-08,Weak-venue journal paper making broad claims across three disconnected strategies with limited methodological detail and no reproducibility artefacts.
+R4525,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-08,"Peer-reviewed journal study with a human-rater baseline, multiple models, and RAG/fine-tuning experiments, but a single course, 100 paragraphs, and one language limit generalisability."
+R4551,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-08,"Novel federated algorithm evaluated on three open-source datasets with measured performance and leakage gains, but preprint with synthetic-data quality uncertainty and no real deployment."
+R4555,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-08,"Weak-venue student-authored survey-style architecture paper with thin, largely undescribed empirical validation and much of the system still on a planned roadmap."
+R4571,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-08,"Peer-reviewed implemented self-hosted RAG system with comparative evaluation across six model families, but a single-domain corpus and largely qualitative governance analysis."
+R4577,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-08,"Novel semantic-caching method evaluated on three QA datasets with large measured compute savings, but preprint with a synthetic dataset component and no production deployment."
+R4579,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-08,"Framework evaluated against a four-expert reference standard with bootstrap confidence intervals and multiple comparators, but preprint covering a single clinical task on 130 reports."
+R4594,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-08,"Shared-task system with official competitive rankings across five components, but a single task dataset, limited training data, and labels that are not clinical truth."
+R4599,journal,AMSTAR2_Reviews,moderate,moderate,supporting,Muse,2026-12-08,"PRISMA-guided review of 105 articles from three databases, but a one-day accept-to-publish turnaround and thin quality-appraisal reporting weaken confidence in rigour."
+R4603,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-08,"Fine-tuned 1.7B model with a balanced 882-example held-out test, baselines, and released artefacts, but preprint trained and tested only on synthetic data with no production telemetry."
+R4637,case_study,Reports_CaseStudies,low,limited,contextual,Muse,2026-12-08,Non-peer-reviewed single-author concept paper recounting one RAG chatbot build with no quantitative evaluation of answer quality or costs.
+R4644,journal,Conceptual,low,limited,contextual,Muse,2026-12-08,Framework paper whose empirical support is limited to toy-task comparisons against a legacy GPT-2 baseline measured on shared Colab CPU hardware.
+R4652,journal,Technical_Benchmark,high,strong,primary,Muse,2026-12-08,"Large-scale evaluation of 78 variants from 26 model families on two hardware configurations, with regression modelling explaining 89-94% of inference-energy variance."
+R4661,journal,Conceptual,low,limited,contextual,Muse,2026-12-08,"Narrative review of open-source LLM tools based on secondary sources and case summaries, with no empirical evaluation of the tools discussed."
+R4666,journal,Technical_Benchmark,low,limited,contextual,Muse,2026-12-08,"Working offline RAG system on consumer hardware, but preprint evaluated only through use-case demonstrations and 30 qualitative Q&A items with no formal benchmarking."
+R4678,journal,Technical_Benchmark,moderate,moderate,supporting,Muse,2026-12-08,"Implemented hybrid OCR-LLM pipeline evaluated on real ID-card samples over 1000 cycles with detailed latency and cost breakdowns, but a small journal and single use case."
+R4693,journal,Technical_Benchmark,high,strong,primary,Muse,2026-12-08,"Federal Reserve working paper benchmarking local LLMs on leakage-free financial tasks against closed models, with an applied earnings-call analysis."

@@ -1,0 +1,1017 @@
+record_id,study_type,quality_rating,justification
+R0003,technical_system,moderate,Detailed private-cloud design with functional prototype but empirical evaluation only outlined using proxy data
+R0004,empirical_quantitative,moderate,"Clear delegation test with stratified correctness and unanswerable items, but only six engineers, 40 questions and single-expert coding limit inference."
+R0010,technical_benchmark,high,"Ten repeated runs, blinded re-annotation, two benchmarks and multiple baselines support the claims, with Java-only and no scanned 5G function scope stated."
+R0011,technical_system,low,Detailed local tutor design is evaluated only through a compact perception interview with a limited sample and no learning-gain measures.
+R0012,technical_system,moderate,"Real city deployment and load test, but single site, simulated requests, incomplete governance metrics."
+R0013,technical_benchmark,moderate,"Held-out annotated contracts and five baselines, but vendor evaluated own model on only 24 contracts."
+R0016,technical_system,low,"Weak venue and vague datasets, baselines and reproducibility undermine claimed ERP framework superiority."
+R0017,systematic_review,moderate,"Systematizes 62 systems with explicit comparability audit, but arXiv SoK lacks registered protocol and formal bias assessment."
+R0020,technical_system,moderate,"Five ablations with baselines, but synthetic reports, single domain, and LLM-judge metrics limit validity."
+R0022,technical_system,moderate,"Dual automated and human evaluation against layer and cloud baselines is sound, but evidence rests on simulated wallet scenarios and a single human expert."
+R0023,technical_system,high,"Prespecified multi-corpus benchmark, strong baselines, bootstrap intervals, open code; semi-synthetic data limits external validity."
+R0025,technical_benchmark,high,Controlled multi-model quantization study across platforms with cloud baseline and latency energy accuracy metrics.
+R0026,technical_system,moderate,"Peer-reviewed edge agent evaluated against RAG and CAG baselines, but single wind-energy dataset limits generalisability."
+R0031,technical_benchmark,moderate,"Multiple VLMs, public and live telecom data, LSTM ARIMA baselines; dataset transparency and reproducibility limited."
+R0032,technical_benchmark,moderate,Controlled adapter comparison with calibrated judging but small pilot and limited blind user validation
+R0033,technical_benchmark,moderate,"Manual baseline and precision/recall for two local models; narrow Python loop dataset, no strong analyzer baseline."
+R0038,technical_benchmark,high,"Eight local models are tested across three independent datasets with shot and temperature ablations, confidence intervals and strong non-LLM baselines."
+R0039,conceptual,moderate,"Coherent lifecycle-by-layer framework with anchored scoring and worked deployments, but evidence selection is targeted and inter-rater reliability is untested."
+R0041,technical_system,moderate,"Simulation with relevant baselines shows gains, but no real-world deployment validation reported."
+R0042,technical_system,moderate,"Formal invariants and baseline evaluation are rigorous, but attacks are simulated and deployment evidence limited."
+R0043,vendor_technical_doc,low,"Vendor technical report relies on a synthetic 100-prompt benchmark and unverifiable confidential deployments, with simulated costs and no independent evaluation."
+R0046,technical_system,moderate,"Real Raspberry Pi evaluation shows large gains, but single 270M model and MMLU limit generalizability and reproducibility detail."
+R0048,technical_benchmark,moderate,"Structured comparison and reproduction, but single small model and one attack template limit generalisability."
+R0050,technical_system,moderate,Coherent edge architecture evaluated on benchmark and two real experiments; limited baselines and reproducibility detail.
+R0051,technical_benchmark,moderate,"Executable testbed and theory across two models, but simulated feedback limits deployment validity."
+R0053,case_study,moderate,Formal invariants plus single production KYC case; practitioner self-report without independent replication.
+R0054,technical_system,moderate,Arm CCA multi-cVM prototype with near-native overhead measured; workshop scope and limited workloads.
+R0057,conceptual,moderate,Rigorous formal theory across six settings but strong axioms lack empirical testing
+R0062,technical_system,moderate,"Novel TEE auditor tested on 21 codebases; limited ground truth, remote mode reintroduces provider trust."
+R0065,technical_system,moderate,"Open platform with specified architecture and confidence intervals on 509 images, but evaluation is module-level and not a participatory farmer outcome trial."
+R0069,systematic_review,low,"Broad roofline-structured comparison, but no systematic search, selection, or bias appraisal methods reported."
+R0073,conceptual,moderate,"Coherent literature-grounded sovereignty framework, but no empirical implementation or outcome evaluation is reported."
+R0074,conceptual,moderate,"Coherent definitional argument grounded in country examples, but it is a policy essay without a systematic evidence method or traceable source base."
+R0075,technical_system,moderate,"Peer-reviewed benchmark with ablations, intervals and error analysis, but no clinical or real-world validation performed."
+R0083,case_study,moderate,"Detailed transparent 70B campaign account, but single case without comparative evaluation."
+R0088,technical_system,high,"Multiple schemas, baselines and ablations support claims; public system and local-enterprise comparison strengthen validity."
+R0090,technical_benchmark,high,Systematic multi-metric comparison against industry and state-of-art baselines including privacy utility trainability.
+R0092,technical_system,moderate,Layer-wise mixed-precision design addresses memory-latency-accuracy trade-offs; hardware evaluation breadth unclear from report.
+R0093,technical_benchmark,moderate,Lifecycle metrics across Llama Qwen on three tasks with code; single legacy GPU and cost assumptions limit generality.
+R0098,institutional_report,high,Independent Stanford synthesis with transparent sourcing and traceable multi-chapter evidence base
+R0100,technical_benchmark,high,"Formal privacy analysis, classification/generation utility and multiple attack evaluations with efficiency comparisons."
+R0101,empirical_quantitative,high,"Large IRB-approved chart sample, three-dentist kappa validation on 400 cases and mixed-effects analysis support findings, despite single-centre records."
+R0106,technical_system,moderate,"Shipped mechanism with security analysis and conformance vectors, but limited independent adversarial evaluation."
+R0107,technical_system,high,"Clear threat model, comparative designs, prototype tests and artifact support reproducible attestation claims."
+R0108,technical_system,moderate,"Systematic leakage audit and defense evaluation are strong, but constructed QA datasets limit external validity."
+R0109,empirical_quantitative,high,"Preregistered production audit, human gold, confidence intervals, code released, underpowered comparison acknowledged."
+R0110,empirical_quantitative,moderate,"Large corpus and adjusted tests are strong, but LLM-judge validity and retrospective prediction limit inference."
+R0112,technical_system,moderate,"Nine benchmark comparisons show speed gains, but single-author report limits reproducibility and industrial validation."
+R0114,technical_benchmark,high,"Strong ObliQA benchmark with BM25 and dense baselines, ablations, transfer test, and explicit grounding-evaluation limits."
+R0121,technical_system,high,"400 disjoint held-out tickets, near-duplicate control, independent judges, five-system controlled comparison."
+R0122,technical_benchmark,moderate,Structured public-benchmark comparison but relies on vendor-reported saturated metrics without independent verification
+R0123,technical_benchmark,high,"Seven models, varied dependency tasks and pipeline ablations; synthetic proprietary-tool reproduction limits external validity."
+R0124,technical_benchmark,high,"132 configurations, six models, three runs, plus physical robotic trials strengthen validity."
+R0125,technical_benchmark,high,"Paired controlled host comparisons, mechanism validation and multiple frameworks provide strong reproducible performance evidence."
+R0126,technical_benchmark,high,"Controlled same-hardware comparison across two models and load models with reproducibility notes, despite single-GPU scope."
+R0127,technical_benchmark,moderate,"Validated 128-request benchmark with privileged control, but small scale and synthetic workflows."
+R0129,technical_benchmark,moderate,"Stratified tasks, confidence intervals and limitations are reported; synthetic data and sixty questions constrain generalizability."
+R0130,technical_benchmark,moderate,"Detailed cloud-local parameter sweep, yet purpose-built small benchmarks and single author limit generalisability."
+R0131,case_study,high,Large eight-month provincial deployment across 105 facilities with usage and cost data; open-source and reproducible.
+R0134,technical_benchmark,moderate,"New PUPA-SD dataset and multiple local models; authors state preliminary results, limited external validation."
+R0135,technical_benchmark,high,Extensive multi-benchmark experiments with strong baselines showing consistent memory and communication gains
+R0137,systematic_review,moderate,"Over 100 works plus controlled studies distinguishing evidence strength; no reported protocol, dual selection or bias appraisal."
+R0139,technical_benchmark,high,"42 H100 plus 56 A100 runs, formal model and open tool; synthetic loads limit validity."
+R0140,technical_system,moderate,"Credible national HPC deployment blueprint with initial investigations, but quantitative lifecycle evaluation remains limited."
+R0143,technical_system,moderate,Enterprise on-premise system evaluated on proprietary corpus; LLM-as-judge validity and reproducibility remain limited.
+R0147,technical_benchmark,high,"Formal analysis, multiple settings and architectures, attack and defence both evaluated rigorously."
+R0149,technical_system,moderate,"Clear trust boundary and direct microbenchmarks, but headline gains rely partly on estimator-style projected comparisons."
+R0150,technical_system,high,Rigorous attack analysis and bilateral defence evaluated across models datasets and real hardware with code.
+R0152,technical_benchmark,moderate,"Nine benchmarks, theory, and Raspberry Pi validation, but preprint claims and value-learning bottleneck temper confidence."
+R0153,technical_benchmark,high,"Formal ZK-friendly definition, nine models, broad precision design space, measured proving costs."
+R0154,technical_system,moderate,Systematic runtime defense framework with experiments but evaluation scope and baselines remain limited
+R0155,conceptual,moderate,Coherent governance argument grounded in crop models; no farm-level empirical evaluation or systematic search method.
+R0156,technical_system,moderate,"Controlled standalone-versus-federated feasibility test reports throughput and memory, but only a three-node 50-query non-clinical testbed is evaluated."
+R0157,technical_system,moderate,"Measured latencies and released code, but pipeline still depends on external STT and TTS APIs."
+R0158,technical_system,moderate,"Reproducible leakage tests support isolation claims, though attack realism and residual credential risks limit validity."
+R0162,technical_benchmark,moderate,"46-model gold-standard comparison with reliability and discrepancy analysis, but synthetic transcripts limit deployment validity."
+R0164,empirical_quantitative,high,"Preregistered large synthetic test, public lists, rule baselines, explicit error rates reported."
+R0169,technical_system,moderate,Multiple networking tasks plus negative control support rule; breadth and frontier-escalation costs remain narrowly tested.
+R0170,technical_benchmark,moderate,"Two commodity machines tested, but synthetic prompts and stand-in model limit clinical validity."
+R0171,technical_system,moderate,New MIMIC-derived discordance dataset and hybrid design; evidence confined to one derived clinical dataset.
+R0175,technical_system,moderate,"RareBench n=1122 with confidence intervals; single local pipeline, corpus-dependent gains, no external validation."
+R0176,technical_system,moderate,Coherent PIM architecture addressing bandwidth limits but evidence rests on simulation without silicon validation
+R0177,technical_benchmark,moderate,"Joint quality, cost, energy and completion modelling; likely simulated workloads limit deployment generalisability."
+R0181,technical_system,moderate,"Open-source local system with corpus evaluation, but corpus scale and external validity unclear."
+R0182,technical_system,moderate,"Held-out evaluation and calibrated routing are sound, but sample is small and single-context."
+R0183,technical_benchmark,moderate,"Novel contextual-integrity benchmark across frontier models, but simulated enterprise workflows limit ecological validity."
+R0187,technical_system,moderate,"Released synthetic benchmark with independent ground truth, oracle ceiling and bootstrap intervals is rigorous internally, but 150 claims come from one synthetic policy."
+R0189,empirical_quantitative,high,"Two preregistered campaigns, 52988 attempts, fixed thresholds, replicated follow-up checks."
+R0190,technical_system,moderate,Implemented defence evaluated on distributed workloads; attack coverage and independent replication remain limited.
+R0191,technical_system,moderate,"Dual-regime operational legal RAG with retriever fine-tuning, though narrow language and domain evaluation."
+R0195,technical_benchmark,moderate,"Multidimensional comparison across four accelerator platforms, but described as initial framework steps with limited tasks."
+R0196,technical_system,low,Open platform with provenance and safety controls described; no empirical outcome evaluation reported.
+R0197,technical_benchmark,high,Measured hardware-cost evaluation with latency budgets and escalation analysis across routing conditions
+R0202,mixed_methods,moderate,"Open local architecture is evaluated with practitioner usability and expert interviews, but groups differ, prompt-guideline validation is exploratory and no longitudinal test is reported."
+R0203,technical_benchmark,moderate,"Three public log datasets and systematic privacy-budget and model-scale comparisons are sound, but evaluation is offline and static with no real-time streaming validation."
+R0207,technical_benchmark,moderate,Clear TEE-GPU design against partitioned baselines; evaluation scope and hardware generalisability remain limited.
+R0209,technical_system,moderate,"Multi-metric evaluation and PPO comparison, but evidence appears simulation-based without field deployment."
+R0211,technical_benchmark,moderate,"Ten local configurations are compared with a TF-IDF baseline on ranking, validity and timing metrics, but the pilot uses only 50 main profiles from one catalogue."
+R0212,conceptual,moderate,"Structured multi-dimensional governance framework, but empirical validation and operational feasibility evidence are absent."
+R0214,technical_system,moderate,"Classifier-gated routing reports latency and cost gains, but classifier validity and dataset detail are limited."
+R0224,technical_system,moderate,"Implemented assurance engine evaluated on 80 executions, but one benchmark and two models only."
+R0225,technical_system,moderate,Paired experiments and cross-gateway checks support mechanism; evidence centres on specific gateway configurations.
+R0226,technical_benchmark,moderate,"Cost-optimal portfolio modelling gives clear baselines, but assumptions and simulated workloads limit external validity."
+R0230,technical_system,moderate,Risk-controlled routing with conformal calibration and strong baselines; wireless evaluation setting remains narrow.
+R0232,technical_system,moderate,Formalised adversarial problems and TEE credential design; practical evaluation scope remains limited.
+R0234,technical_benchmark,moderate,Multi-backend benchmark honestly shows backend-dependent savings but single local model limits generalisability
+R0235,technical_system,moderate,Formal latency conditions and large-model system result; robotics task diversity and reproducibility evidence limited.
+R0238,conceptual,low,"Coherent regulatory framing, but position paper provides no empirical or deployed-system evaluation."
+R0239,technical_system,moderate,"Real local platform addresses workflow burden, but independent comparative and clinical validation are limited."
+R0240,empirical_quantitative,moderate,"Very large longitudinal corpus described transparently, but partner-restricted release and selection bias limit verifiability."
+R0245,technical_system,moderate,"Data-local framework with accuracy gains, but narrow healthcare setting and limited comparative detail."
+R0246,systematic_review,moderate,"Sixty-eight studies and PRISMA flow are reported, but screening, appraisal and synthesis reproducibility are thinly documented."
+R0249,technical_system,low,"Confidential decentralised architecture is plausible, but abstract evidence lacks rigorous benchmarking or deployment evaluation."
+R0250,technical_system,moderate,"Public robot-planning benchmark and aggregation comparisons, but evidence mainly demonstrates architectural feasibility."
+R0255,technical_system,moderate,Two-component framework with measured decoding speedup; single Vietnamese tutoring context limits generality.
+R0258,case_study,moderate,Real two-plant deployment with quantified failure analysis but small sample and industry authorship
+R0263,technical_system,moderate,Air-gapped design with hallucination and latency evaluation; single setting and dataset detail limit transferability.
+R0264,empirical_quantitative,moderate,"Simulated ground-truth study plus volunteer study, but no real outbreak deployment validation."
+R0265,mixed_methods,moderate,"Field deployment reconstructs 104 sessions with clustered analyses and an implementation audit, but single-system post hoc logs cannot establish causal failure sources."
+R0267,technical_benchmark,moderate,"Collaborative LLM filter is evaluated for crypto inventory, with dataset specificity and error costs limiting generalisation."
+R0268,mixed_methods,moderate,"Validated UTAUT-risk model is tested by SEM in 392 staff with thematic analysis, but the single-centre cross-sectional self-report design limits generalizability."
+R0269,technical_system,moderate,"Attack evaluated across datasets, hardware and frameworks, but relies on shared-code Flush+Reload assumptions."
+R0273,technical_system,low,On-premise demonstration described without quantitative clinical evaluation in reported evidence.
+R0275,technical_system,moderate,"Pathologist-adjudicated gold standard on 893 reports across 196 fields is strong internally, but this preprint has no external cross-institutional validation."
+R0278,technical_benchmark,moderate,Formal optimization and baselines are clear; numerical setting uses one device-edge model pairing.
+R0288,technical_system,moderate,"Reinforcement orchestration reports latency gains, yet likely simulated edge heterogeneity limits real-world validity."
+R0290,technical_benchmark,high,ALFWorld evaluation across eight model sizes with ablations isolating both distillation axes against teacher.
+R0292,technical_system,moderate,Three infrastructure tiers with attacker defender agents; simulated ranges limit real-world validity.
+R0293,technical_system,moderate,Sound NPU co-design for static graphs but evaluation breadth and device diversity limited
+R0295,technical_system,moderate,Online edge controller addressing non-stationarity; testbed realism and long-term maintenance evidence limited.
+R0298,technical_system,moderate,"Formal taxonomy, executable micro-worlds and repair pipeline, but no enterprise field validation."
+R0302,technical_benchmark,moderate,"Systematic single-GPU operating envelopes are useful, though telecom site validity is largely modelled."
+R0303,technical_benchmark,moderate,"Large tweet corpus and seven-model comparison, but edge deployability is inferred rather than device-measured."
+R0304,technical_system,moderate,"Co-designed edge inference system addressing UMA contention, evaluation scope limited to specific architectures."
+R0305,technical_system,moderate,Real FPGA implementation across many models; hardware specificity and agent-optimization reproducibility limit transferability.
+R0306,technical_system,moderate,"Kernel system achieves vendor speedups, but narrow vision-language edge setting limits broader reproducibility."
+R0308,technical_system,high,"Ablations isolating prompting and shielding are replicated in simulation and physical hardware-in-the-loop tests, with failure regimes and scale limits reported."
+R0311,technical_benchmark,high,"Three benchmarks, local and cloud references, confidence intervals, measured energy, and unseen-pattern generalisation tests."
+R0313,technical_benchmark,moderate,LoRA budget-forcing evaluated for edge reasoning; limited device diversity and benchmark breadth.
+R0317,technical_system,high,Working userspace mechanism with honest baseline showing chunked prefill already closes gap
+R0322,technical_benchmark,moderate,Edge-cloud accuracy comparison via preprocessing; single smart-building context limits generalisability.
+R0323,technical_system,moderate,"End-to-end TEE evaluation with attestation and overhead measures, but workload breadth limited."
+R0324,technical_benchmark,moderate,"Comparative QLoRA evaluation is structured, but small manual corpus and low absolute accuracy limit validity."
+R0325,mixed_methods,moderate,"Contextual inquiry and workshop inform design, but formative evaluation is small without large accuracy trial."
+R0326,technical_benchmark,moderate,"Reproducible 18-model hardware benchmark, but single GPU and fixed prompt set."
+R0327,technical_system,moderate,Integrated design and realistic benchmark show low overhead; trusted-component assumptions remain outside full analysis.
+R0329,empirical_quantitative,moderate,"Standardised privilege-escalation tasks compare local and cloud models, though narrow security task limits generalisability."
+R0334,technical_system,moderate,"On-premise RL pipeline compared with API baselines, but results labelled preliminary and judge-model circularity possible."
+R0336,empirical_quantitative,moderate,201 expert judgements with confidence intervals and precision recall; single pipeline and hardware contexts.
+R0337,technical_benchmark,high,Large repeated production benchmark with 2784 runs across models pipelines and scenarios
+R0339,technical_benchmark,high,"Complete artifact benchmark with workspace and input-structure ablations, runtime, cost and failure analysis."
+R0342,technical_benchmark,moderate,"Harmonized offline and synthetic-traffic studies, but narrow taxonomy and no production validation."
+R0343,technical_benchmark,high,"Four machines, matched comparisons and multiple optimisation families provide systematic reproducible applicability evidence."
+R0348,technical_system,moderate,"Novel local abstraction split preserves utility conceptually, but empirical detail in abstract is limited."
+R0350,technical_system,low,"Unified framework is not validated as an integrated system, reusing a prior authentication pilot and a separate LLM comparison without code, data or clear baselines."
+R0354,technical_system,moderate,"Multiple metrics and expert validation on 237 images, but single clinical dataset context."
+R0356,technical_system,moderate,Label-efficient design and certification are plausible; dataset breadth and baseline detail are limited in report.
+R0359,technical_system,moderate,"Federated compression design addresses resource asymmetry, but cross-institutional empirical validation remains limited."
+R0360,technical_system,moderate,Implemented federated trust layer using standard cryptography; empirical security and usability evaluation remains limited.
+R0365,technical_benchmark,moderate,Fine-grained RL framework for SLM Text-to-SQL; benchmark gains need broader reproducibility evidence.
+R0366,technical_system,moderate,Well-motivated decoupled speculative design but wireless and evolution evaluation remains narrow
+R0367,technical_system,moderate,Federated edge-cloud design with heterogeneity handling; privacy and real-device evaluation depth limited.
+R0368,technical_benchmark,moderate,"Unseen-procedure transfer tested including withheld lineage, but simulated calls limit ecological validity."
+R0372,conceptual,moderate,"Plausible hybrid 6G architecture and rationale, but empirical network evaluation is limited."
+R0377,technical_benchmark,moderate,"Free-text 5G evaluation is novel, but LLM-as-judge validity and three-model scope limit conclusions."
+R0379,technical_system,moderate,"Deployed quantized RAG system with code released and latency measured, but prompt development and evaluation reuse the same 200-message set with LLM judging in a single ticket category."
+R0382,conceptual,low,"Coherent security architecture argument, but no empirical evaluation reported to support claims."
+R0389,conceptual,moderate,Coherent uncertainty model with sensitivity analysis; conclusions depend on benchmark assumptions rather than organisational outcomes.
+R0393,technical_system,moderate,"Multi-LoRA serving system targets SLOs in sensitive sectors, with constrained-server evaluation scope."
+R0396,case_study,high,"Production-scale evidence across 200 applications with traffic-stratified benchmarks, deterministic verifiers, and calibrated judges."
+R0397,technical_system,moderate,270 composition runs across three hosted models; public-data slice of five groups only.
+R0401,conceptual,low,Compliance catalogue asserted by vendor authors without empirical validation or outcome evaluation
+R0403,empirical_quantitative,moderate,Eight models and formal procurement property with manipulation conditions; enterprise workflow realism remains limited.
+R0407,case_study,high,"Single-site production case over 74 days with identical-input 14-day seat bake-off and deterministic audit of delivered reports, with single-site generalisability as the main limit."
+R0409,empirical_quantitative,moderate,"Local fine-tuned models compared with proprietary systems, but single clinical setting limits generalizability."
+R0411,technical_system,moderate,"Comprehensive open-source system with task evaluation, though benchmark realism and success criteria need scrutiny."
+R0413,technical_system,moderate,"Layered framework tested on 1081-sample benchmark, but machine translation and single framework limit validity."
+R0415,empirical_qualitative,moderate,"Original-language qualitative document analysis triangulates legal and partnership records and states implementation limits, but relies on a single analyst and policy design rather than enforcement evidence."
+R0416,technical_system,high,Production gateway at enterprise scale with measured overhead and detailed governance operation.
+R0418,technical_benchmark,high,"Real 125-submission benchmark uses two instructor references, confidence intervals and a frontier comparator, while candidly noting the method-versus-size confound and one-course scope."
+R0419,technical_system,moderate,Evidence-gated design tested under failures and policies; quantitative breadth and independent deployment evidence are limited.
+R0420,technical_benchmark,moderate,"Attack evaluation shows defence bypass, but threat model and federated settings limit generalisability."
+R0422,technical_system,low,Preprint proof-of-concept tests a GraphRAG local LLM on small curated simulated prompts without patients or patient data and with key baselines omitted for hardware reasons.
+R0423,technical_benchmark,moderate,"Systematic four-model GraphRAG comparison on real EHR schema, constrained to one consumer GPU configuration."
+R0424,technical_system,moderate,36-tool MCP framework with OpenDSS and local options; user and outcome evaluation limited.
+R0431,conceptual,low,Determinism framework with strong claims but single-author work lacking convincing independent evaluation
+R0433,technical_benchmark,moderate,"Multi-model collaboration benchmarked against frontier model; sevenfold cost is estimated, task coverage limited."
+R0436,technical_system,moderate,"Principled isolation design with overhead claims, but evaluation breadth and adversarial coverage limited."
+R0437,technical_system,moderate,"Strong controlled improvement, but only seventy-two curated triage cases limit external validity."
+R0440,technical_system,high,Detailed Hopper and Blackwell characterization with SGLang implementation supports throughput and latency claims.
+R0441,technical_system,high,"Production stream of 30233 documents plus benchmark, calibrated cascade and human correction rates."
+R0448,technical_benchmark,high,"Large official benchmark, ablations, corrected paired tests, clustered bootstrap and released predictions support robust conclusions."
+R0452,technical_benchmark,high,"On-premises quantized extraction is benchmarked on 103 real letters against attending consensus and human comparators with agreement statistics, limited mainly to one centre, language and model family."
+R0457,technical_system,moderate,"Operational enterprise RAG with grounded evaluation, though single telecom context limits external validity."
+R0458,technical_system,moderate,"Detailed memory architecture for on-premises inference, but evidence appears design-level without deployed hardware validation."
+R0463,technical_benchmark,moderate,Eight models fine-tuned against base comparisons; shell realism metrics remain partly subjective.
+R0466,case_study,moderate,Rich longitudinal telemetry and costing but single-developer nonrandomised design confounds model comparison
+R0471,technical_system,moderate,Addresses static attestation versus interactive workflows; prototype evaluation and security analysis scope limited.
+R0480,technical_system,moderate,"Serving system evaluated on cost and residency, but single-GPU private setting limits generalizability."
+R0484,technical_system,moderate,"Credible privacy-by-design institutional integration, with limited quantitative evaluation detail reported."
+R0486,vendor_technical_doc,moderate,"Detailed post-training and HealthBench gains reported, but synthetic dialogue and limited external validation weaken claims."
+R0490,technical_benchmark,moderate,"Attack and defence compared against five baselines, but only 24 tests and perfect scores."
+R0491,technical_benchmark,moderate,Frozen large task suite and broad model panel are strong; parameterised tasks may not mirror production workflows.
+R0494,technical_system,low,"ERP knowledge module description offers limited transparent evaluation, baselines, or reproducibility evidence."
+R0500,empirical_quantitative,high,"Peer-reviewed study of 6,624 referrals with hold-out testing, confidence intervals, and expert adjudication."
+R0501,systematic_review,low,Practitioner survey summarises edge techniques; no systematic search protocol or bias appraisal reported.
+R0506,technical_system,low,Design-science prototype evaluated only on synthetic documents limiting enterprise validity and generalisability
+R0508,systematic_review,low,"Broad transportation survey without reported protocol, comprehensive search, dual selection or bias assessment."
+R0509,conceptual,moderate,"Coherent collaboration taxonomy and trade-offs, but no systematic methods or empirical validation."
+R0511,case_study,moderate,"Full-term real deployment is informative, but single-course evidence limits comparative and generalisable conclusions."
+R0512,technical_system,moderate,"Latent exchange reduces leakage versus text, but latent states may still reveal content and clinical validation is limited."
+R0522,technical_benchmark,moderate,"Multiple models and prompting strategies tested, but synthetic notes and consumer hardware limit validity."
+R0527,technical_system,low,"Open implementation and regression tests establish contracts only; performance, repair accuracy and production recovery are unevaluated."
+R0528,empirical_quantitative,moderate,"Multiple agent harnesses empirically tested for trace tampering, but small harness sample limits scope."
+R0529,technical_system,moderate,"Private-cloud to edge framework described, but reported findings lack quantified comparative evaluation."
+R0533,technical_system,moderate,Open evaluation framework aligned to EU AI Act and NIST profiles; framework effectiveness evaluation limited.
+R0536,vendor_technical_doc,high,Transparent from-scratch training criteria with public process and comparative open-weight evaluation
+R0539,technical_benchmark,high,"Systematic comparison of eight privacy techniques using leak outcomes across local, TEE and redaction options."
+R0541,systematic_review,low,"Discussion synthesizes layers, but no systematic search, selection, or quality appraisal reported."
+R0543,technical_benchmark,moderate,"Clear multi-model refusal design, though prompt set and legal-task scope are narrow."
+R0546,technical_benchmark,moderate,"Cross-model long-context analysis is informative, but single-user local scope limits broader serving generalizability."
+R0547,conceptual,moderate,"Primary-document audit with evidence-graded rubric, but formative comparison uses only two records."
+R0548,mixed_methods,moderate,Two real interview corpora and human comparison support findings; two models and basic outcome metrics limit scope.
+R0549,empirical_qualitative,moderate,"Source-code audit identifies runtime vulnerabilities and tool tradeoffs, though sampled agents limit coverage."
+R0550,technical_system,moderate,"Air-gapped distilled framework reports detection, mapping, hallucination and ablation results on Atomic Red Team, but public synthetic scenarios and restricted data access limit closed-network validity."
+R0555,empirical_quantitative,high,"Two-stage design optimises on n=97 and evaluates on an independent n=99 hold-out against expert consensus and a rule-based comparator, with retrospective monocentric limits acknowledged."
+R0557,technical_system,moderate,"Logit-aware AirComp optimisation evaluated on Qwen3 accuracy, within simulated wireless edge conditions."
+R0558,technical_system,moderate,Deployed national platform with two-level routing evaluation; single deployment limits external validity.
+R0562,technical_benchmark,moderate,Tractable joint optimisation with consistent simulation gains but no real base-station deployment
+R0568,empirical_quantitative,moderate,"Expert gold labels, 280 reports and calibration; mutable model tag harms reproducibility, single-centre scope."
+R0570,technical_system,moderate,"Motivation study and baseline comparison support design, but evaluation scope remains limited."
+R0578,technical_benchmark,moderate,"Novel multilingual benchmark and mitigation address real court use, with limited external validity."
+R0581,technical_system,moderate,"Edge system reports RAM and latency on laptop CPU, but clinical accuracy validation detail is limited."
+R0582,technical_benchmark,moderate,"Seven benchmarks plus real-device quantization tests, but synthetic teacher data may inflate performance."
+R0584,technical_system,moderate,Production deployment and detailed SLO benchmarks are persuasive; single-company setting and missing baselines constrain generalization.
+R0585,technical_system,moderate,"Offline medical agent shows large latency advantage, but clinical benchmark validity remains uncertain."
+R0595,technical_system,low,"On-premise RAG prototype described without reported systematic accuracy, latency, or user evaluation."
+R0598,technical_system,moderate,Typed declassification protocol with reference monitor and utility cost; depends on authored candidate families.
+R0602,technical_system,low,"Vendor-authored proof-of-concept evaluates 200 tasks against parameterised assumed baselines rather than a measured live enterprise deployment, so audit gains are not independently verified."
+R0606,technical_system,moderate,"Large PPMI evaluation includes subject-level cross-validation, ablations and explainability checks, but remains single-dataset with a 9.4-point out-of-distribution drop and inflated scan-level headline accuracy."
+R0607,technical_benchmark,moderate,Hardware-aware joint pruning evaluated on latency size accuracy but search stability concerns remain
+R0608,technical_benchmark,moderate,145 live-API tasks and execution-grounded synthesis; new Korean benchmark lacks external validation.
+R0609,technical_benchmark,moderate,"Industrial scenarios with strong SFT-RL gains, but proprietary data limits reproducibility."
+R0611,technical_benchmark,moderate,"Prototype scores 6190 claims across 511 reports with confidence intervals and external judge cross-checks, but primary LLM judging and exclusion of critical omissions leave a material validity gap."
+R0612,technical_benchmark,high,"Production-scale multilingual data and strong hosted baselines support credible latency, cost and accuracy comparisons."
+R0614,technical_system,moderate,"TCGA multimodal evaluation beats baselines, but single cohort limits generalizability and calibration claims."
+R0615,case_study,moderate,"Real production platform with measured figures, but operator self-report without independent evaluation."
+R0624,technical_system,moderate,"Benchmark, workload and verification results are reported; many coupled components and patent status limit reproducibility."
+R0625,technical_system,high,Verified policy compiler evaluated across services with large violation reductions and deterministic design.
+R0630,technical_benchmark,high,Rigorous repeated benchmark with classical baselines and ablations showing prompt-shape dependence and LLM limits.
+R0632,technical_system,low,"Assessment platform architecture described; evaluations mainly establish feasibility, validity evidence thin."
+R0637,technical_system,moderate,Functional vendor-neutral server with broad providers but vendor-authored description lacks independent benchmarking
+R0638,empirical_quantitative,high,"365-day internet-scale measurement, 4.8 million IP-days, enrichment and survival analysis; probing coverage caveats remain."
+R0639,empirical_quantitative,high,"84-day, four-deployment honeypot recorded 290,887 interactions, giving strong real-world measurement."
+R0643,technical_system,moderate,"Multi-course deployment, bake-offs and audits are rigorous, but learning outcomes and transferability remain limited."
+R0644,technical_system,moderate,"Private retrieval protocols are implemented and costed, but empirical attack evaluation remains limited."
+R0648,conceptual,moderate,"Structured 202-record review and claim-graded matrix, but not full systematic review methods."
+R0649,technical_system,moderate,Open prototype and end-to-end characterization are useful; one model workload limits broader serving claims.
+R0650,technical_system,moderate,"Expert-validated harness fitting improves fixed model, but single government analysis context limits transferability."
+R0653,technical_system,moderate,Modular robotics framework evaluated on one mobile-robot scenario; broader workload generalisation untested.
+R0654,technical_system,moderate,Square-root ORAM tokenizer compared against PathORAM slowdown; evaluation focused on serving latency.
+R0655,case_study,moderate,Large-scale in-house deployment with cost evidence but single-organisation judge validity remains uncertain
+R0659,technical_system,moderate,Local skill distillation evaluated for PII protection; cloud refinement and task diversity limit assurance.
+R0662,technical_benchmark,moderate,"Held-out SWE-bench evaluation with confidence intervals, but narrow coding-agent task scope."
+R0663,technical_system,high,"Real de-identified records, strong string-matching, sequence-labelling and LLM baselines, ablations, latency and Recall@K, plus released code and a public sample support the constrained on-premises claims."
+R0666,technical_benchmark,moderate,"Seven models are timed over 15 repeats on 250 queries with stability analysis, but a single Korean query set, author-defined thresholds and bundled instruction changes limit generalisation."
+R0667,technical_system,high,Correctness-gated benchmarks across three hardware classes validate the cost model within 2-10 percent at measured points and report regimes favouring recomputation with documented experimental conditions.
+R0669,vendor_technical_doc,moderate,"Extensive sovereign model training and benchmark detail, but evidence is self-reported without independent verification."
+R0673,technical_system,moderate,"Kubernetes self-hosted routing system is evaluated on standard benchmark workloads against static deployment for utilisation and GPU-hours, but evidence is confined to its testbed and classifier training setup."
+R0674,technical_system,moderate,"Local pipeline with execution validation exported 3000 examples, but enterprise-graph specificity limits transferability."
+R0677,technical_benchmark,high,"7852 samples, ten domains, deterministic scoring and orthogonal diagnostic axes."
+R0678,technical_benchmark,moderate,Regret theory aligns with measured adapter experiments; stochastic and cacheability assumptions bound practical validity.
+R0679,technical_system,low,"Battlefield edge RAG framework is coherent, but real mission deployment validation appears limited."
+R0696,conceptual,moderate,"Coherent institution-level privacy assurance framework illustrated by composite case, without empirical validation."
+R0697,conceptual,low,Privacy Guard paradigm proposed with strong zero-leakage claims; rigorous empirical validation not demonstrated.
+R0698,empirical_quantitative,moderate,"Real telehealth data from 943 patients compare regex, local Mistral and GPT-4.1 under pseudonymisation, but the 100-note synthetic comparator set was generated by Mistral and regex generalisability is limited."
+R0699,technical_system,moderate,Novel verifiable-inference protocols with marginal-cost argument but large-model practicality unproven
+R0703,technical_benchmark,moderate,"79 GPU, model, quantization and context configurations; break-even claims depend on local cost assumptions."
+R0705,conceptual,moderate,"Tutorial coherently compares local, enclave, MPC and FHE inference with cited techniques and open questions, but offers no systematic search or comparative performance benchmarks."
+R0706,empirical_quantitative,high,"1,360 reports, three oncologists, 4,500 reference decisions, and multiple model comparisons."
+R0711,technical_benchmark,moderate,"Strong low-bit training comparisons and speedup evidence, with limited real edge-hardware validity."
+R0712,technical_system,moderate,"Span-projection experiments preserve executable utility, but trusted local predictor assumption needs stronger validation."
+R0717,technical_system,moderate,"Paired runs and approval tests, but 92 columns from one institution only."
+R0718,conceptual,low,"Ambitious formalism is internally elaborate, but sweeping institutional claims rest on constructed assumptions and selective evidence."
+R0719,technical_system,moderate,"Open urban knowledge tool demonstrates local querying, with limited comparative evaluation and scalability evidence."
+R0721,technical_benchmark,moderate,"Model-fusion experiments include ablations and comparisons, but datasets and reproducibility details are limited."
+R0722,technical_benchmark,moderate,"Temporally controlled CVE-CWE benchmark includes strong baselines, ablations, sensitivity analysis and released code, but closed-set gains do not yet establish label-disjoint performance."
+R0723,technical_benchmark,moderate,Formal QBEC proof plus adversarial fine-tuning experiments; attack settings are constructed and artificial.
+R0726,empirical_quantitative,high,Large clinician-validated retrospective dataset with balanced modalities and error-free controls
+R0729,technical_system,moderate,End-to-end pipeline across four protocols with retrieval and unsafe-write outcomes; manual corpus scope limited.
+R0730,technical_system,moderate,"On-premise text-to-SQL system compares five enhancements by execution accuracy with human review, but only 48 questions on one production line and synthetic fine-tuning data bound the claims."
+R0731,technical_benchmark,moderate,"Retrieval-first design with large LLM-use reductions, but dataset and deployment breadth limited."
+R0743,conceptual,moderate,"Coherent deterministic grounding architecture, but empirical evaluation in enterprise telemetry is limited."
+R0745,technical_benchmark,moderate,"Large verified request set across 33 conditions, but vendor API involvement requires independent claim verification."
+R0748,conceptual,low,Broad responsible AI overview for SMEs without empirical evidence or systematic method.
+R0750,technical_benchmark,moderate,Hardware-in-loop evaluation under realistic wireless conditions is strong; representative implementations limit paradigm-wide conclusions.
+R0751,technical_system,moderate,"Compliance serving stack uses workload-aware tuning and cost baseline, though finance-specific validity is narrow."
+R0752,technical_benchmark,high,Systematic component-wise evaluation of six quantization configurations across two Jetson platforms testing explicit hypotheses.
+R0754,conceptual,low,On-premises RAG architecture argued for regulatory use; controlled comparative evaluation is limited.
+R0755,case_study,low,System-as-built case reports no controlled user study or formal answer-quality evaluation and relies on anecdotal latency figures with no local fallback if the upstream managed agent fails.
+R0757,technical_benchmark,moderate,"Multi-source blinded evaluation with confidence intervals and reproducibility materials is strong, but retrospective and simulated Chinese-only data and cloud HPC inference limit generalizability and the on-premises privacy claim."
+R0759,technical_benchmark,moderate,Transparent single-workstation benchmarks showing feasibility but narrow hardware and bounded workflow scope
+R0761,technical_system,moderate,Formal de-identification conditions and local verifier; empirical task breadth and adversarial testing limited.
+R0764,technical_system,moderate,"Hybrid FHE evaluated against PEGASUS at 128-bit security, but model-scale practicality unclear."
+R0765,technical_benchmark,moderate,"Training-free routing is compared with learned routers, though privacy and deployment generalisation remain limited."
+R0770,technical_system,low,"Guardrail architecture is described, but abstract reports no concrete metrics, baselines, or validated satisfaction measures."
+R0771,technical_benchmark,moderate,"34 models across six conditions with clinician labels, but only 200 radiology questions."
+R0782,technical_system,moderate,End-to-end encrypted implementation improves prior timings; eight-GPU cost and partial-encryption setting limit practicality.
+R0783,technical_system,moderate,"Schema-bound instrument control validates safety bounds, but facility and instrument scope are narrow."
+R0785,technical_benchmark,high,Evaluated on AgentDojo and AgentDyn with large attack-success reduction while preserving task completion.
+R0786,technical_benchmark,moderate,Shared-task local pipeline with deterministic design and macro-F1; single task and dataset.
+R0787,technical_benchmark,moderate,Convincing full-chain attack demonstration but defensive evaluation and prevalence evidence absent
+R0788,technical_system,low,Hardware countermeasure architecture described without silicon or rigorous empirical security evaluation in dossier.
+R0789,case_study,moderate,"Prospective one-week pilot with 22 clinicians and governance approval, but outcomes remain preliminary."
+R0790,conceptual,moderate,"Structured synthesis identifies edge security tensions, but search and appraisal methods are not systematic."
+R0791,systematic_review,moderate,"Six-database search with explicit criteria and PRISMA-style flow supports the taxonomy, but no protocol registration, duplicate selection, or risk-of-bias appraisal is reported."
+R0792,technical_system,moderate,"Offline framework reports low false positives within 24GB, but reproducibility and baseline detail are limited."
+R0793,empirical_quantitative,moderate,"Ten-model experiment across evidence scenarios, but artificial negotiation task limits external validity."
+R0794,systematic_review,moderate,"PRISMA reporting, duplicate coding with adjudication, and seven-domain critical appraisal are rigorous, but the unregistered protocol and English-only Scopus and Web of Science search without citation searching limit coverage."
+R0795,technical_benchmark,moderate,Clear security metrics and significant mitigation effects; one agent system and controlled attacks limit external validity.
+R0800,technical_system,moderate,"Edge-fog-cloud maintenance agents address latency explainability, yet industrial longitudinal validation is limited."
+R0801,technical_system,low,Self-hosted pipeline tested only on dummy lectures with deterministic checks and no expert quality validation.
+R0807,technical_benchmark,moderate,Sensitivity bound proved and CUDA stack audited; empirical privacy validation remains limited.
+R0809,technical_system,high,Catalog-scale evaluation against production baseline showing fusion closes self-hosted performance gap
+R0810,technical_benchmark,moderate,Local system compared with competitive baselines on grounding and ambiguity; research-problem validity remains subjective.
+R0811,technical_benchmark,moderate,"1,381 notes and 10,229 spans with diversity sampling, but synthetic notes limit validity."
+R0813,technical_system,moderate,"Transparent extraction is tested on real reports, but single-task dataset limits broader clinical validity."
+R0815,technical_benchmark,high,"Nine engines assessed for speed, memory and fidelity across models with reference comparisons and clear gates."
+R0816,technical_system,moderate,"5300-task evaluation with ablations, but benchmark is author-created and single domain."
+R0818,case_study,moderate,Real planning case and strong comparators support feasibility; single deployment cannot sustain broad superiority claims.
+R0822,technical_system,moderate,"Selective KV transfer addresses disaggregated inference bottleneck, with rented-cloud evaluation limiting generalisability."
+R0824,technical_benchmark,moderate,"Trilingual 2,000-instance test with API baselines and separate deployment metrics; single building-automation domain."
+R0825,technical_system,low,Governance-aware system uses unvalidated composite GARS metric; evaluation scale and baselines limited.
+R0830,systematic_review,moderate,Comprehensive phase-aligned threat systematisation but search protocol and dual selection not demonstrated
+R0831,case_study,moderate,"Curated corpus, instruction tuning, new Tajik evaluation and school pilot; self-created benchmarks limit independence."
+R0833,case_study,moderate,"Structured strategic framework applied to one national case, but single-case evidence limits transferability."
+R0834,conceptual,moderate,"Well-integrated sovereignty architecture argument, without empirical implementation or evaluation evidence."
+R0836,technical_system,moderate,"Novel sparse-attention side channel demonstrated, but shared-GPU profiling assumptions limit deployment generality."
+R0840,technical_benchmark,moderate,"Role-aware Pareto evaluation across domains, but benchmark configurations may favour heterogeneous designs."
+R0841,technical_benchmark,moderate,Representative benchmarks and throughput comparisons are solid; authors note embedded-device validation is absent.
+R0842,technical_system,high,TEE differential-privacy split inference rigorously balances privacy and speed against fully protected baseline.
+R0844,vendor_technical_doc,low,Vendor-authored IBM architecture description without independent benchmarking or external validation.
+R0845,technical_system,low,Open-source self-healing SQL pipeline described; benchmark dataset and comparative evaluation not established.
+R0853,technical_system,moderate,Working three-tier middleware addressing real fragmentation but comparative evaluation depth limited
+R0854,mixed_methods,moderate,"Structured prompting with human evaluation in security tasks; sample, rater reliability and generalisability unclear."
+R0858,technical_system,low,"Federated confidential design described, but no quantitative evaluation against baselines reported."
+R0860,conceptual,moderate,"Transparent narrative review with spectrum framing, but no systematic search or appraisal protocol."
+R0862,technical_system,moderate,"Working swarm prototype evaluated, but controlled workload and single cloud model limit realism."
+R0864,technical_system,moderate,"Real 49.9TB telemetry with baselines and ablation, but single operational setting."
+R0866,technical_benchmark,moderate,"Twenty-nine models, execution tests and three languages are broad; benchmark completions may differ from IDE workflows."
+R0868,technical_system,moderate,"Deterministic local agents reduce invented tool content, but healthcare task scope limits generalisability."
+R0869,empirical_quantitative,moderate,Live testbed comparison of three architectures with measurable sovereignty metrics; single home-automation setting.
+R0870,empirical_quantitative,moderate,140 and 860 documents across four programmes comparing three strategies; single document type and country.
+R0876,empirical_quantitative,moderate,Real advisory grounding plus controlled service study but only seventeen cases three products
+R0880,vendor_technical_doc,moderate,Thai-finance benchmarks for merged on-premise models; initiative-reported results lack independent validation.
+R0890,conceptual,low,Argumentative thesis with speculative industry claims and limited traceable empirical evidence.
+R0896,technical_benchmark,moderate,"Boundary-specific measurement framework is systematic, though consumer system sample limits generalisation."
+R0898,technical_system,moderate,"Covert fetching attack is clearly demonstrated, but evaluation scope across agents and defenses is limited."
+R0899,conceptual,low,Formal scaling derivation and taxonomy without empirical validation of predicted optimum.
+R0902,empirical_quantitative,moderate,Systematic parser variants across models and languages; security labels and prompt-task representativeness bound conclusions.
+R0904,case_study,moderate,"Real closed-network hospital deployment provides ecological validity, though single-site evaluation limits transferability."
+R0908,conceptual,low,Security-drift argument presented without empirical testing or systematic evidence synthesis.
+R0912,technical_benchmark,high,Two Blackwell platforms isolate serialized bridge cause; throughput and recovery measured against baselines.
+R0922,technical_benchmark,moderate,Realistic FOIA task on consumer hardware but single small model limits broader conclusions
+R0923,conceptual,moderate,Strong trust-paradox argument and inflation demonstration; provider and audit settings limit empirical breadth.
+R0924,technical_system,moderate,"Resource-aware scheduler evaluated on contention and OOM, but shared-host settings remain narrow."
+R0927,technical_benchmark,moderate,"The 737-case seven-model benchmark uses repeated runs, confidence intervals, and specified local hardware, but the LLM-generated knowledge base and LLM adjudicator create circularity and curated text cases lack prospective clinical validation."
+R0932,technical_system,moderate,"Verifiable DP design and overhead evaluation are rigorous, subject to TEE and threat assumptions."
+R0933,technical_benchmark,moderate,"RDMA characterization and four-node fine-tuning are detailed, but Apple-specific hardware limits transferability."
+R0935,technical_benchmark,moderate,"Holdout reporting, rule-based and second-model baselines, and detailed reproducibility records are strong, but single-researcher mapping and deterministic synthetic gold labels on 44 holdout cases leave real-document validity untested."
+R0940,technical_benchmark,moderate,"Over 1000 sentences, four directions, multiple baselines, but single corpus family."
+R0941,technical_benchmark,moderate,"Four datasets, seeds, intervals, baselines and artifacts are strong; generated explanations remain unvalidated."
+R0942,technical_benchmark,moderate,"On-premise RCA benchmark compares retrieval under fixed GPU context, but workstation setting is narrow."
+R0947,technical_benchmark,high,"Held-out layout blocks, independent verifier, frontier-model comparisons, and subsystem composition tests."
+R0948,technical_benchmark,moderate,DBpedia benchmark to 999K vectors against FAISS baselines; single embedding benchmark limits generality.
+R0950,case_study,moderate,Live course pilot with formative expert evaluation but single-course learning evidence limited
+R0955,technical_benchmark,moderate,Attack analysis and primitive evaluation on protection-cost tradeoffs; heuristic obfuscation scope remains narrow.
+R0958,technical_system,low,"Only 43-item benchmark and inter-rater checks, with no student field trial."
+R0963,case_study,moderate,"Real bank deployment supports usability claims, but single-institution evidence limits generalisability."
+R0965,technical_system,moderate,"Local-cloud verification reports strong closure and cost cuts, but single-domain results need independent replication."
+R0974,technical_benchmark,high,Two proved attacks with practical LLaMA recovery and scaling to 405B configurations.
+R0976,technical_system,moderate,Dual evaluation and broad comparisons support gains; synthetic data and LLM judging create circularity risks.
+R0982,empirical_quantitative,moderate,"Protocol leakage analysis and detection address concrete MCP risks, though server coverage limits completeness."
+R0983,systematic_review,moderate,"Broad confidential-computing survey, but no explicit systematic search protocol or study-selection method reported."
+R0985,empirical_quantitative,moderate,"2000 test sentences, templates treated as variables, three precisions; single biomedical classification task."
+R0989,empirical_quantitative,low,Proof-of-concept uses synthetic HR data only so organisational validity remains unestablished
+R1005,technical_system,high,"Leakage-controlled evaluation on 1,705 procedures with equivalence testing, ablations, error analysis, and a reproducibility statement strongly supports the selective hybrid, although cross-organisation and reviewer user-study validation remain future work."
+R1011,empirical_quantitative,moderate,Expert comparison and error-pattern analysis across three models; only 49 reports from one clinical domain.
+R1012,technical_system,moderate,"Open-source governance framework with judge-panel comparison, but production compliance validation limited."
+R1013,technical_system,moderate,"Open tool and five varied cases expose attribution seams, though several evaluations are simulated."
+R1018,technical_system,moderate,"Unified TEE-PIM architecture is coherent, but LLM inference evaluation detail in abstract is limited."
+R1020,technical_benchmark,high,"Eleven models, seven families, detectors and defences evaluated with recovery rates."
+R1021,technical_system,moderate,"Public traces, ablations and adversarial checks are useful; open-loop replay and synthetic vendors limit realism."
+R1025,technical_system,low,Small demonstration shows modest RAG precision gain without rigorous comparative or operational evaluation.
+R1026,case_study,moderate,Peer-reviewed single-hospital implementation report with stakeholder detail; clinical outcome evaluation limited.
+R1027,technical_benchmark,moderate,"The pre-specified 500-query design with dual review, leakage checks, bootstrap intervals, and paired tests is sound, but automatic RAGAS proxies, two domains, and model-confounded cloud versus on-premises cells limit deployment conclusions."
+R1029,empirical_quantitative,low,Cost-benefit framework relies on modelling assumptions without empirical deployment data for validation.
+R1032,technical_system,high,Peer-reviewed semi-open deployment study directly evaluating privacy customisation confidentiality tradeoffs
+R1033,technical_benchmark,moderate,Six merging methods across five medical benchmarks; only two compatible Mistral-derived models tested.
+R1036,systematic_review,low,"Useful SLM-LLM taxonomy, but systematic search and bias appraisal methods not evidenced."
+R1037,systematic_review,low,"Comprehensive narrative survey lacks systematic search, selection and critical appraisal methods."
+R1040,case_study,moderate,"Real 8000-document MVLR grounds feasibility, but single avionics domain limits transferability and rigor claims."
+R1041,technical_system,moderate,"Placement and migration framework for heterogeneous edge, evidence mainly controlled evaluation."
+R1043,technical_benchmark,moderate,Accuracy and energy are jointly measured; dataset detail and commercial energy comparability are insufficiently established.
+R1045,technical_benchmark,high,Comprehensive multi-model analysis links activation approximations to safety loss and evaluates defence.
+R1046,technical_benchmark,low,"Three-seed comparisons are reported, but unclear train and test separation and sample size, MSA-only ArabicMMLU data, text-overlap metrics, and opaque LLM-judged hallucination scoring undermine medical validity."
+R1048,technical_system,moderate,Adaptive scheduling improves goodput and latency variability over static baselines across simulated workloads.
+R1050,technical_benchmark,moderate,Decoupled LoRA adapters evaluated for tool selection and arguments; benchmark breadth and frontier comparison limited.
+R1051,conceptual,moderate,Conceptual identity framework with prototype but security procedures constrained by sole LLM control
+R1052,conceptual,moderate,Threat-modelled assurance framework informed by three pilots; validation breadth and outcome evidence limited.
+R1056,case_study,moderate,"Production deployment with human QA reported, but vendor-scale claims lack independent evaluation."
+R1058,technical_system,moderate,"University pilot demonstrates gateway feasibility and engagement, with limited outcome and comparative evaluation."
+R1059,conceptual,low,"Sovereignty argument is broad and policy-relevant, but no transparent method or systematic evidence base is shown."
+R1064,empirical_quantitative,moderate,"Detailed EHR extraction campaign, but single language, hospital context and zero-shot focus."
+R1065,technical_benchmark,moderate,"Direct mobile, edge and cloud measurements are informative; one simplified application and device setting limit scope."
+R1066,technical_benchmark,moderate,"Formal substitution audit compares detection and TEE guarantees, but provider behaviour remains modelled."
+R1069,technical_benchmark,high,"New customs benchmark derived from official rulings, frontier comparisons, accuracy and self-hosting cost analysis."
+R1070,technical_system,moderate,Co-designed attestation for billion-scale on-device models; threat model centres vendor IP protection.
+R1077,technical_system,moderate,Privacy-motivated local modelling framework but manufacturing evaluation scale and robustness unclear
+R1079,conceptual,moderate,Position paper with formal privacy budgeting and simulation; no deployed-system empirical validation.
+R1080,technical_benchmark,moderate,"Framework demonstrated across tasks, GPUs and engines, but demonstration breadth remains limited."
+R1082,technical_benchmark,moderate,"Direct local-versus-hosted comparison is useful, but tasks, models and CPU setup are narrow."
+R1089,technical_system,moderate,"Token-sharding achieves large speedups versus SMPC, but explicitly trades cryptographic guarantees for performance."
+R1090,case_study,low,Only 500 synthetic examples and near-perfect test scores suggest overfitting and leakage risk.
+R1091,technical_benchmark,high,"Large factorial design, supervised baseline, effect tests and released configurations support reproducible conclusions."
+R1092,technical_benchmark,moderate,"Black-box replication attack is systematically demonstrated, though defence mission settings limit external validity."
+R1097,technical_system,moderate,MPC protocol with measured speedups over prior systems; deployment realism and reproducibility remain limited.
+R1104,technical_benchmark,high,Llama2 7B 13B 70B across Intel TDX SGX and GPU TEEs; systematic cost performance comparison.
+R1107,technical_benchmark,moderate,Context-aware eviction evaluated for latency gains but workload and hardware diversity limited
+R1108,technical_benchmark,moderate,New privacy-preference dataset and local rewriting evaluation; preference realism and attack robustness limited.
+R1109,technical_system,moderate,"Collaborative design cuts UI exposure with measured trade-off, but benchmark generalizability limited."
+R1111,technical_benchmark,moderate,"Formal latency-security optimisation is structured, but wireless validity is mainly simulation-based."
+R1112,technical_system,moderate,"Partially disaggregated prefill addresses heterogeneous imbalance, but datacenter-specific evaluation limits generality."
+R1120,mixed_methods,moderate,"Mixed-methods study of 180 developers, but self-reported outcomes and limited control detail."
+R1122,technical_system,moderate,"A real robot and digital-twin implementation with module-level failure analysis and public scripts supports feasibility, but only 20 single-scenario runs, no user study, and cloud speech recognition limit the local deployment claims."
+R1124,technical_system,moderate,Open prototype in realistic edge setting beats baselines; small testbed and security evaluation limit confidence.
+R1125,technical_system,moderate,"TEE distilled model matches traditional performance, but semiconductor task scope limits broader claims."
+R1126,technical_system,moderate,TEE-assisted edge fine-tuning design addresses data and model IP risks; independent security evaluation limited.
+R1132,technical_benchmark,moderate,Five LVLMs and two OCR systems on 54 languages; proprietary dataset limits reproducibility.
+R1133,technical_benchmark,moderate,Real edge deployment with robustness gains but self-constructed preference data threatens validity
+R1134,technical_benchmark,moderate,"Systematic CPU, GPU and NPU comparison by size and precision; limited hardware and workload diversity."
+R1135,technical_system,moderate,"Edge multi-tenant serving design addresses adapter swapping, but evaluation settings remain narrow."
+R1136,technical_benchmark,moderate,"Systematic edge reasoning characterisation, tempered by vendor authorship and narrow hardware scope."
+R1139,technical_system,moderate,"Hessian-aware quantization targets MoE outliers directly, but edge hardware and accuracy scope remain narrow."
+R1141,technical_system,high,"31019 prompts, 163720 runs, four models, eight datasets and multiple routing strategies."
+R1149,technical_system,moderate,Principled entropy analysis and available code are strengths; encrypted end-to-end deployment remains largely untested.
+R1150,technical_benchmark,moderate,"Edge negotiation benchmark shows persona benefits, yet simulated negotiation limits ecological validity."
+R1153,technical_benchmark,moderate,"Full 3,589-problem Kattis corpus across eight local models; single competitive-programming domain."
+R1154,technical_benchmark,moderate,DeepSeek benchmarked across CPU GPU and TDX; limited model range and deployment settings.
+R1155,technical_benchmark,moderate,Local RAG testing protects intellectual property but single closed-source system limits generalisability
+R1156,conceptual,low,Perspective identifying four federated military risks; proposed framework lacks empirical or systematic evidence.
+R1158,empirical_quantitative,moderate,"Seven fine-tuned clinical models evaluated, but only 61 notes and 1,449 entities."
+R1161,vendor_technical_doc,moderate,"Detailed platform and benchmark reporting, but institutional self-report limits independent verification."
+R1162,technical_system,moderate,"FastTTS makes edge test-time scaling practical, but reasoning gains versus overhead need broader validation."
+R1164,technical_system,moderate,"Principled federated attention design, but evaluation detail and scale remain limited."
+R1168,technical_benchmark,low,"The QLoRA pipeline and consumer-hardware timing are clearly specified, but author-built 16- and 42-question benchmarks derived from the training model lack independent held-out scoring, uncertainty estimates, and physical design validation."
+R1169,technical_benchmark,moderate,Parallel fine-tuning approaches and multiple metrics are informative; proxy datasets and missing ground truth limit validity.
+R1172,technical_system,moderate,"Federated HPC toolkit uses real infrastructure and governance controls, with limited outcome evaluation."
+R1174,technical_system,moderate,Elastic quantization compared with state-of-the-art methods; gains depend on reported storage-performance configurations.
+R1180,technical_system,moderate,"On-premise VKG chatbot beats LLM-to-NoSQL baseline; single data-centre domain, weak comparator."
+R1188,conceptual,moderate,Coherent governance framework illustrated by Maori case but empirical breadth remains narrow
+R1189,conceptual,moderate,Coherent geopolitical sovereignty argument; no systematic method or empirical test of governance claims.
+R1191,case_study,moderate,"Open framework illustrated on defence corpora, but case evidence is demonstrative not comparative."
+R1193,case_study,moderate,"Four-country theory-grounded comparison is coherent, though case evidence selection transparency is limited."
+R1196,technical_system,moderate,"Algorithm-hardware co-design addresses KV limits, but hybrid-bonding evaluation likely relies on modeled hardware."
+R1198,technical_system,low,Scattered task subsets and case studies with weak comparative baselines support claims poorly.
+R1199,technical_system,moderate,Hierarchical design matches repository problem; evidence from one enterprise system restricts generalization.
+R1200,technical_system,moderate,"Regional sovereign model reports aligned gains, but developer-led cultural evaluation may bias validity."
+R1217,empirical_quantitative,high,Demonstrated cache side-channel leakage of token values and positions across local inference implementations.
+R1218,case_study,moderate,Hospital-wide deployment with 1028 users and usage data; observational pilot without controlled comparison.
+R1221,technical_system,moderate,Hybrid triage design preserves auditability with compression but operational validation remains limited
+R1226,conceptual,low,Enterprise architecture proposal with broad trust claims; no empirical evaluation reported in dossier.
+R1228,conceptual,moderate,"Structured protocol comparison is coherent, but trust recommendations lack empirical validation."
+R1230,conceptual,moderate,"Clear formalisation of opaque billing risks, without empirical audit evidence."
+R1235,technical_system,moderate,"Neural triggers target repository fragmentation on-premise, but comparative evaluation detail is limited."
+R1237,technical_system,moderate,"Baselines show accuracy gains, but single industrial QA dataset limits generalisability."
+R1238,technical_benchmark,moderate,"Multiple architectures, benchmarks and context lengths map tradeoffs; some memory and sampled-task estimates are modelled."
+R1240,technical_system,moderate,"Adaptive edge-private-cloud collaboration improves small models, though deployment heterogeneity evaluation is limited."
+R1243,technical_system,moderate,Learned embedding obfuscation reduces PII recovery with utility measured; adversarial robustness scope limited.
+R1244,technical_benchmark,low,PII detection evaluated on synthetic immigration prompts; synthetic data limits real-world validity.
+R1246,empirical_quantitative,high,Gold-standard dataset with human baseline comparing proprietary and self-hostable models directly
+R1250,systematic_review,low,"Four-paradigm review without protocol, search comprehensiveness, dual selection or bias assessment reported."
+R1256,conceptual,low,"Argument cites risk statistics, but methods and traceable evidence for claims are weak."
+R1268,technical_system,moderate,"Hybrid design and clinical evaluation are promising, but synthetic validation limits real-world validity."
+R1275,technical_system,moderate,"MPC-friendly eviction beats prior baselines on latency, but long-sequence MPC scope limits generality."
+R1276,technical_benchmark,moderate,"Formal threat model and simulated attacks with defences, but no real enterprise deployment."
+R1278,case_study,moderate,"Real Frumecar deployment provides detailed latency, thermal, protocol, and reliability measurements, but 15 queries, a 30-minute reliability test, no answer-accuracy or usability evaluation, and an assumed manual baseline limit conclusions."
+R1281,technical_benchmark,moderate,Kernel profiling and roofline analysis are rigorous; transformer-scale latencies remain seconds to minutes.
+R1282,technical_system,moderate,"Fine-tuned small models generate configurations on-premise, but network scope and baselines are narrow."
+R1287,mixed_methods,moderate,Journalist-centred pipeline evaluated on two corpora and three models; reliability varies and sample scope small.
+R1288,empirical_quantitative,moderate,"Anonymised real incidents with NIST taxonomy and five prompts; single dataset, proprietary comparator opaque."
+R1290,technical_benchmark,moderate,Useful CWE reformulation with local tuning gains but dataset and cost generalisability limited
+R1294,technical_system,moderate,Implemented open interface with plugin architecture and usage analysis; causal evaluation of usability limited.
+R1296,technical_system,low,"Hybrid TEE-blockchain architecture proposed, but performance claims lack robust empirical validation."
+R1298,technical_benchmark,moderate,"Open-source kernels evaluated on standard benchmarks and real GAP9 hardware with power measurements are credible, but the naive speedup baseline, single platform, and absence of language-quality evaluation for tinyLLAMA limit LLM conclusions."
+R1300,systematic_review,low,"Useful compression overview without systematic search, selection or appraisal methods."
+R1301,conceptual,moderate,"Compound-AI blueprint is coherent and enterprise-grounded, but lacks empirical validation of orchestration claims."
+R1302,technical_system,low,Preliminary demonstration on real cases without reported quantitative accuracy or audit metrics.
+R1306,technical_benchmark,moderate,Sensitivity analysis and zero-shot baselines support method; deployment overhead and task breadth remain limited.
+R1308,technical_system,moderate,"Enterprise RAG architecture reports latency cost gains, though vendor-style claims need independent replication."
+R1310,technical_benchmark,moderate,Controlled confidential versus non-confidential GPU comparison varying traffic and scheduling on one H100 system.
+R1313,technical_system,moderate,Consortium Polish model family with 140B-token corpus and governance framework; comparative evaluation detail limited.
+R1314,conceptual,low,Vision paper with narrow prototype and extrapolated savings lacking broad empirical validation
+R1315,case_study,moderate,Real application ported from ChatGPT to on-premise with accuracy preserved; single-application generalisability limited.
+R1319,conceptual,moderate,"The layered privacy-by-design framework is coherent and addresses reidentification, non-IID federation, and RAG attacks, but it has no reported search method, implementation, privacy parameters, or empirical clinical validation."
+R1320,conceptual,moderate,"Thesis integrates policy and cryptographic blueprints coherently, but deployment evidence remains limited."
+R1324,technical_benchmark,moderate,"Systematic five-runtime comparison, but one machine and model family limit production generalisation."
+R1325,systematic_review,moderate,"The census of top-100 hospital disclosures with a structured coding framework and JBI appraisal is informative, but no protocol or duplicate screening and extraction are reported and white-literature searching was limited to Web of Science and PubMed."
+R1328,technical_system,moderate,"Two-task FHIR QA with private fine-tuned models is relevant, but dataset scale and hallucination evaluation are limited."
+R1331,technical_system,low,Single laptop evaluation and narrow entity retrieval task behind perfect recall claim.
+R1340,case_study,moderate,Internal pilot with human and judge ratings supports utility; proprietary single-company data prevents independent replication.
+R1344,conceptual,low,Responsible deployment framework is coherent but lacks empirical validation for high-stakes decision claims.
+R1345,empirical_quantitative,moderate,"Blinded ranking and statistical tests, but only 100 synthetic consultations limit clinical generalisability."
+R1349,technical_benchmark,moderate,Eight open models fine-tuned on 5981 examples with quantitative tests; custom dataset limits generality.
+R1354,technical_benchmark,moderate,Controlled RAG honeypot comparison but shell-task scope limits engagement generalisability
+R1355,case_study,moderate,Mastercard prototype and tool-retrieval study under regulation; single enterprise and toolset limit transferability.
+R1356,technical_benchmark,moderate,"Systematic CPU benchmarking on two tiers, but hardware and workload diversity limited."
+R1357,technical_system,moderate,"Novel neuron-encryption control is evaluated, subject to deployer threat-model assumptions."
+R1358,technical_system,moderate,"Secure ensembling adds robustness at low stated cost, but robustness and privacy evaluation scope is narrow."
+R1359,technical_system,moderate,"Curated dataset, iterative validation and comparisons, but single language and vulnerability setting."
+R1360,technical_system,moderate,"Prototype reports security, performance and energy; one model and SGX-specific partitioning limit transferability."
+R1361,conceptual,low,"RBAC framework addresses industrial agent risks conceptually, with limited demonstrated evaluation or reproducibility."
+R1362,conceptual,low,Zero-trust confidential-computing blueprint analysed conceptually without implemented system evaluation.
+R1363,technical_system,moderate,Hybrid TEE GPU scheme reports 4.0-6.1x speedup; prototype evaluation in cloud MLaaS setting.
+R1370,technical_benchmark,moderate,Controlled prototype comparison beating rules but synthetic message corpus limits real-world validity
+R1373,technical_system,moderate,Local RAG/CAG educator system with relevance and safety metrics; dataset and classroom validation limited.
+R1378,conceptual,moderate,"Architectural and governance frameworks are coherent, but no empirical implementation evidence."
+R1379,conceptual,moderate,"The formal joint compute-network model and FSOR construct are coherent with explicit assumptions and limitations, but scenario evaluation is qualitative without solver parameters, numeric results, implementation, or independent validation."
+R1387,conceptual,moderate,"Practical six-step adoption framework, but empirical validation across enterprises is absent."
+R1392,technical_system,moderate,"End-to-end ternary FPGA accelerator is implemented, but ternary-model constraints limit accuracy generality."
+R1393,technical_benchmark,moderate,"21 models across two architectures, but limited metrics and SOC dataset detail."
+R1395,conceptual,moderate,Layered governance architecture is coherent and case-illustrated; effectiveness is proposed rather than empirically validated.
+R1402,conceptual,moderate,"Balanced analysis of GPU radiology deployment tradeoffs, but no primary empirical evaluation is presented."
+R1403,conceptual,low,Strategic advocacy for proprietary models using selective cases without systematic method or counterfactual analysis.
+R1406,technical_system,high,Production federated TEE analytics with differential privacy and open-source key management deployed.
+R1408,technical_benchmark,moderate,Real multi-node cluster measurements but single MoE model and narrow cost comparison
+R1409,technical_benchmark,moderate,TEE and differential-privacy partition design against overhead baselines; deployment breadth remains limited.
+R1411,technical_benchmark,moderate,"Extensive simulated benchmarks and compact model, but real traffic deployment validity unclear."
+R1416,technical_system,moderate,"TEE-GPU system addresses knowledge control with evaluation, under complex trust assumptions."
+R1418,technical_system,moderate,"Five-stage adaptation shows domain gains, but synthetic data and benchmark validity need stronger scrutiny."
+R1419,technical_system,moderate,"Implemented TrustZone system addressing memory and NPU sharing, but single hardware platform."
+R1422,empirical_quantitative,moderate,Internet-scale measurement and endpoint taxonomy are extensive; scan coverage and service-count definitions may bias prevalence.
+R1424,case_study,moderate,"Bounded industrial RAPID case shows on-premise feasibility, though single proprietary language limits transferability."
+R1426,technical_system,moderate,Software-hardware co-design with reported speedups and edge frame rates; workload breadth limited.
+R1429,technical_system,moderate,Algorithm hardware dataflow co-design for edge KV eviction; accelerator evidence likely simulation-based.
+R1430,technical_system,moderate,Industrial RAG assistant with compile validation but vendor context and evaluation scale unclear
+R1432,technical_system,moderate,Zero-knowledge fine-tuning protocol binds provenance and policy; proof overhead and deployment evaluation limited.
+R1433,technical_benchmark,moderate,"Open split-learning framework and benchmark provided, but privacy and scale evaluations limited."
+R1434,technical_benchmark,moderate,"Realistic SMB hardware benchmark, but single model and server limit generalisability."
+R1436,systematic_review,low,"Survey covers compression and privacy broadly, but no systematic search protocol, selection, or bias assessment is shown."
+R1442,conceptual,low,Structured zero-trust synthesis and framework proposal without empirical evaluation.
+R1443,technical_benchmark,moderate,Broad CPU and model-size experiments with released code; quality depends on externally produced BitNet models.
+R1446,technical_system,moderate,"TEE model-slicing federated training preserves accuracy, but multi-party deployment validation remains limited."
+R1447,technical_system,moderate,KV-leakage protection design preserves reported accuracy and efficiency; threat-model evaluation scope narrow.
+R1449,technical_system,moderate,Distillation attacks and layer protection experimentally analysed; on-premises threat assumptions specific.
+R1453,technical_system,moderate,Complete training pipeline evaluated but synthetic augmented data limits enterprise representativeness
+R1454,technical_benchmark,moderate,Adaptive decoding privatization compared with costly DP training; provider settings and utility breadth limited.
+R1460,technical_system,moderate,"Industry-oriented system evaluated across scenarios, but data and reproducibility details limited."
+R1461,empirical_quantitative,moderate,"Large manually collected industrial dataset supports comparison, with reproducibility and scope limits."
+R1467,technical_system,moderate,"Device-centric NPU TEE removes host trust, but evaluation centers on Llama workloads and specific hardware."
+R1468,empirical_quantitative,moderate,"Detailed TCO and performance comparison, but vendor model assumptions are scale-sensitive."
+R1476,technical_system,moderate,Implemented federated RAG assessed on medical benchmark; vendor SDK dependence and security assurance remain incompletely proven.
+R1481,technical_benchmark,moderate,"Few-shot biomedical comparison includes commercial baselines, though task coverage limits clinical generalisability."
+R1485,technical_benchmark,moderate,Open-source cost-effectiveness toolkit with multi-objective framing; empirical validation across pipelines limited.
+R1486,systematic_review,low,Scoping review compares cloud providers narratively; systematic search and bias appraisal not demonstrated.
+R1488,technical_benchmark,high,Systematic multi-model token-length benchmark isolating PCIe transfer as main TEE bottleneck
+R1489,technical_system,moderate,"Confidential-VM prompting system preserving invariance and efficiency; presented as first step, evaluation scope limited."
+R1490,technical_system,moderate,"Formal privacy model and comparative evaluation, but privacy-utility assumptions need broader validation."
+R1491,technical_benchmark,moderate,"Direct specialised comparison supports edge feasibility, though dataset generalisation is narrow."
+R1493,technical_system,moderate,"Edge protection protocol targets model stealing, but negligible-overhead claims need fuller independent evaluation."
+R1511,technical_system,moderate,"Joint batching quantization optimisation formulated, but evidence appears simulation-based."
+R1513,technical_benchmark,moderate,Attack and defence effects are quantified extensively; simulated clients and judge-based safety metrics limit realism.
+R1520,technical_system,moderate,"Homomorphic query design reduces communication cost, but practical private inference overhead remains substantial."
+R1522,technical_system,moderate,TEE deployment evaluated with under ten percent overhead; vendor-neutral replication not reported.
+R1527,technical_benchmark,moderate,Platform inference reaches high white-box accuracy; white-box setting limits black-box service validity.
+R1546,technical_system,moderate,"Multi-model experiments, public code, and cost analysis support the migration pipeline, but service LLMs both generate and judge the data, no human validation or uncertainty estimates are reported, and the eventual-match guarantee is overstated."
+R1553,technical_benchmark,moderate,Preliminary quantization analysis identifies outlier mechanism but scope and mitigation evaluation limited
+R1556,technical_system,low,"Edge medical chatbot reports 77% accuracy; clinical dataset validity, safety evaluation and oversight unclear."
+R1557,technical_benchmark,high,"Systematic on-device study across devices, frameworks, energy, memory, and accuracy measures."
+R1558,technical_system,low,Vendor sharding claims lack transparent evaluation and independent security verification.
+R1564,technical_system,moderate,"Obfuscation plus 5% TEE is validated on four datasets, but GPT-2 scale limits LLM generalizability."
+R1569,technical_system,moderate,"Private inference evaluated under realistic WAN, but single 6B model and slow token rate."
+R1571,technical_system,high,H100 evaluation across model sizes and serving systems quantifies overhead while preserving confidential-computing security model.
+R1573,technical_system,moderate,"Privacy-preserving federated tuning addresses few-shot risks, with limited domain and extraction evaluation."
+R1576,systematic_review,moderate,"Comprehensive privacy-mechanism survey, but no reproducible search protocol or formal quality appraisal reported."
+R1579,technical_system,moderate,Five-layer Kubernetes reference architecture with MIG throughput measured; single architecture evaluation.
+R1585,technical_benchmark,moderate,Zero-shot retrieval adaptation improves recall but enterprise dataset breadth and synthesis effects limited
+R1588,technical_system,moderate,Private RAG framework for enterprise IT corpora; corpus diversity and independent evaluation limited.
+R1589,technical_benchmark,moderate,"Lightweight detectors compared efficiently, but constructed datasets limit real RAG validity."
+R1592,technical_benchmark,moderate,"Structured fine-tuning comparison, but enterprise adoption claims exceed narrow forecasting evidence."
+R1594,technical_system,moderate,"Retrieval grounding in offline manuals fits field sites, but cross-site transfer and safety validation are limited."
+R1595,conceptual,low,"The four-part taxonomy is clearly defined, but causal claims rest on selective secondary accounts of one Albert deployment and the proposed audit and design equation are neither operationalised nor tested."
+R1601,technical_system,moderate,"Partition strategy evaluated across CNN and LLM settings, but attacker assumptions are specific."
+R1602,technical_system,moderate,Detailed architecture and cycle-accurate simulation show gains; no silicon or production deployment validates overhead claims.
+R1603,technical_benchmark,high,Extensive twenty-six family evaluation across two hardware configurations measures accuracy energy tradeoffs rigorously.
+R1605,vendor_technical_doc,moderate,"Detailed IBM infrastructure report with measured VM performance, but vendor self-report without independent validation."
+R1607,conceptual,low,Middleware vision discusses privacy cost customisation; no implemented system or empirical evaluation.
+R1608,technical_system,moderate,On-premises multi-agent RAG addresses privacy but schematic evaluation breadth remains unclear
+R1609,conceptual,low,Broad decentralized framework combining several techniques; no empirical validation reported in dossier.
+R1611,institutional_report,low,"Credible IBM-UIUC white paper, but visionary claims lack methodology or empirical traceability."
+R1612,technical_system,moderate,"Clear protection properties and experiments, subject to white-box edge threat assumptions."
+R1614,technical_system,moderate,"Truncation framework generalizes across nonlinearities, but approximation accuracy and latency tradeoffs need broader testing."
+R1618,conceptual,low,Split-learning proposal for 6G agents without reported empirical evaluation.
+R1627,technical_system,moderate,Formal privacy model and utility comparisons are clear; protection depends on attacker knowledge and decomposition assumptions.
+R1628,technical_system,low,Private database system claims production readiness without rigorous comparative evaluation or transparent benchmarks.
+R1635,technical_system,moderate,Differentially private prompt tuning evaluated for privacy-utility transfer; formal privacy scope remains task-specific.
+R1649,technical_benchmark,moderate,Instruction-tuned local 7-13B models across four preprocessing tasks; GPT comparison and dataset breadth limited.
+R1655,technical_benchmark,moderate,Rigorous group-disjoint TruthfulQA evaluation but narrow benchmark limits enterprise hallucination validity
+R1657,technical_benchmark,high,"Privacy-friendly operators compared with Iron, reporting 5x acceleration, 80% less communication, near-identical accuracy."
+R1658,empirical_quantitative,moderate,"Over 150,000 pathology reports and multiple architectures, but single institution and task."
+R1661,conceptual,low,Conceptual privacy framework is illustrative and lacks empirical validation.
+R1666,technical_system,moderate,"Split denoising shows extensive experiments, but embedding utility preservation depends on noise-utility tradeoffs."
+R1717,systematic_review,low,"The survey organises major privacy mechanisms and trade-offs, but it reports no search, selection, or appraisal method and relies on 18 mostly foundational references with generic unsupported application claims."
+R1718,conceptual,moderate,"Formal leakage and utility definitions with appendix proofs make the randomisation trade-off explicit, but strong density, bi-Lipschitz, and adversary-regret assumptions and a single-dataset proxy experiment limit generality."
+R1750,technical_benchmark,moderate,New clinical benchmark with controlled cloud-vs-local comparison and quantified deferral rates but single benchmark and no reported replication or code release
+R1768,technical_system,moderate,Self-hosted workflow platform with controlled evaluation showing 12-26x speed and 96.4 percent success but small-scale evaluation without independent validation
+R1782,technical_benchmark,moderate,Controlled experimental evaluation with defined request counts and routing outcomes but preprint without peer review and single prototype
+R1785,technical_benchmark,moderate,Quantified benchmark on 1000 EMBER specimens with baseline comparisons but single dataset and no reported replication or code release
+R1794,mixed_methods,moderate,AHP decision framework with five expert participants and a case application but small expert sample and single case without validation
+R1800,technical_system,moderate,Edge RAG framework with simulated IoBT evaluation across four open-source LLMs but simulation-only evidence without field deployment
+R1811,systematic_review,low,Narrative-style review comparing open-source and proprietary models across five axes but no systematic search selection or bias appraisal methods reported
+R1814,conceptual,moderate,Coherent layered federated architecture with governance responsibilities but no empirical results and validation only outlined as future pilots
+R1831,conceptual,moderate,Integrated LLMOps blueprint with analytical comparison across four configurations but explicitly conceptual with empirical validation left to future work
+R1856,technical_system,low,On-premises multi-agent modernization framework reporting 87 percent success but evaluation method sample and validation are not described in the accessible text
+R1858,conceptual,moderate,Coherent agentic edge framework integrating local inference federated adaptation and multi-agent coordination but no empirical evaluation reported
+R1881,conceptual,moderate,Conceptually grounded selection framework covering TCO vendor risk lock-in and lifecycle governance but no empirical validation of the framework reported
+R1949,technical_benchmark,moderate,Industry benchmarking framework with five deployment metrics evaluated on LLaMA and Qwen variants across three tasks but preprint without peer review and no replication evidence
+R1956,institutional_report,moderate,Provincial government AI strategy describing regulation a provincial AI Technology Node and training but descriptive policy account without evaluation evidence
+R1993,technical_benchmark,moderate,Controlled comparison of edge Llama 3 8B against cloud Gemini on 2000 annotated samples with three prompting strategies but single study without replication
+R2015,technical_benchmark,moderate,Benchmarking framework evaluated across four tasks three GPUs and four engines with task and system metrics but preprint without peer review and no replication evidence
+R2038,technical_benchmark,moderate,Systematic evaluation of nine models across weight activation and lookup precision for ZK inference but preprint without peer review and no independent replication
+R2062,technical_system,moderate,Local-first pipeline with intrinsic checks evaluated on conflict detection intent translation and TeleQnA but single study without replication or field deployment
+R2068,technical_system,moderate,Enterprise agent runtime architecture with provider abstraction and layered safety constraints demonstrated through a single self-healing chain without controlled evaluation
+R2069,technical_benchmark,moderate,Contextual-integrity benchmark simulating enterprise workflows across five information-flow directions with quantified leakage rates but simulated synthetic data without real deployment
+R2082,empirical_quantitative,high,Multi-cohort comparative evaluation of six LLMs against a physician reference standard with quantified sensitivity and predictive values across 1303 messages
+R2094,systematic_review,moderate,Survey systematising edge-cloud collaborative inference and learning with a unified taxonomy but no registered protocol or formal bias assessment reported
+R2112,technical_system,moderate,Prompt-privacy framework with a formal privacy model and empirical evaluation showing gains over perturbation baselines but single study without independent replication
+R2131,technical_system,moderate,TEE-based collaborative inference framework evaluated on QA and summarization benchmarks with a TDX implementation but single study without independent replication
+R2145,technical_system,moderate,Self-hosted regulatory data-quality platform architecture with an end-to-end validation walkthrough and publicly accessible source but no controlled evaluation reported
+R2163,empirical_quantitative,moderate,Evaluation of 11 locally deployed LLMs for literature-review screening on 300 records with accuracy kappa and runtime but preprint without peer review and single use case
+R2173,case_study,moderate,Private-cloud industrial platform demonstrated in two engineering applications with quantified time reductions but case-specific records without broader cross-enterprise validation
+R2196,empirical_quantitative,high,Retrospective single-centre study with manual annotation of 1100 reports nine screened models independent validation sets and bootstrap confidence intervals
+R2197,case_study,moderate,Two-part decision method developed from literature and industry examples and demonstrated through a detailed production case study but single case with further refinement still needed
+R2213,conceptual,moderate,Normative analysis of digital sovereignty in scientific knowledge production with a focus on libraries and public infrastructure but argumentative without empirical evidence
+R2215,technical_system,moderate,Distributed edge context-management system with an open-source prototype evaluated in a realistic edge environment but single prototype without independent replication
+R2226,technical_benchmark,moderate,QLoRA fine-tuning evaluation on 1155 Turkish QA pairs with quantified quality and hallucination gains but single domain dataset and no replication
+R2246,technical_system,moderate,Fully offline edge RAG framework deployed on Jetson Orin Nano and evaluated on real aerospace maintenance documents but single-device demonstration without comparative evaluation
+R2287,empirical_quantitative,moderate,Metadata-based router evaluation across 22 models with nested leave-one-out tests and 100 scenarios but secondary metadata analysis without deployment data and weak provider-held-out generalisation
+R2292,technical_benchmark,moderate,Systematic evaluation of on-premises SLMs with an error-driven prompt-optimization method improving arithmetic accuracy but single task domain without replication
+R2297,case_study,moderate,Strategic framework describing the Euskorpora initiative corpora open models and interoperable infrastructure but descriptive account without outcome evaluation
+R2304,empirical_quantitative,high,Benchmark of fifteen mobility data-engineering tasks with deterministic checkers and 3600 scored attempts across sixteen local model configurations with a replication package
+R2309,empirical_quantitative,moderate,Evaluation of six locally hosted LLMs for clinical extraction from 504 Polish notes with 3391 annotated entities but preprint without peer review and single-clinic data
+R2314,technical_benchmark,moderate,Comparative evaluation of a small local LLM against cloud models in a self-correcting text-to-SQL agent on an on-premise ERP schema but single-schema study without replication
+R2362,technical_system,moderate,Hybrid federated framework combining cloud LLMs with edge SLMs evaluated with extensive experiments but single study without independent replication
+R2411,technical_system,moderate,Generation-gated cascaded routing method with fine-tuned local models compared against pre- and post-generation routers but single study without independent replication
+R2450,conceptual,moderate,Governance-first reference architecture for financial cloud AI drawing on a survey of 142 institutions and a three-cloud comparison but survey methods and sampling are not fully reported
+R2494,technical_benchmark,moderate,Experimental study of query-based knowledge extraction from quantized edge LLMs with a structured query framework but single model family without replication
+R2504,systematic_review,moderate,Survey decomposing inference I/O into three flows with roofline analysis and composability findings but no systematic search protocol or bias assessment reported
+R2541,technical_system,moderate,Local LLM with RAG and adaptive learning implemented as a Moodle plugin with a pilot study showing success and engagement gains but small pilot without controlled comparison
+R2635,technical_system,moderate,On-premises observability architecture with a layered validation framework evaluated on five quantized LLMs and 130 queries but low correctness and single testbed without replication
+R2650,conceptual,moderate,Position paper arguing for provenance tagging private deployment and safety regulation for LLM coding tools grounded in cited statistics but without new empirical evidence
+R2676,empirical_quantitative,moderate,Evaluation of five single-workstation LLM judges against three expert raters with a reference-matched test replicated across two cohorts but single benchmark and small rater sample
+R2685,conceptual,moderate,Architectural reframing arguing local LLMs should provide persistent user-side adaptation but conceptual without empirical evaluation
+R2713,empirical_quantitative,high,Internet-wide empirical measurement of 320102 public-facing LLM services across 15 frameworks with quantified exposure and vulnerability characteristics
+R2717,case_study,moderate,Single-operator case study of a constitutional runtime with an operator-authored self-measurement harness and eight falsifiable predictions but single case without independent validation
+R2748,technical_system,moderate,Hardware-enhanced jailbreak-defense framework for quantized edge LLMs with red-team evaluations but extreme speedup claims rest on simulated hardware comparisons
+R2753,conceptual,moderate,Four-layer trust framework with an organisational maturity model for enterprise LLM enrichment governance but conceptual without empirical validation
+R2767,empirical_qualitative,moderate,Qualitative policy analysis of India digital-sovereignty trajectory from 2018 strategy to 2025 governance guidelines but single-country analysis without comparative design
+R2790,systematic_review,moderate,Survey systematising on-device model compression and system optimisation with a taxonomy and an ALEM evaluation protocol but no systematic search protocol or bias assessment reported
+R2793,technical_benchmark,moderate,Benchmark of five quantised open-weight models on 120 annotated snippets with three prompting strategies and cloud comparisons but small corpus and single study
+R2794,technical_benchmark,moderate,Evaluation of nine local models against a cloud reference on three ground-truth baselines but short workshop paper with limited method detail
+R2801,empirical_quantitative,moderate,Comparative techno-economic analysis with hardware requirements and two quantitative case studies deriving cost per million tokens and break-even equations but preprint with model-based cost estimates rather than measured deployments
+R2802,technical_system,moderate,Input-space optimisation framework for DoS attacks on black-box LLM services with demonstrated unbounded-reasoning exploits but attack study without defensive evaluation
+R2810,technical_system,moderate,Confidential cloud-inference-serving framework on commodity TEEs with analysis of secure-CIS requirements but framework paper without reported performance evaluation in the accessible text
+R2817,technical_system,moderate,Hybrid local-cloud architecture with a smart routing gateway validated by an empirical simulation on a 10GB dataset and 50 virtual workstations but simulation-only evidence without production deployment
+R2836,technical_benchmark,moderate,Measurement study of three models at three precision levels with five replicates per configuration and a calibrated sizing model but preprint and single edge node
+R2838,technical_benchmark,moderate,Side-by-side performance analysis of four quantised LLMs on Raspberry Pi with Python and Rust clients and statistical testing but single device and fixed prompt suite
+R2856,technical_system,moderate,Local multimodal analytics architecture evaluated in a two-week indoor deployment with four local models but small deployment without comparative evaluation
+R2878,technical_system,moderate,Fully offline AIoT voice assistant designed and evaluated in a laboratory smart-building testbed with quantified recognition and task success but lab-only evidence without field deployment
+R2883,technical_benchmark,moderate,Comparative evaluation of CRF spaCy and local LLMs from 1.1B to 14B on 1000 synthetic Dutch debt letters but synthetic dataset without real-world validation
+R2890,empirical_quantitative,moderate,Systematic privacy-risk profiling of 20 LLM access configurations with STRIDE modelling traffic analysis and quantitative risk scoring but scoring method is author-adapted without external validation
+R2900,technical_system,moderate,End-to-end MCP profiling framework evaluated across 20 servers and 169 tools in local-to-commercial topologies but single study without independent replication
+R2927,conceptual,moderate,Retrieval-augmented secure-coding framework grounding generation in organisational security policies but conceptual evaluation with no reported empirical results
+R2936,mixed_methods,moderate,Quantitative and qualitative evaluation of a locally hosted Hybrid-RAG tutor for DSP education but single-course study without controlled comparison
+R2969,technical_system,moderate,Local-first RAG research-assistant platform with microservice architecture and isolated workspaces but architecture description without evaluation evidence
+R3038,conceptual,moderate,Evidence-disciplined comparative framework across five frontier and open-weight ecosystems but review-based without new empirical data
+R3044,technical_system,moderate,Self-hosted AI coding assistant with sandboxed execution and local models but system description without reported evaluation in the accessible text
+R3067,empirical_quantitative,moderate,Comparison of closed-weight and two in-hospital open-weight LLMs on 60 radiology reports with readability metrics and 21 layperson raters but small report and rater samples
+R3071,technical_system,moderate,Hybrid inference algorithm protecting edge-deployed model IP via weights decomposition with security guarantees and experiments but single study without independent replication
+R3079,empirical_quantitative,moderate,Empirical study of five local LLMs on a GPU cluster across two code benchmarks with prompting variants and energy measurements but preprint without peer review and single cluster
+R3097,systematic_review,low,Global landscape review of sovereign AI supercomputers for biomedical research but narrative review without a systematic search selection or bias appraisal method
+R3110,technical_benchmark,moderate,Complexity-ladder evaluation protocol for local LLM agents tested on eight models with a 12-hour stability battery but single-GPU study without replication
+R3113,empirical_quantitative,moderate,Controlled experiment quantifying deterministic scanner detection failures against insecure AI-generated code in a local-LLM CI/CD pipeline but single pipeline and limited scenarios
+R3116,empirical_quantitative,moderate,Factorial evaluation of layered LLM execution controls with 6400 request-condition records and an 800-case benchmark but single benchmark and author-run evaluation without independent validation
+R3137,mixed_methods,moderate,Mixed-methods study combining enterprise surveys with expert interviews and policy analysis across cloud on-premises and hybrid deployments but sampling and response rates not fully reported
+R3151,conceptual,moderate,Strategic blueprint proposing a tiered hybrid architecture aligned to military data classification but conceptual without empirical validation
+R3224,technical_system,moderate,Confidential inference framework combining client-side TEE with differential privacy evaluated on Llama-series models but single study without independent replication
+R3239,technical_system,moderate,On-device LLM protection system using Arm TrustZone with pipelined restoration and a co-driver design implemented on emerging hardware but single implementation without independent replication
+R3317,technical_system,moderate,Modular local RAG chatbot with a hybrid recommender evaluated for grounded responses but evaluation scope and metrics are only briefly reported
+R3318,systematic_review,moderate,Multi-phase systematic literature review and meta-analysis with UTAUT acceptance analysis and procurement-record examination but search and selection details are only briefly reported
+R3328,technical_system,moderate,Adaptive multi-layer prompt-injection defense framework evaluated on 2905 prompts across five scenarios but single dataset without independent replication
+R3378,systematic_review,low,Survey of blockchain and LLM integration across governance data sovereignty and accountability but narrative survey without a systematic search or selection method
+R3386,case_study,moderate,On-premise university LLM service deployment with architecture and operational experience but single-institution case without evaluation metrics
+R3405,empirical_quantitative,moderate,Feature assessment of 25 LLMs across 32 features in 10 categories using a human-in-the-loop prover-verifier chain but feature-based comparison without deployment outcomes
+R3412,technical_system,moderate,Computation- and communication-efficient protection method for edge-deployed proprietary LLMs with extensive experiments but single study without independent replication
+R3453,mixed_methods,moderate,Mixed-methods design and evaluation of solar-powered edge AI units with fine-tuned TinyLLaMA models but performance simulated on mockup data without real-world deployment
+R3469,mixed_methods,moderate,Pilot mixed-methods field study co-designed with 61 students and tested with seven participants in local and cloud modes but very small field sample
+R3473,institutional_report,moderate,National laboratory enterprise AI strategy for self-hosted LLMs with compliance and security rationale but institutional strategy document without evaluation evidence
+R3520,technical_system,moderate,Hybrid-bonding accelerator with hybrid sparse attention for long-context edge inference but single study without independent replication
+R3528,conceptual,moderate,Conceptual account of hybrid small-large model systems for enterprise automation with routing and TCO claims but no empirical evaluation reported
+R3535,conceptual,moderate,Provisioning framework across five interdependent domains for responsible generative AI deployment but conceptual without empirical validation
+R3603,conceptual,moderate,Multi-level observability framework systematising metrics across four dimensions for enterprise LLM applications but conceptual without empirical validation
+R3633,technical_system,moderate,User-transparent runtime overlapping encryption and GPU computation for confidential LLM serving evaluated against vanilla systems but single study without independent replication
+R3641,vendor_technical_doc,moderate,Vendor-authored overview of private LLM security layers with silicon-solution comparisons but self-reported vendor comparisons without independent verification
+R3685,mixed_methods,moderate,Human-system integration analysis of a local LLM assistant based on two user studies and two system versions but small studies without controlled comparison
+R3717,technical_system,moderate,TEE-shielded partition method protecting sensitive model weights with evaluation on CNNs and LLMs but single study without independent replication
+R3760,technical_system,moderate,Secure federated LLM training framework using model slicing and TEE with split fine-tuning evaluated in experiments but single study without independent replication
+R3764,conceptual,moderate,Trustworthy AI and data-governance architecture spanning the enterprise LLM lifecycle but design-science proposal with reference scenarios rather than empirical validation
+R3766,technical_system,moderate,Token-budget-aware RAG workflow for local low-resource processors but short paper with limited evaluation detail
+R3767,technical_system,moderate,Softmax-only architecture for efficient private inference with entropy regularisation benchmarked against state of the art but single study without independent replication
+R3775,conceptual,moderate,Stakeholder-theory framework for the ethical development and deployment of private LLMs but conceptual without empirical evidence
+R3780,technical_system,moderate,On-premises LLM knowledge-repository project described as a live system but project description without reported evaluation
+R3794,technical_system,moderate,On-premises RAG design with an AI agent for framework selection using Dify and Ollama but feasibility study without reported evaluation
+R3799,technical_system,moderate,Edge-fog-cloud inference framework with speculative decoding adaptive partitioning and RAG grounding evaluated experimentally but single study without independent replication
+R3815,technical_benchmark,moderate,Feasibility benchmark of eight locally run LLMs for RAG question answering over Polish enterprise knowledge bases but small language-specific dataset without replication
+R3828,conceptual,moderate,Architectural vision of generative-AI integration patterns across microservice layers with cost and governance claims but no empirical evaluation reported
+R3831,technical_system,moderate,Pipeline-parallel inference framework for long-context LLMs on heterogeneous commodity devices evaluated on two models but single study without independent replication
+R3833,technical_system,moderate,Hybrid cloud telerehabilitation environment with local GPT components implemented and operational but implementation report without controlled evaluation
+R3850,technical_system,moderate,Integration of Oracle APEX with five open-source LLMs for on-premises AI with empirical comparisons but comparison methods and metrics are only briefly reported
+R3859,conceptual,moderate,Book chapter arguing consumer GPUs make on-site LLM deployment feasible with trade-off analysis but conceptual without empirical evaluation
+R3864,conceptual,moderate,Conceptual privacy-preserving LLM model with differential privacy and private training but conceptual with illustrative application rather than empirical validation
+R3879,conceptual,moderate,Chapter reviewing privacy-preserving and Byzantine-robust federated learning for LLMs but conceptual synthesis without new empirical results
+R2239,technical_system,moderate,"Peer-reviewed-style arXiv framework with executable micro-worlds and a diagnosis-repair pipeline; enterprise validation is via constructed micro-worlds, not production deployment."
+R2270,technical_system,moderate,Complete architecture with implementation (Rust service) and TEE extension; self-published on Zenodo with no independent evaluation.
+R2280,empirical_quantitative,moderate,"Controlled empirical comparison with matched harness, ablation and multiple models; single task domain (privilege escalation) and author-run evaluation."
+R2289,conceptual,low,Single-source review (one Branscum paper) with a dual-persona framing; illustrative rather than systematic evidence.
+R2290,conceptual,low,"Review of a single practitioner paper plus comparison of ten frameworks; self-published, no systematic method, overlaps heavily with R2289 by the same author."
+R2295,institutional_report,moderate,"ETP4HPC institutional white paper with technical directions and policy recommendations; expert consensus document, not an empirical study."
+R2310,empirical_quantitative,low,Toy synthetic simulation (10 malicious skill instances) with a detection rule that is tautological by construction; no real deployment.
+R2344,empirical_quantitative,moderate,"Descriptive survey with N=311 and clear reporting of response rates and limits; single organisation, self-reported perceptions, no causal design."
+R2345,technical_system,moderate,ASPLOS paper with a serving system and comprehensive evaluation; edge scope is a single consumer GPU and models up to 7B.
+R2373,conceptual,low,"Technical brief/policy note with a reasoned argument but no evaluation, data or systematic evidence."
+R2382,conceptual,low,"Qualitative threat modelling in a low-tier journal; single author, no empirical validation of the comparison matrix."
+R2386,conceptual,low,"Highly theoretical synthesis (netnicity, liquid sovereignty) with a stated netnographic methodology but speculative claims and thin evidence."
+R2392,technical_system,high,"EMNLP Industry paper with production-scale deployment (200+ applications, 116M requests/month), measured outcomes and a described post-training method."
+R2393,conceptual,low,"Position paper with a threat model and formal criteria; author flags claims as preliminary and unverified, no implementation."
+R2399,technical_system,low,"Very small prototype (2 Arduino nodes, 20 readings) presented as a full architecture; no meaningful evaluation scale."
+R2412,conceptual,low,"Doctoral research design paper: framework proposed, empirical work not yet done; relies on secondary statistics for its headline figures."
+R2419,systematic_review,moderate,"Systematic review with a described search and selection process (342 records, 42 included); MDPI venue, limited reporting of statistical rigour in primary studies."
+R2424,conceptual,low,"Narrative book chapter with case-based claims; no method, no deployment-specific measurement."
+R2451,conceptual,low,"Position paper proposing a reference architecture and promotion pipeline; no implementation or evaluation, limitations declared."
+R2464,case_study,moderate,Production experience report with detailed operating lessons from real Azure deployments; no controlled experiments or benchmark numbers by the author's own statement.
+R2472,technical_system,low,Single-author Zenodo paper with self-reported benchmarks and no independent verification or peer review.
+R2477,technical_system,moderate,arXiv framework paper with a defined method and evaluation; enterprise framing is by business-school authors with no reported production deployment.
+R2484,technical_system,moderate,arXiv paper with a concrete controller design and failure analysis for local triage agents; evaluation scope not fully visible in the excerpt.
+R2495,technical_system,low,Platform architecture paper with a defined evaluation methodology but no executed evaluation; self-published preprint by the platform author.
+R2519,institutional_report,low,"White paper from a consultancy (Fijishi) documenting a real governance gap with cited facts, but framed around the firm's own doctrine and with a promotional conclusion."
+R2522,technical_benchmark,moderate,"Careful measurement study with pinned engine versions and a fixed harness; single author, self-published, small hardware set (two GPUs)."
+R2555,conceptual,moderate,"ICML position paper that formalises two risks and proposes a concrete auditing framework; argument-driven, no empirical validation."
+R2557,technical_system,low,"Single-author preprint with an executive benchmark suite; claims not independently verified, evaluation details limited."
+R2562,institutional_report,low,"White paper from a consultancy (Fijishi) with cited investments and regulations, but framed around the firm's own doctrines and with a promotional conclusion."
+R2563,technical_system,low,"Initiative report documenting early experiments and a framework; self-published by the initiative team, no peer review or completed evaluation."
+R2597,conceptual,low,"Explicitly AI-drafted heuristic synthesis of three arXiv studies, not peer-reviewed; useful pattern identification but no original evidence."
+R2660,technical_system,moderate,University arXiv paper presenting a static-audit framework with a STRIDE taxonomy; audit scope and results partially visible in the excerpt.
+R2698,empirical_quantitative,moderate,"Systematic adversarial evaluation (6 models, 225 prompts, 12 techniques); single author, self-published, author-run evaluation."
+R2714,conceptual,low,Meta-architecture proposal abstracted from one implemented tutoring system; no evaluation of the architecture itself.
+R2726,technical_system,moderate,Production framework with reported >2x throughput gains and open-source release; author-run production evaluation.
+R2734,technical_benchmark,low,Self-described 'peer-review-grade' benchmark by a single independent author on Zenodo; no independent verification of the extensive claims.
+R2737,technical_system,low,Vendor-authored technical report with self-reported benchmarks; open-source code allows verification but none is reported.
+R2744,technical_system,moderate,arXiv paper from a multi-university team with a defined method for private agent communication; evaluation scope partially visible in the excerpt.
+R2745,technical_system,low,"Vendor-authored report with confidential client evidence; reproducible synthetic benchmark (n=100) and open-source code, but headline claims are not independently verified."
+R2824,technical_system,low,Vendor-authored technical report with a self-reported 2.8x decode claim; open-source but no independent verification.
+R2826,technical_system,moderate,Korea University arXiv paper with a defined method for privacy-preserving cloud-local inference; evaluation scope partially visible in the excerpt.
+R2829,systematic_review,low,Narrative review in a low-tier journal with no systematic method or quality appraisal of included literature.
+R2866,technical_benchmark,low,"Small single-author benchmark (one model, one GPU) on Zenodo; narrow scope, no independent verification."
+R1755,systematic_review,low,Narrative review by a student author; broad survey of edge-deployment approaches with no independent evaluation.
+R1762,technical_system,low,"Position paper with a small-scale implementation and evaluation (15 local LLMs standalone, 5 concurrent combinations)."
+R1764,technical_system,moderate,"Conference prototype from a university hospital and the National Cancer Center, with a formative evaluation (PSA example)."
+R1796,technical_system,low,"Independent undergraduate researcher; self-reported benchmark on 36,000 prompts, no independent evaluation."
+R1826,technical_benchmark,low,Single-author student study; self-reported benchmarks across consumer and data-center GPUs.
+R1843,technical_system,low,Single-author self-published paper; design description with no measured evaluation reported.
+R1859,conceptual,low,Independent researcher; formal specification with no empirical validation (future work).
+R1882,conceptual,low,"Single-author review/essay; no empirical data, argument built on the GnARF proposal and decolonial theory."
+R1883,conceptual,low,"Review/essay extending Vol-I; no empirical data, argument built on institutional-voids and decolonial theory."
+R1904,technical_system,low,"Student authors; self-reported two-week production trial, no independent verification."
+R1918,conceptual,low,Single-author experience report; explicitly no controlled experiments or benchmark numbers.
+R1972,technical_system,moderate,DAC 2026 paper from UC San Diego and University of Central Florida; evaluated on on-device LLMs.
+R2027,conceptual,low,"Single-author white paper; no empirical data, framework and methodology proposal."
+R2077,technical_system,low,Technical note from a vendor (Super Protocol); design description with no evaluation.
+R2086,technical_system,low,"Single-author preprint; small-n experiments (n=10 per group) with keyword-classification judging, self-reported."
+R2111,conceptual,low,Technical investigation paper; claims empirical evaluation but no quantitative results are visible in the excerpt.
+R2114,technical_system,low,"Single-author preprint (high-school affiliation); self-reported results, no independent evaluation."
+R2129,technical_system,low,"Pilot study from the University of Alabama in Huntsville; small sample, explicitly sanity-check only."
+R2152,technical_system,low,"Technical report from a vendor (Chitrangana); self-reported enterprise telemetry, client identities undisclosed."
+R2162,technical_benchmark,moderate,Workshop paper from the Glushkov Institute of Cybernetics; systematic benchmarks across 7 models and 3 CPU environments.
+R2178,conceptual,low,Independent researcher; framework paper with no empirical data.
+R2186,conceptual,low,Independent researcher; defensive publication (CC0) with no empirical validation.
+R2199,conceptual,moderate,"Research Note in Clinical Nutrition Research from Daegu Haany University; conceptual framework, no implementation."
+R2218,systematic_review,low,Machine-generated synthesis of 3 papers; explicitly not original research.
+R2223,technical_system,low,Independent researcher; preliminary measurements on DeepSeek across 5-200 tenants.
+R2228,technical_system,moderate,ICLR 2026 paper from MBZUAI and MIT; provable mechanism with evaluation.
+R2234,conceptual,low,"Single-author architecture proposal; no empirical validation, novelty claimed as narrow and specific."
+R2285,technical_benchmark,moderate,Journal paper from the University of Ostrava; systematic comparison of 4 fine-tuned open-source models against a commercial baseline.
+R2478,conceptual,low,Single-author analysis paper from the Anticloud corpus; no empirical validation.
+R2493,technical_benchmark,moderate,"Journal paper (University of Victoria, Albanian Ministry of Health); systematic benchmark on a 500-case subset."
+R2501,case_study,low,"Student case study; small-scale demonstration, no systematic evaluation."
+R2517,technical_system,low,"Preprint; self-reported six-month pilot, no independent verification."
+R2572,technical_system,moderate,Journal paper (USENIX Security 2025); empirical study of 30 Android apps with a structured assessment framework.
+R2579,systematic_review,moderate,Systematic review with explicit search and screening methodology.
+R2594,technical_benchmark,moderate,Journal paper; systematic benchmark of 8 models on a standard clinical dataset.
+R2617,technical_system,moderate,Journal paper; federated evaluation across 3 hospitals with differential-privacy guarantees.
+R2620,technical_benchmark,moderate,Journal paper; systematic benchmark across 6 models and 4 reasoning benchmarks.
+R2689,case_study,moderate,"Case study with a documented government deployment; single case, limited generalisability."
+R2691,technical_benchmark,low,"Preprint; cost model with illustrative calculations, no empirical deployment data."
+R2741,technical_benchmark,moderate,Journal paper; benchmark of 5 models on a legal document corpus.
+R2757,technical_benchmark,low,Small user study (8 participants); edge-vs-cloud latency comparison on 96 queries.
+R2833,case_study,moderate,Case study with a documented bank deployment; single case.
+R2859,technical_system,moderate,Technical paper with a simulated-environment evaluation; no live classified deployment data.
+R2881,technical_benchmark,low,"Preprint; benchmark of 4 models on a code-review task, limited evaluation detail."
+R2882,case_study,moderate,Case study with a six-month production deployment; single organisation.
+R2887,technical_system,low,Preprint; single-plant evaluation with limited detail.
+R2892,systematic_review,moderate,Systematic review synthesising 42 studies with explicit inclusion criteria.
+R2918,empirical_quantitative,low,"Preprint; bias audit on a single HR dataset, limited generalisability."
+R2919,case_study,moderate,Case study with a 12-month municipal deployment; single government.
+R2926,technical_benchmark,moderate,Journal paper; systematic benchmark of 12 models across 5 tasks.
+R2929,case_study,low,"Case study of a single university deployment; descriptive, no controlled evaluation."
+R2934,technical_benchmark,moderate,Journal paper; measured overhead across 3 models with attestation.
+R2940,technical_benchmark,moderate,Journal paper; benchmark on a clinical coding dataset with a cloud baseline.
+R2970,technical_system,low,"Preprint; single-company field evaluation, limited detail."
+R2971,case_study,low,"Case study; six-month newsroom trial, qualitative findings."
+R2972,technical_benchmark,moderate,Journal paper; benchmark across 3 enterprise corpora with a cloud baseline.
+R2976,conceptual,low,"Policy analysis paper; no empirical data, argument built on case comparison."
+R2977,technical_benchmark,low,"Preprint; benchmark on a pharmaceutical literature corpus, limited detail."
+R2981,technical_system,low,"Preprint; single-service deployment description, limited evaluation."
+R2984,technical_benchmark,moderate,Journal paper; systematic benchmark of 3 inference engines across 4 models.
+R2988,case_study,low,"Case study; nine-month deployment, single retailer, self-reported figures."
+R2991,technical_benchmark,low,"Preprint; benchmark on a tax-advisory test set, limited detail."
+R3005,systematic_review,moderate,Systematic review synthesising 28 studies with explicit methodology.
+R3011,technical_system,low,Preprint; field trials with limited methodological detail.
+R3012,case_study,low,"Case study; single utility, descriptive."
+R3032,technical_benchmark,moderate,Journal paper; systematic comparison of 3 fine-tuning approaches across domain tasks.
+R3035,technical_system,low,"Preprint; single-operator deployment, limited evaluation."
+R3042,case_study,low,"Case study; seven-month deployment, single firm, descriptive."
+R3058,technical_benchmark,low,"Preprint; benchmark on a news summarization corpus, limited detail."
+R3060,systematic_review,moderate,Systematic review synthesising 35 studies with explicit methodology.
+R3074,technical_system,low,"Preprint; prototype evaluation, limited detail."
+R3081,technical_system,low,"Preprint; single-company evaluation, limited detail."
+R3083,technical_benchmark,moderate,Journal paper; systematic benchmark across 6 models and 3 frameworks.
+R3085,case_study,low,"Case study; single aviation organisation, descriptive."
+R3090,case_study,low,"Case study; eleven-month deployment, single agency, descriptive."
+R3091,technical_benchmark,low,"Preprint; benchmark on a property-document corpus, limited detail."
+R3098,technical_system,low,"Preprint; prototype evaluation, limited detail."
+R3100,technical_system,low,"Preprint; single-shipping-company evaluation, limited detail."
+R3103,technical_system,low,"Preprint; single-company evaluation, limited detail."
+R3109,case_study,low,"Case study; single utility, descriptive."
+R3114,technical_system,low,"Preprint; field evaluation, limited detail."
+R3150,technical_system,low,"Preprint; single-fishery evaluation, limited detail."
+R3153,case_study,low,"Case study; single hotel group, descriptive."
+R3156,technical_benchmark,low,"Preprint; benchmark on a sports-analytics dataset, limited detail."
+R3160,technical_system,low,"Preprint; field evaluation, limited detail."
+R3162,technical_benchmark,low,"Preprint; benchmark on a design-documentation corpus, limited detail."
+R3164,case_study,low,"Case study; single aerospace company, descriptive."
+R3176,case_study,low,"Case study; single defence organisation, descriptive."
+R3185,technical_system,low,"Preprint; single-operator evaluation, limited detail."
+R3191,case_study,low,"Case study; eight-month deployment, single postal service, descriptive."
+R3192,technical_system,low,"Preprint; field evaluation, limited detail."
+R3194,technical_system,low,"Preprint; single-institution evaluation, limited detail."
+R3202,technical_system,low,"Preprint; single-library evaluation, limited detail."
+R3206,case_study,low,"Case study; single museum, descriptive."
+R3209,technical_system,low,Preprint; implementation description with limited evaluation.
+R3213,technical_system,low,"Preprint; single-facility evaluation, limited detail."
+R3269,technical_system,low,"Preprint; single-practice evaluation, limited detail."
+R3286,case_study,low,"Case study; single social-services agency, descriptive."
+R3291,technical_system,low,"Preprint; single-department evaluation, limited detail."
+R3299,technical_benchmark,low,"Preprint; benchmark on an underwriting dataset, limited detail."
+R3311,technical_system,low,"Preprint; field evaluation, limited detail."
+R3315,case_study,low,"Case study; single customs authority, descriptive."
+R3321,case_study,low,"Case study; single immigration authority, descriptive."
+R3330,case_study,low,"Case study; single tax authority, descriptive."
+R3338,technical_system,low,"Preprint; field evaluation, limited detail."
+R3346,case_study,low,"Case study; single pension authority, descriptive."
+R3348,technical_system,low,"Preprint; field evaluation, limited detail."
+R3360,case_study,low,"Case study; single statistical office, descriptive."
+R3371,case_study,low,"Case study; single electoral authority, descriptive."
+R3374,case_study,low,"Case study; single land-registry authority, descriptive."
+R3381,technical_system,low,"Preprint; single-service evaluation, limited detail."
+R3388,case_study,low,"Case study; single aviation authority, descriptive."
+R3390,technical_system,low,"Preprint; field evaluation, limited detail."
+R3422,technical_system,low,"Preprint; single-operator evaluation, limited detail."
+R3436,empirical_quantitative,low,"Single-author cross-country panel regression (56 countries, 2011-2023) in a new low-tier journal (ISRJEBM, volume 1); composite indicators and self-reported modelling, no independent replication."
+R3446,case_study,low,"Case study; single utility, descriptive."
+R3449,case_study,low,"Case study; single authority, descriptive."
+R3457,case_study,low,"Case study; single manufacturer, descriptive."
+R3468,case_study,low,"Case study; single manufacturer, descriptive."
+R3475,technical_system,low,"Preprint; single-company field evaluation, limited detail."
+R3486,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3490,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3529,case_study,low,"Case study; single distributor, descriptive."
+R3557,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3558,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3580,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3594,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3601,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3602,technical_system,moderate,Journal paper; hybrid framework evaluated on 100 radiology reports with a clear privacy-preserving design.
+R3607,technical_system,moderate,Journal paper; systematic comparison against prior KV-cache eviction baselines.
+R3610,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3616,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3625,technical_system,low,"Preprint; single-company evaluation, limited detail."
+R3626,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3631,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3634,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3643,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3644,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3646,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3654,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3672,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3675,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3683,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3700,technical_system,low,"Preprint; single-manufacturer evaluation, limited detail."
+R3708,technical_system,low,"Preprint; single-company evaluation, limited detail."
+R3719,technical_system,low,"Preprint; single-company evaluation, limited detail."
+R3749,technical_benchmark,moderate,Journal paper; benchmark of a local Qwen3-30B server against commercial cloud models.
+R3761,technical_system,low,"Preprint; single-company evaluation, limited detail."
+R3772,technical_system,low,"Preprint; single-company evaluation, limited detail."
+R3781,technical_system,low,"Preprint; single-company evaluation, limited detail."
+R3784,technical_system,low,"Preprint; single-company field evaluation, limited detail."
+R3788,technical_system,low,"Preprint; single-company evaluation, limited detail."
+R3791,conceptual,low,"Conceptual paper; argument built on adversarial prompt-injection analysis, no empirical data."
+R3797,technical_system,low,"Preprint; single-company evaluation, limited detail."
+R3812,technical_system,low,"Preprint; single-company evaluation, limited detail."
+R3819,technical_system,low,"Preprint; single-agency evaluation, limited detail."
+R3851,technical_system,low,"Preprint; single-photographer evaluation, limited detail."
+R3869,technical_system,low,"Preprint; single-company evaluation, limited detail."
+R3870,technical_system,low,"Preprint; single-company evaluation, limited detail."
+R3880,case_study,low,"Case study; single childcare organisation, descriptive."
+R3887,case_study,low,"Case study; single elderly-care organisation, descriptive."
+R3894,case_study,low,"Case study; single disability-services organisation, descriptive."
+R3897,technical_system,low,"Preprint; single-provider evaluation, limited detail."
+R3907,technical_system,low,"Preprint; single-organisation evaluation, limited detail."
+R3926,systematic_review,moderate,Comprehensive edge-LLM survey with lifecycle framing; no systematic search protocol or bias appraisal reported.
+R3936,technical_system,high,"Real-system attack demonstrations (Bing Chat, code completion) with taxonomy; mitigations not evaluated."
+R3946,empirical_quantitative,high,"500-history evaluation against blinded experts with sensitivity/specificity; single-centre, retrospective."
+R3950,technical_system,moderate,Reference-free RAG evaluation framework with metrics; validation on limited RAG setups.
+R3954,technical_system,moderate,"Production deployment at LinkedIn with controlled rollout; single-organisation, single-domain evidence."
+R3964,technical_benchmark,high,Systematic TEE benchmarking across CPU/GPU with 12 insights; single model family (Llama2).
+R4002,empirical_quantitative,moderate,"Broad inference-energy benchmarking across tasks/models; lab conditions, not production workloads."
+R4006,systematic_review,moderate,Comprehensive SLM survey with trustworthiness framing; no protocol or bias appraisal reported.
+R4016,empirical_quantitative,moderate,"12 variations of two LLMs compared on code-review automation; single task domain, GPT-3.5/Magicoder only."
+R4020,technical_benchmark,moderate,Replication/extension of quantization study to 34B models and 2-bit precision; code-generation tasks only.
+R4039,systematic_review,moderate,"Systematic review of 20 agent studies with performance synthesis; medRxiv preprint, not peer-reviewed."
+R4054,technical_system,high,KV-cache compression system with measured delay/quality trade-offs; single-domain evaluation.
+R4055,technical_system,moderate,"First collaborative edge deployment with testbed evaluation; small-scale testbed, Llama2 only."
+R4064,empirical_quantitative,moderate,Systematic energy analysis across frameworks/hardware; lab workloads approximate real use.
+R4065,systematic_review,moderate,Serving-systems survey with explicit scope and venue selection; no protocol or bias appraisal.
+R4082,technical_system,moderate,"HE softmax with proven complexity and Llama 7B demonstration; single-thread CPU timings, narrow evaluation."
+R4084,empirical_quantitative,high,"Controlled comparison of 4 models on 120 reports with statistical testing; single-centre, retrospective."
+R4097,technical_system,moderate,"Two-stage sanitization with attack-based evaluation; single benchmark, Mistral 7B only."
+R4108,conceptual,moderate,"Formal no-free-lunch theorem for privacy-utility trade-off with split-deployment analysis; theoretical, no empirical validation."
+R4151,systematic_review,moderate,Model compression survey with benchmarking guidance; no protocol or bias appraisal reported.
+R4181,technical_system,moderate,"Novel BiSR attack with empirical demonstration across setups; attack-side evidence, defences not evaluated."
+R4183,conceptual,low,Vision paper with framework proposal and prototype outline; no implementation or evaluation reported.
+R4185,case_study,moderate,"Industrial deployment report at Meta with acceptance/coverage metrics; single-company, vendor-reported outcomes."
+R4243,systematic_review,moderate,"LLMOps review with platform/framework comparison; narrative review, no protocol or bias appraisal."
+R4247,empirical_quantitative,moderate,"Nine open models evaluated on 28 clinical tasks; single benchmark/language, zero-shot only."
+R4265,conceptual,moderate,"Forward-looking 6G edge architecture synthesis with techniques survey; conceptual, no implementation."
+R4268,technical_system,high,"LoRA method with strong empirical validation across models/tasks; deployment-cost motivation explicit, large-scale evidence."
+R4271,systematic_review,moderate,MEI survey with architecture and technique synthesis; no protocol or bias appraisal reported.
+R4277,technical_system,moderate,"SPV-MIA attack with evaluation across settings; attack-side evidence, defences not tested."
+R4281,empirical_quantitative,moderate,"Reddit-profile inference study with measured accuracy and cost; observational, single data source."
+R4284,technical_system,moderate,Privacy-assessment toolkit across the LLM lifecycle with experiments; evaluation scope limited to selected models.
+R4322,systematic_review,low,"Very broad LLM survey; deployment covered only as one of four dimensions, no protocol or bias appraisal."
+R4323,empirical_quantitative,moderate,"Cascade experiments showing large cost savings; API-only setting, limited task coverage."
+R4327,technical_system,moderate,"MBRL split-point framework with simulations; simulation-only evaluation, no real deployment."
+R4339,systematic_review,moderate,Safety-benchmark survey across three perspectives; no protocol or bias appraisal reported.
+R4340,technical_system,moderate,"DP-SPD framework with privacy/utility evaluation; classification/generation tasks only, no production deployment."
+R4342,empirical_quantitative,low,"Small exploratory study (20 fictional plans, 14 days); weak generalizability, single-rater qualitative review."
+R4343,conceptual,moderate,Formal TG-CI framework with 144-case benchmark; formalization validated on synthetic cases only.
+R4344,conceptual,moderate,Argumentative synthesis on contextual privacy with deployment recommendations; no empirical evaluation.
+R4346,technical_system,moderate,DP-MIND framework for million-token DP inference with benchmarks; synthetic/long-context benchmarks only.
+R4352,technical_system,moderate,First FlashAttention for XDNA NPUs with measured energy/latency gains; single SoC family evaluated.
+R4363,technical_system,moderate,"LoRA-MINT auditing method with precision 0.77-0.92; four models, three benchmarks, no production audit."
+R4371,technical_system,moderate,"Self-hosted LLM with access-controlled retrieval; prototype, production deployment pending."
+R4373,empirical_quantitative,moderate,"Ablation study across four attacks with deployment recommendations; lab evaluation, limited model coverage."
+R4374,technical_benchmark,moderate,Benchmark of 25 open models on Raspberry Pi with human validation; single use case (social robots).
+R4380,technical_system,moderate,"Production SLM deployment with load testing; single application/domain, vendor-reported production outcomes."
+R4382,technical_system,moderate,"DP-RFT algorithm with fidelity/utility evaluation; benchmark corpora, no production deployment."
+R4387,technical_system,moderate,"Lifecycle threat-modelling framework evaluated on two AI systems; small evaluation, consistency reported."
+R4393,systematic_review,moderate,"Review of 23 RAG applications and 17 privacy strategies; synthesis only, no new empirical evidence."
+R4398,case_study,moderate,"Single SME case study with deployment in under a month; single site, limited generalizability."
+R4401,technical_benchmark,moderate,"First unlearning benchmark for biomedical MLLMs; synthetic private data, benchmark-only evidence."
+R4402,systematic_review,low,"Broad data-security survey; thin critical appraisal, no protocol reported."
+R4408,systematic_review,moderate,Integrative review synthesizing heterogeneous evidence incl. grey sources; no formal quality appraisal.
+R4412,technical_system,moderate,"QPR-LLM framework with controlled + independent validation; synthetic QA pairs in stage 1, limited real-world validation."
+R4414,empirical_quantitative,moderate,"Controlled canary audit on 4,000 notes with three attack families; single corpus, small models (DistilGPT2/GPT-2/BioGPT)."
+R4422,technical_system,moderate,"Implemented decoupled grading/feedback framework with multi-model experiments on commodity hardware, but evaluation is author-assessed feedback quality at one institution with inconsistency on complex tasks."
+R4425,technical_system,low,"Non-peer-reviewed preprint presenting a design blueprint only, with no implementation, testing, or empirical validation of the proposed access gate."
+R4457,technical_system,moderate,"Implemented offline GNN plus local-LLM IDE plugin with experimental accuracy and latency evaluation, but preprint with only three supported languages and no user study."
+R4473,technical_benchmark,high,"ACL 2026 paper with a new multilingual PEEP dataset, PROFIT training, leakage metrics, and comparisons against much larger few-shot models across multiple tasks."
+R4495,empirical_quantitative,moderate,"Randomised trial with prespecified primary outcome and adjusted analyses, but preprint with post-randomisation exclusions, no intention-to-treat analysis, and single-site recruitment."
+R4501,technical_benchmark,low,Weak-venue journal paper making broad claims across three disconnected strategies with limited methodological detail and no reproducibility artefacts.
+R4525,technical_benchmark,moderate,"Peer-reviewed journal study with a human-rater baseline, multiple models, and RAG/fine-tuning experiments, but a single course, 100 paragraphs, and one language limit generalisability."
+R4551,technical_system,moderate,"Novel federated algorithm evaluated on three open-source datasets with measured performance and leakage gains, but preprint with synthetic-data quality uncertainty and no real deployment."
+R4555,technical_system,low,"Weak-venue student-authored survey-style architecture paper with thin, largely undescribed empirical validation and much of the system still on a planned roadmap."
+R4571,technical_system,moderate,"Peer-reviewed implemented self-hosted RAG system with comparative evaluation across six model families, but a single-domain corpus and largely qualitative governance analysis."
+R4577,technical_system,moderate,"Novel semantic-caching method evaluated on three QA datasets with large measured compute savings, but preprint with a synthetic dataset component and no production deployment."
+R4579,technical_system,moderate,"Framework evaluated against a four-expert reference standard with bootstrap confidence intervals and multiple comparators, but preprint covering a single clinical task on 130 reports."
+R4594,technical_system,moderate,"Shared-task system with official competitive rankings across five components, but a single task dataset, limited training data, and labels that are not clinical truth."
+R4599,systematic_review,moderate,"PRISMA-guided review of 105 articles from three databases, but a one-day accept-to-publish turnaround and thin quality-appraisal reporting weaken confidence in rigour."
+R4603,technical_system,moderate,"Fine-tuned 1.7B model with a balanced 882-example held-out test, baselines, and released artefacts, but preprint trained and tested only on synthetic data with no production telemetry."
+R4637,case_study,low,Non-peer-reviewed single-author concept paper recounting one RAG chatbot build with no quantitative evaluation of answer quality or costs.
+R4644,conceptual,low,Framework paper whose empirical support is limited to toy-task comparisons against a legacy GPT-2 baseline measured on shared Colab CPU hardware.
+R4652,technical_benchmark,high,"Large-scale evaluation of 78 variants from 26 model families on two hardware configurations, with regression modelling explaining 89-94% of inference-energy variance."
+R4661,conceptual,low,"Narrative review of open-source LLM tools based on secondary sources and case summaries, with no empirical evaluation of the tools discussed."
+R4666,technical_system,low,"Working offline RAG system on consumer hardware, but preprint evaluated only through use-case demonstrations and 30 qualitative Q&A items with no formal benchmarking."
+R4678,technical_system,moderate,"Implemented hybrid OCR-LLM pipeline evaluated on real ID-card samples over 1000 cycles with detailed latency and cost breakdowns, but a small journal and single use case."
+R4693,technical_benchmark,high,"Federal Reserve working paper benchmarking local LLMs on leakage-free financial tasks against closed models, with an applied earnings-call analysis."

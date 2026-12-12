@@ -1,0 +1,13 @@
+03 Master Literature: bibliographic records and extracted evidence
+""
+One row per included publication in Master_Literature. Multiple deployment configurations from one study get separate rows with the same study_id plus a config suffix (e.g. S001-a).
+Seed_Pilot holds the 26 Nov 2026 pilot seed studies. Seeds are NOT included studies; they enter the corpus only if retrieved by a formal search and passed through screening.
+Codebook defines every column. Preserve original source wording for key findings in reviewer_notes with page/section references.
+Do not delete rows for excluded studies here; exclusions live in 04_Screening_Log.xlsx. Only studies passing full-text screening appear in Master_Literature.
+""
+"Revision 2026-12-07: refreshed to the 732-study corpus (614 + 118 rerun includes from fulltext_results_rerun.csv); appraisal/coding for the 118 new studies dated 2026-12-07. Phase-2 retrieval of the 1,208 not-retrieved rerun reports was in progress at refresh time; see retrieval_phase2_rerun.json."
+""
+"Revision 2026-12-07: refreshed to the 939-study corpus (614 + 118 rerun includes + 207 phase-2 includes from fulltext_results_phase2.csv); appraisal/coding for the 325 new studies dated 2026-12-07. Retrieval phase 2 complete: 1,208 attempted, 269 recovered, 258 assessed (207 include, 51 exclude); 1,079 reports remain not retrieved. See retrieval_phase2_rerun.json and 08_PRISMA_Flow.md."
+""
+"Revision 2026-12-08: refreshed to the 1,016-study corpus (994 + 22 pre-submission rerun includes from fulltext_results_rerun2.csv); appraisal/coding for the 22 new studies dated 2026-12-08. Pre-submission rerun: OpenAlex Q1 remainder pages 12-13 (400 records, 286 new after dedup); 156 sought, 32 assessed (22 include, 10 exclude), 124 not retrieved. Semantic Scholar still blocked (HTTP 429). See 08_PRISMA_Flow.md and 02_Search_Strategy.md section 12d."
+""
