@@ -31,7 +31,7 @@ Key findings: system and benchmark papers dominate the corpus (674 of 1,016, 66%
 
 ### Format notes
 
-The original workbooks are `.xlsx` files and the figures were also rendered as `.png`; those binary originals are not in this repository. The CSV sheet exports in `workbooks_csv/` and the SVG figures carry the same data and are provided so the package is fully machine-readable. Full texts of included studies are not redistributed here for copyright reasons; the master literature file records identifiers (DOIs/arXiv IDs) for retrieval from the original sources.
+The title/abstract screening sheet is split into `04_Screening_Log__TitleAbstract_Screening_part1.csv` and `04_Screening_Log__TitleAbstract_Screening_part2.csv` (header row repeated in each) because of upload size limits; concatenating the two data sections reproduces the full 4,706-record sheet. The original workbooks are `.xlsx` files and the figures were also rendered as `.png`; those binary originals are not in this repository. The CSV sheet exports in `workbooks_csv/` and the SVG figures carry the same data and are provided so the package is fully machine-readable. Full texts of included studies are not redistributed here for copyright reasons; the master literature file records identifiers (DOIs/arXiv IDs) for retrieval from the original sources.
 
 ## How to cite
 
